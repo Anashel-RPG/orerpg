@@ -39,6 +39,9 @@ export function saved({ key, state, take, first, draw, flash }) {
   }
   // A picture of one's own goes up before the party that names it.
   async function portraits() {
+    if (!state.heroes.some((h) => OWN.test(h.face))) return
+    // Another account signed in since this page was opened: its pictures stay here.
+    if ((await call('/api/status')).online?.tag !== tag) throw Object.assign(Error('Your session has ended. Sign in again.'), { word: 'SIGN_IN' })
     for (const h of state.heroes)
       if (OWN.test(h.face)) {
         const was = h.face,
