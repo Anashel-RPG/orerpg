@@ -371,7 +371,8 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
       el.disabled = false
     }
   }
-  let once = ''
+  let once = '',
+    asked = ''
   sheet.addEventListener('submit', async (e) => {
     e.preventDefault()
     const f = e.target,
@@ -382,6 +383,8 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
     button.disabled = true
     try {
       const given = read(f)
+      // The number of a lost request serves the same map and the same choice only.
+      if (asked !== (asked = JSON.stringify([r.key, given]))) once = ''
       once ||= Array.from(crypto.getRandomValues(new Uint8Array(16)), (n) => n.toString(16).padStart(2, '0')).join('')
       told(waiting())
       await own.share(r, given, once)

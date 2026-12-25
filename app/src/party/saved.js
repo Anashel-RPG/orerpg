@@ -11,6 +11,7 @@ export function saved({ key, state, take, first, draw, flash }) {
     line = '',
     question = null,
     label = '',
+    tag = '', // the account this page was opened for: the server refuses the save when another one signed in since
     running = null
   const text = () => JSON.stringify({ seats: state.seats, heroes: state.heroes })
   const local = (k) => {
@@ -51,7 +52,7 @@ export function saved({ key, state, take, first, draw, flash }) {
       try {
         await portraits()
         const now = text(),
-          r = await call('/api/party', JSON.stringify({ version, text: now }), undefined, {}, 'PUT')
+          r = await call('/api/party', JSON.stringify({ version, text: now, tag }), undefined, {}, 'PUT')
         version = r.version
         dirty = text() !== now
         store()
@@ -79,10 +80,11 @@ export function saved({ key, state, take, first, draw, flash }) {
     const h = await host()
     if (h?.online?.table !== true) return
     label = h.online.label
-    if (!h.online.tag) return
+    tag = h.online.tag
+    if (!tag) return
     const mine = await call('/api/party').catch(() => null)
     if (!mine) return
-    const copy = local((at = key + '.' + h.online.tag)),
+    const copy = local((at = key + '.' + tag)),
       guest = local(key)
     version = mine.version
     if (copy?.dirty) {
