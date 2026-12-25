@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "table",
+    "name": "Table",
+    "group": "Tables and seats",
+    "w": 2.2,
+    "d": 0.99,
+    "h": 0.89,
+    "side": 2.939,
+    "colour": "#a88d79",
+    "kind": "table"
+  },
+  {
+    "id": "round-table",
+    "name": "Round table",
+    "group": "Tables and seats",
+    "w": 1.7,
+    "d": 1.7,
+    "h": 1.33,
+    "side": 2.559,
+    "colour": "#9a8472"
+  },
+  {
+    "id": "banquet",
+    "name": "Banquet table",
+    "group": "Tables and seats",
+    "w": 3.2,
+    "d": 1.62,
+    "h": 1.5,
+    "side": 4.105,
+    "colour": "#a58e7f"
+  },
+  {
+    "id": "food-table",
+    "name": "Food table",
+    "group": "Tables and seats",
+    "w": 2.0,
+    "d": 1.04,
+    "h": 1.08,
+    "side": 2.791,
+    "colour": "#9e816b"
+  },
+  {
+    "id": "card-table",
+    "name": "Card table",
+    "group": "Tables and seats",
+    "w": 1.5,
+    "d": 1.49,
+    "h": 1.5,
+    "side": 2.405,
+    "colour": "#7e8c74"
+  },
+  {
+    "id": "war-table",
+    "name": "War table",
+    "group": "Tables and seats",
+    "w": 2.2,
+    "d": 1.59,
+    "h": 1.5,
+    "side": 3.105,
+    "colour": "#b09e8d"
+  },
+  {
+    "id": "desk",
+    "name": "Desk",
+    "group": "Tables and seats",
+    "w": 1.8,
+    "d": 0.9,
+    "h": 1.2,
+    "side": 2.623,
+    "colour": "#a08673"
+  },
+  {
+    "id": "bar",
+    "name": "Bar counter",
+    "group": "Tables and seats",
+    "w": 3.0,
+    "d": 1.08,
+    "h": 1.5,
+    "side": 3.905,
+    "colour": "#8c6952"
+  },
+  {
+    "id": "chair",
+    "name": "Chair",
+    "group": "Tables and seats",
+    "w": 0.62,
+    "d": 0.59,
+    "h": 0.93,
+    "side": 1.37,
+    "colour": "#58463f",
+    "kind": "chair"
+  },
+  {
+    "id": "stool",
+    "name": "Stool",
+    "group": "Tables and seats",
+    "w": 0.55,
+    "d": 0.55,
+    "h": 0.63,
+    "side": 1.223,
+    "colour": "#977c67",
+    "kind": "stool"
+  },
+  {
+    "id": "bench",
+    "name": "Bench",
+    "group": "Tables and seats",
+    "w": 1.9,
+    "d": 0.47,
+    "h": 0.6,
+    "side": 2.562,
+    "colour": "#a3866e",
+    "kind": "bench"
+  },
+  {
+    "id": "pew",
+    "name": "Pew",
+    "group": "Tables and seats",
+    "w": 2.4,
+    "d": 0.7,
+    "h": 1.32,
+    "side": 3.257,
+    "colour": "#756359"
+  },
+  {
+    "id": "throne",
+    "name": "Throne",
+    "group": "Tables and seats",
+    "w": 1.1,
+    "d": 1.15,
+    "h": 1.5,
+    "side": 2.056,
+    "colour": "#856258"
+  },
+  {
+    "id": "bed",
+    "name": "Bed",
+    "group": "Beds and camp",
+    "w": 1.15,
+    "d": 1.65,
+    "h": 0.72,
+    "side": 2.341,
+    "colour": "#ada59c",
+    "kind": "bed"
+  },
+  {
+    "id": "noble-bed",
+    "name": "Four-poster bed",
+    "group": "Beds and camp",
+    "w": 1.8,
+    "d": 2.3,
+    "h": 1.5,
+    "side": 3.204,
+    "colour": "#9f988e",
+    "kind": "bed"
+  },
+  {
+    "id": "bedroll",
+    "name": "Bedroll",
+    "group": "Beds and camp",
+    "w": 0.95,
+    "d": 1.48,
+    "h": 0.22,
+    "side": 2.037,
+    "colour": "#b0a9a1"
+  },
+  {
+    "id": "tent",
+    "name": "Tent",
+    "group": "Beds and camp",
+    "w": 2.2,
+    "d": 2.66,
+    "h": 1.19,
+    "side": 3.478,
+    "colour": "#c6c1bb",
+    "kind": "tent"
+  },
+  {
+    "id": "campfire",
+    "name": "Campfire",
+    "group": "Beds and camp",
+    "w": 1.4,
+    "d": 1.38,
+    "h": 1.05,
+    "side": 2.182,
+    "colour": "#84807b"
+  },
+  {
+    "id": "spit",
+    "name": "Roasting spit",
+    "group": "Beds and camp",
+    "w": 1.2,
+    "d": 1.56,
+    "h": 0.77,
+    "side": 2.269,
+    "colour": "#6c6462"
+  },
+  {
+    "id": "backpacks",
+    "name": "Backpacks",
+    "group": "Beds and camp",
+    "w": 0.9,
+    "d": 0.86,
+    "h": 0.93,
+    "side": 1.652,
+    "colour": "#59504a"
+  },
+  {
+    "id": "bearskin",
+    "name": "Bearskin",
+    "group": "Beds and camp",
+    "w": 1.6,
+    "d": 1.81,
+    "h": 0.31,
+    "side": 2.389,
+    "colour": "#57473d"
+  },
+  {
+    "id": "hearth",
+    "name": "Fireplace",
+    "group": "Along a wall",
+    "w": 2.0,
+    "d": 1.15,
+    "h": 1.5,
+    "side": 2.905,
+    "colour": "#8d8378",
+    "kind": "hearth"
+  },
+  {
+    "id": "shelf",
+    "name": "Bookshelf",
+    "group": "Along a wall",
+    "w": 2.0,
+    "d": 0.43,
+    "h": 1.34,
+    "side": 2.862,
+    "colour": "#645449",
+    "kind": "shelf"
+  },
+  {
+    "id": "wardrobe",
+    "name": "Wardrobe",
+    "group": "Along a wall",
+    "w": 1.3,
+    "d": 0.7,
+    "h": 1.5,
+    "side": 2.205,
+    "colour": "#806858"
+  },
+  {
+    "id": "potions",
+    "name": "Potion cabinet",
+    "group": "Along a wall",
+    "w": 1.6,
+    "d": 0.83,
+    "h": 1.5,
+    "side": 2.505,
+    "colour": "#98745b"
+  },
+  {
+    "id": "wine-rack",
+    "name": "Wine rack",
+    "group": "Along a wall",
+    "w": 1.7,
+    "d": 0.54,
+    "h": 1.32,
+    "side": 2.557,
+    "colour": "#7f6654"
+  },
+  {
+    "id": "kegs",
+    "name": "Keg rack",
+    "group": "Along a wall",
+    "w": 1.7,
+    "d": 1.07,
+    "h": 1.44,
+    "side": 2.589,
+    "colour": "#63584f"
+  },
+  {
+    "id": "weapon-rack",
+    "name": "Weapon rack",
+    "group": "Along a wall",
+    "w": 1.8,
+    "d": 0.89,
+    "h": 1.5,
+    "side": 2.705,
+    "colour": "#8b725d"
+  },
+  {
+    "id": "shields",
+    "name": "Shield stand",
+    "group": "Along a wall",
+    "w": 1.8,
+    "d": 0.61,
+    "h": 0.87,
+    "side": 2.534,
+    "colour": "#88817a"
+  },
+  {
+    "id": "armor",
+    "name": "Suit of armor",
+    "group": "Along a wall",
+    "w": 0.7,
+    "d": 0.77,
+    "h": 1.5,
+    "side": 1.671,
+    "colour": "#90756f"
+  },
+  {
+    "id": "mirror",
+    "name": "Mirror",
+    "group": "Along a wall",
+    "w": 0.8,
+    "d": 0.47,
+    "h": 1.5,
+    "side": 1.705,
+    "colour": "#b9b0a2"
+  },
+  {
+    "id": "harp",
+    "name": "Harp",
+    "group": "Along a wall",
+    "w": 0.9,
+    "d": 0.34,
+    "h": 1.19,
+    "side": 1.722,
+    "colour": "#84684b"
+  },
+  {
+    "id": "organ",
+    "name": "Pipe organ",
+    "group": "Along a wall",
+    "w": 1.7,
+    "d": 1.43,
+    "h": 1.5,
+    "side": 2.605,
+    "colour": "#705545"
+  },
+  {
+    "id": "barrel",
+    "name": "Barrel",
+    "group": "Food and stores",
+    "w": 0.75,
+    "d": 0.75,
+    "h": 0.91,
+    "side": 1.499,
+    "colour": "#5c524d",
+    "kind": "barrel"
+  },
+  {
+    "id": "crate",
+    "name": "Crate",
+    "group": "Food and stores",
+    "w": 0.85,
+    "d": 0.85,
+    "h": 0.88,
+    "side": 1.587,
+    "colour": "#6a5d56",
+    "kind": "crate"
+  },
+  {
+    "id": "sacks",
+    "name": "Sacks",
+    "group": "Food and stores",
+    "w": 0.95,
+    "d": 0.99,
+    "h": 0.56,
+    "side": 1.644,
+    "colour": "#af9b86",
+    "kind": "sacks"
+  },
+  {
+    "id": "pot",
+    "name": "Pot",
+    "group": "Food and stores",
+    "w": 0.55,
+    "d": 0.57,
+    "h": 0.66,
+    "side": 1.246,
+    "colour": "#75594b"
+  },
+  {
+    "id": "vegetables",
+    "name": "Vegetable basket",
+    "group": "Food and stores",
+    "w": 0.65,
+    "d": 0.93,
+    "h": 0.64,
+    "side": 1.6,
+    "colour": "#5e4b36"
+  },
+  {
+    "id": "fish-crate",
+    "name": "Fish crate",
+    "group": "Food and stores",
+    "w": 0.85,
+    "d": 0.63,
+    "h": 0.4,
+    "side": 1.459,
+    "colour": "#8d837a"
+  },
+  {
+    "id": "cauldron",
+    "name": "Cauldron",
+    "group": "Food and stores",
+    "w": 0.9,
+    "d": 0.79,
+    "h": 0.8,
+    "side": 1.616,
+    "colour": "#737853"
+  },
+  {
+    "id": "meat-rack",
+    "name": "Meat rack",
+    "group": "Food and stores",
+    "w": 1.7,
+    "d": 0.86,
+    "h": 1.46,
+    "side": 2.594,
+    "colour": "#725c50"
+  },
+  {
+    "id": "oven",
+    "name": "Bread oven",
+    "group": "Food and stores",
+    "w": 1.5,
+    "d": 2.02,
+    "h": 1.47,
+    "side": 2.919,
+    "colour": "#a29586"
+  },
+  {
+    "id": "woodpile",
+    "name": "Woodpile",
+    "group": "Food and stores",
+    "w": 1.3,
+    "d": 0.82,
+    "h": 0.87,
+    "side": 2.035,
+    "colour": "#6b5548",
+    "kind": "woodpile"
+  },
+  {
+    "id": "lantern",
+    "name": "Lantern",
+    "group": "Light",
+    "w": 0.38,
+    "d": 0.39,
+    "h": 0.81,
+    "side": 1.105,
+    "colour": "#434444",
+    "kind": "lantern"
+  },
+  {
+    "id": "brazier",
+    "name": "Brazier",
+    "group": "Light",
+    "w": 0.8,
+    "d": 0.82,
+    "h": 0.47,
+    "side": 1.452,
+    "colour": "#454141",
+    "kind": "brazier"
+  },
+  {
+    "id": "chest",
+    "name": "Open chest",
+    "group": "Treasure",
+    "w": 0.95,
+    "d": 0.67,
+    "h": 0.94,
+    "side": 1.703,
+    "colour": "#645951",
+    "kind": "chest"
+  },
+  {
+    "id": "iron-chest",
+    "name": "Iron chest",
+    "group": "Treasure",
+    "w": 0.95,
+    "d": 0.68,
+    "h": 0.68,
+    "side": 1.635,
+    "colour": "#575757"
+  },
+  {
+    "id": "toothed-chest",
+    "name": "Chest with teeth",
+    "group": "Treasure",
+    "w": 0.9,
+    "d": 1.03,
+    "h": 0.92,
+    "side": 1.781,
+    "colour": "#877266"
+  },
+  {
+    "id": "strongbox",
+    "name": "Strongbox",
+    "group": "Treasure",
+    "w": 0.75,
+    "d": 0.68,
+    "h": 0.53,
+    "side": 1.394,
+    "colour": "#aba297"
+  },
+  {
+    "id": "gold",
+    "name": "Heap of gold",
+    "group": "Treasure",
+    "w": 1.1,
+    "d": 1.08,
+    "h": 0.62,
+    "side": 1.767,
+    "colour": "#bba380"
+  },
+  {
+    "id": "crown",
+    "name": "Crown",
+    "group": "Treasure",
+    "w": 0.6,
+    "d": 0.58,
+    "h": 0.79,
+    "side": 1.312,
+    "colour": "#773f3b"
+  },
+  {
+    "id": "gems",
+    "name": "Bowl of gems",
+    "group": "Treasure",
+    "w": 0.6,
+    "d": 0.6,
+    "h": 0.25,
+    "side": 1.168,
+    "colour": "#6d656a"
+  },
+  {
+    "id": "dragon-eggs",
+    "name": "Dragon eggs",
+    "group": "Treasure",
+    "w": 1.1,
+    "d": 1.11,
+    "h": 0.41,
+    "side": 1.72,
+    "colour": "#524841"
+  },
+  {
+    "id": "alchemy",
+    "name": "Alchemy bench",
+    "group": "Magic",
+    "w": 2.0,
+    "d": 1.04,
+    "h": 1.5,
+    "side": 2.905,
+    "colour": "#827264"
+  },
+  {
+    "id": "summoning",
+    "name": "Summoning circle",
+    "group": "Magic",
+    "w": 2.8,
+    "d": 2.81,
+    "h": 0.58,
+    "side": 3.46,
+    "colour": "#5d6878"
+  },
+  {
+    "id": "portal",
+    "name": "Portal",
+    "group": "Magic",
+    "w": 2.4,
+    "d": 0.9,
+    "h": 1.5,
+    "side": 3.305,
+    "colour": "#9c9683"
+  },
+  {
+    "id": "crystal-ball",
+    "name": "Crystal ball",
+    "group": "Magic",
+    "w": 0.75,
+    "d": 0.75,
+    "h": 1.18,
+    "side": 1.57,
+    "colour": "#7c8096"
+  },
+  {
+    "id": "spellbook",
+    "name": "Spellbook",
+    "group": "Magic",
+    "w": 0.75,
+    "d": 0.67,
+    "h": 0.67,
+    "side": 1.432,
+    "colour": "#bba997"
+  },
+  {
+    "id": "telescope",
+    "name": "Telescope",
+    "group": "Magic",
+    "w": 1.2,
+    "d": 0.57,
+    "h": 0.95,
+    "side": 1.956,
+    "colour": "#9c896c"
+  },
+  {
+    "id": "globe",
+    "name": "Globe",
+    "group": "Magic",
+    "w": 0.8,
+    "d": 0.8,
+    "h": 0.89,
+    "side": 1.539,
+    "colour": "#9d846b"
+  },
+  {
+    "id": "crystals",
+    "name": "Crystals",
+    "group": "Magic",
+    "w": 1.0,
+    "d": 0.95,
+    "h": 1.22,
+    "side": 1.831,
+    "colour": "#3b5263"
+  },
+  {
+    "id": "cage",
+    "name": "Iron cage",
+    "group": "Dungeon",
+    "w": 1.6,
+    "d": 1.69,
+    "h": 1.5,
+    "side": 2.59,
+    "colour": "#705f50"
+  },
+  {
+    "id": "stocks",
+    "name": "Stocks",
+    "group": "Dungeon",
+    "w": 1.2,
+    "d": 0.68,
+    "h": 1.33,
+    "side": 2.06,
+    "colour": "#948674"
+  },
+  {
+    "id": "chains",
+    "name": "Wall chains",
+    "group": "Dungeon",
+    "w": 1.2,
+    "d": 1.08,
+    "h": 1.12,
+    "side": 2.002,
+    "colour": "#7a7260"
+  },
+  {
+    "id": "spike-pit",
+    "name": "Spike pit",
+    "group": "Dungeon",
+    "w": 2.0,
+    "d": 2.0,
+    "h": 0.64,
+    "side": 2.676,
+    "colour": "#605d59"
+  },
+  {
+    "id": "lever",
+    "name": "Lever",
+    "group": "Dungeon",
+    "w": 0.6,
+    "d": 0.35,
+    "h": 0.4,
+    "side": 1.209,
+    "colour": "#7b746d"
+  },
+  {
+    "id": "pressure-plate",
+    "name": "Pressure plate",
+    "group": "Dungeon",
+    "w": 0.95,
+    "d": 0.95,
+    "h": 0.21,
+    "side": 1.509,
+    "colour": "#8d8882"
+  },
+  {
+    "id": "grate",
+    "name": "Floor grate",
+    "group": "Dungeon",
+    "w": 1.0,
+    "d": 1.0,
+    "h": 0.43,
+    "side": 1.621,
+    "colour": "#746b5e"
+  },
+  {
+    "id": "portcullis",
+    "name": "Portcullis",
+    "group": "Dungeon",
+    "w": 2.0,
+    "d": 0.38,
+    "h": 1.5,
+    "side": 2.905,
+    "colour": "#8e8f76"
+  },
+  {
+    "id": "trapdoor",
+    "name": "Trapdoor",
+    "group": "Dungeon",
+    "w": 1.1,
+    "d": 1.05,
+    "h": 1.5,
+    "side": 2.005,
+    "colour": "#504c46"
+  },
+  {
+    "id": "spiral-stair",
+    "name": "Spiral stair",
+    "group": "Dungeon",
+    "w": 1.9,
+    "d": 1.88,
+    "h": 1.5,
+    "side": 2.805,
+    "colour": "#8b8777"
+  },
+  {
+    "id": "offering-altar",
+    "name": "Offering altar",
+    "group": "Temple and crypt",
+    "w": 2.0,
+    "d": 1.13,
+    "h": 1.5,
+    "side": 2.905,
+    "colour": "#baac9d"
+  },
+  {
+    "id": "sarcophagus",
+    "name": "Sarcophagus",
+    "group": "Temple and crypt",
+    "w": 2.1,
+    "d": 1.53,
+    "h": 1.26,
+    "side": 2.939,
+    "colour": "#767067"
+  },
+  {
+    "id": "coffin",
+    "name": "Coffin",
+    "group": "Temple and crypt",
+    "w": 1.8,
+    "d": 0.72,
+    "h": 0.91,
+    "side": 2.545,
+    "colour": "#78675c"
+  },
+  {
+    "id": "font",
+    "name": "Holy font",
+    "group": "Temple and crypt",
+    "w": 0.95,
+    "d": 0.95,
+    "h": 1.0,
+    "side": 1.721,
+    "colour": "#c3c5c1"
+  },
+  {
+    "id": "lectern",
+    "name": "Lectern",
+    "group": "Temple and crypt",
+    "w": 0.8,
+    "d": 0.6,
+    "h": 1.09,
+    "side": 1.594,
+    "colour": "#a69585"
+  },
+  {
+    "id": "statue",
+    "name": "Winged statue",
+    "group": "Temple and crypt",
+    "w": 1.7,
+    "d": 0.52,
+    "h": 1.5,
+    "side": 2.605,
+    "colour": "#92938a"
+  },
+  {
+    "id": "gargoyle",
+    "name": "Gargoyle",
+    "group": "Temple and crypt",
+    "w": 0.95,
+    "d": 0.9,
+    "h": 1.5,
+    "side": 1.855,
+    "colour": "#7c7b6f"
+  },
+  {
+    "id": "gravestone",
+    "name": "Gravestone",
+    "group": "Temple and crypt",
+    "w": 0.95,
+    "d": 0.99,
+    "h": 1.23,
+    "side": 1.818,
+    "colour": "#746758"
+  },
+  {
+    "id": "wagon",
+    "name": "Covered wagon",
+    "group": "Road and village",
+    "w": 3.6,
+    "d": 1.31,
+    "h": 1.5,
+    "side": 4.505,
+    "colour": "#9d958d"
+  },
+  {
+    "id": "handcart",
+    "name": "Handcart",
+    "group": "Road and village",
+    "w": 2.0,
+    "d": 1.14,
+    "h": 1.05,
+    "side": 2.784,
+    "colour": "#685949"
+  },
+  {
+    "id": "signpost",
+    "name": "Signpost",
+    "group": "Road and village",
+    "w": 0.8,
+    "d": 0.67,
+    "h": 1.5,
+    "side": 1.705,
+    "colour": "#716e5f"
+  },
+  {
+    "id": "market-stall",
+    "name": "Market stall",
+    "group": "Road and village",
+    "w": 2.6,
+    "d": 1.46,
+    "h": 1.5,
+    "side": 3.505,
+    "colour": "#b78f86"
+  },
+  {
+    "id": "forge",
+    "name": "Anvil and forge",
+    "group": "Road and village",
+    "w": 2.6,
+    "d": 2.6,
+    "h": 1.5,
+    "side": 3.508,
+    "colour": "#776f68"
+  },
+  {
+    "id": "trough",
+    "name": "Water trough",
+    "group": "Road and village",
+    "w": 1.7,
+    "d": 0.73,
+    "h": 0.63,
+    "side": 2.37,
+    "colour": "#6f6860"
+  },
+  {
+    "id": "haystack",
+    "name": "Haystack",
+    "group": "Road and village",
+    "w": 1.7,
+    "d": 1.8,
+    "h": 1.5,
+    "side": 2.708,
+    "colour": "#baa071"
+  },
+  {
+    "id": "beehives",
+    "name": "Beehives",
+    "group": "Road and village",
+    "w": 1.7,
+    "d": 1.04,
+    "h": 0.94,
+    "side": 2.454,
+    "colour": "#9d8870"
+  },
+  {
+    "id": "scarecrow",
+    "name": "Scarecrow",
+    "group": "Road and village",
+    "w": 1.2,
+    "d": 0.38,
+    "h": 1.22,
+    "side": 2.029,
+    "colour": "#7a6f63"
+  },
+  {
+    "id": "well",
+    "name": "Well",
+    "group": "Road and village",
+    "w": 1.4,
+    "d": 1.35,
+    "h": 0.93,
+    "side": 2.151,
+    "colour": "#57574c",
+    "kind": "well"
+  },
+  {
+    "id": "fountain",
+    "name": "Fountain",
+    "group": "Road and village",
+    "w": 2.8,
+    "d": 2.8,
+    "h": 1.5,
+    "side": 3.708,
+    "colour": "#657267"
+  },
+  {
+    "id": "gallows",
+    "name": "Gallows",
+    "group": "Road and village",
+    "w": 2.1,
+    "d": 2.76,
+    "h": 1.5,
+    "side": 3.667,
+    "colour": "#756656"
+  },
+  {
+    "id": "rowboat",
+    "name": "Rowboat",
+    "group": "Road and village",
+    "w": 2.8,
+    "d": 1.26,
+    "h": 0.66,
+    "side": 3.478,
+    "colour": "#72665c"
+  },
+  {
+    "id": "oak",
+    "name": "Great oak",
+    "group": "Wild",
+    "w": 3.4,
+    "d": 3.63,
+    "h": 1.5,
+    "side": 4.537,
+    "colour": "#455532"
+  },
+  {
+    "id": "plant",
+    "name": "Plant",
+    "group": "Wild",
+    "w": 0.9,
+    "d": 0.89,
+    "h": 0.64,
+    "side": 1.573,
+    "colour": "#6e834a",
+    "kind": "plant"
+  },
+  {
+    "id": "log",
+    "name": "Fallen log",
+    "group": "Wild",
+    "w": 2.2,
+    "d": 1.04,
+    "h": 0.73,
+    "side": 2.898,
+    "colour": "#857c5e"
+  },
+  {
+    "id": "boulder",
+    "name": "Boulder",
+    "group": "Wild",
+    "w": 1.6,
+    "d": 1.52,
+    "h": 1.26,
+    "side": 2.441,
+    "colour": "#93928c"
+  },
+  {
+    "id": "mushrooms",
+    "name": "Giant mushrooms",
+    "group": "Wild",
+    "w": 1.4,
+    "d": 1.02,
+    "h": 1.48,
+    "side": 2.3,
+    "colour": "#8795bb"
+  },
+  {
+    "id": "stump",
+    "name": "Tree stump",
+    "group": "Wild",
+    "w": 1.0,
+    "d": 0.94,
+    "h": 0.62,
+    "side": 1.666,
+    "colour": "#8f7f6e"
+  },
+  {
+    "id": "brambles",
+    "name": "Brambles",
+    "group": "Wild",
+    "w": 1.9,
+    "d": 1.52,
+    "h": 1.06,
+    "side": 2.687,
+    "colour": "#454a30"
+  },
+  {
+    "id": "skeleton",
+    "name": "Beast skeleton",
+    "group": "Wild",
+    "w": 2.2,
+    "d": 1.9,
+    "h": 0.67,
+    "side": 2.881,
+    "colour": "#968676"
+  },
+  {
+    "id": "web",
+    "name": "Spider web",
+    "group": "Wild",
+    "w": 2.1,
+    "d": 2.06,
+    "h": 0.78,
+    "side": 2.809,
+    "colour": "#8a8b8b"
+  },
+  {
+    "id": "stalagmites",
+    "name": "Stalagmites",
+    "group": "Wild",
+    "w": 1.4,
+    "d": 1.24,
+    "h": 1.5,
+    "side": 2.305,
+    "colour": "#807666"
+  }
+]

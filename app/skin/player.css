@@ -1,0 +1,64 @@
+/* Silver: the same window, materials only. */
+:root {
+  --gold: #dbe5f0;
+  --edge: #b9c9dc80;
+  --bg: var(--tex) 0 0/360px auto;
+}
+.frame {
+  border-color: transparent;
+  border-radius: 3px;
+  border-image: var(--frame) 62/14px stretch;
+  box-shadow: 0 3px 16px #000b;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+#me i {
+  position: relative;
+  box-shadow: 0 3px 7px #0009;
+}
+#me i::after {
+  content: '';
+  position: absolute;
+  inset: -11%;
+  background: var(--ring) 0 0/100% 100%;
+}
+#mode button[aria-pressed='true'] {
+  color: #fff;
+  box-shadow: none;
+  background: none;
+  border-image: var(--on) 0 62 fill/0 11px/0 3px stretch;
+}
+#operate {
+  color: #10161f;
+  border-color: transparent;
+  background: none;
+  box-shadow: 0 2px 15px #000c;
+  border-image: var(--primary) 0 62 fill/0 18px/0 5px stretch;
+}
+#operate svg {
+  color: #10161f;
+}
+#tip {
+  color: var(--cream);
+}
+#expand[aria-pressed='true'] {
+  color: #fff;
+}
+@media (hover: hover) {
+  button:hover:not(:disabled) {
+    color: #fff;
+  }
+  #operate:hover:not(:disabled) {
+    color: #10161f;
+  }
+}
+@media (max-width: 520px) {
+  #mode button[aria-pressed='true'] {
+    border-image-width: 0 8px;
+    border-image-outset: 0 2px;
+  }
+  #operate {
+    border-image-width: 0 15px;
+    border-image-outset: 0 9px;
+  }
+}

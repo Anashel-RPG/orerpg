@@ -1,0 +1,518 @@
+[
+  {
+    "key": "welcome",
+    "picture": "devices",
+    "section": 0,
+    "layout": "devices",
+    "pins": [],
+    "fr": [
+      "Une carte pour toute la table",
+      "Orrery vous permet de préparer une carte en privé et de la diffuser aux joueurs. Vous choisissez ce que chacun peut voir et ce qu’il peut déplacer.",
+      "Sur votre iPad, à gauche",
+      "Vous avez accès au donjon entier. Vous pouvez placer un loup de l’autre côté de la porte pendant que les joueurs examinent encore la bibliothèque.",
+      "Sur l’iPad du joueur, à droite",
+      "La personne qui incarne Ilyra déplace son pion et explore les endroits découverts par le groupe. Le loup reste caché jusqu’à ce que vous le révéliez.",
+      "Sur le téléviseur, en haut",
+      "Cet écran facultatif donne une vue commune à la table. L’illustration montre la disposition prévue. Pour l’essayer aujourd’hui, ouvrez les trois fenêtres sur le même ordinateur."
+    ],
+    "en": [
+      "One map for the whole table",
+      "Orrery lets you prepare a map privately and broadcast it to your players. You decide what each person can see and move.",
+      "Your tablet on the left",
+      "You can see the entire dungeon. Place a wolf behind the door while the players are still looking around the library.",
+      "Player tablet on the right",
+      "The player controlling Ilyra can move her token and look around. She sees what the group has discovered. The wolf stays hidden until you reveal it.",
+      "Optional TV above",
+      "This display gives everyone a common view. The picture shows the intended device setup. To try it today, open all three windows on the same computer."
+    ]
+  },
+  {
+    "key": "desktop",
+    "picture": "desktop",
+    "section": 0,
+    "layout": "screen",
+    "pins": [
+      [
+        7,
+        13
+      ],
+      [
+        50,
+        87
+      ],
+      [
+        92,
+        13
+      ]
+    ],
+    "fr": [
+      "Votre première séance",
+      "Au démarrage, la console du maître de jeu affiche la salle des astres. Les bords de la carte donnent accès à vos outils et aux commandes de diffusion.",
+      "À gauche, vous préparez la scène",
+      "Touchez Outils. Vous y trouverez les portraits, les créatures et les portes. Refermez le panneau avec la croix pour retrouver toute la largeur de la carte.",
+      "En bas, vous vous déplacez",
+      "Touchez les silhouettes pour retrouver le groupe. Le bouton voisin affiche toute la carte. Vous pouvez examiner une autre salle sans déplacer un seul pion.",
+      "À droite, vous ouvrez la table",
+      "Touchez Table. L’onglet Joueurs donne une fenêtre à chaque personnage. L’onglet Diffusion s’occupe de l’écran que tout le groupe regarde."
+    ],
+    "en": [
+      "Your first session",
+      "Open the GM console. It starts in the Hall of Stars. Take a moment to find the three places you will work.",
+      "Prepare the scene on the left",
+      "Tap Tools to find portraits, creatures and doors. Close the drawer with the cross to get the full width of the map back.",
+      "Move around from the bottom bar",
+      "Tap the silhouettes to find the party. The next button fits the entire map. You can inspect a room without moving a single token.",
+      "Open the table on the right",
+      "Tap Table. Players gives each character a window. Projector controls the screen everyone can see."
+    ]
+  },
+  {
+    "key": "players",
+    "picture": "players",
+    "section": 0,
+    "layout": "screen",
+    "pins": [
+      [
+        91,
+        12
+      ],
+      [
+        70,
+        37
+      ],
+      [
+        95,
+        34
+      ]
+    ],
+    "fr": [
+      "Donner la main à un joueur",
+      "Pour essayer les deux côtés de la table, ouvrez une fenêtre au nom d’Ilyra et placez-la à côté de votre console.",
+      "Ouvrir sa fenêtre",
+      "Dans Table, choisissez Joueurs. Touchez le portrait d’Ilyra. Si rien ne s’ouvre, autorisez le navigateur à ouvrir une nouvelle fenêtre pour cette page.",
+      "Laisser Ilyra se déplacer",
+      "Activez le bouton Peut jouer si nécessaire. La personne qui dirige Ilyra peut alors toucher une case accessible pour l’y envoyer. Elle ne peut déplacer que son pion.",
+      "Suspendre ses déplacements",
+      "Touchez Peut jouer. Le bouton affiche Observation. Ilyra peut encore regarder la carte. Pour lui rendre la main, réactivez le bouton et demandez au joueur de toucher Jouer."
+    ],
+    "en": [
+      "Give a player control",
+      "To try both sides of the table, open a window for Ilyra and place it next to the GM console.",
+      "Open the window",
+      "In Table choose Players. Tap Ilyra’s portrait. If nothing opens, allow your browser to open a new window for this page.",
+      "Let Ilyra move",
+      "With Can play enabled, Ilyra’s player can tap a reachable square to walk there. Everyone else keeps control of their own tokens.",
+      "Pause her movement",
+      "Tap Can play. The button changes to Look only. Ilyra can still look around. Enable the switch again and ask the player to tap Play to resume."
+    ],
+    "banner": "party"
+  },
+  {
+    "key": "projector",
+    "picture": "projector",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        68,
+        21
+      ],
+      [
+        68,
+        41
+      ],
+      [
+        95,
+        47
+      ]
+    ],
+    "fr": [
+      "Ce que voit le groupe",
+      "Le téléviseur ou le projecteur affiche une carte commune. Les spectateurs n’ont besoin ni d’un personnage ni des commandes du maître de jeu.",
+      "Vérifier l’image",
+      "Dans Table, ouvrez Diffusion. L’aperçu reprend le cadrage public. Vérifiez que les pièces encore secrètes et les salles inexplorées restent invisibles.",
+      "Ouvrir l’écran public",
+      "Touchez Écran public puis faites glisser la nouvelle fenêtre sur le téléviseur relié à l’ordinateur. Le groupe voit la carte sans vos panneaux de travail.",
+      "Garder une image à l’écran",
+      "Touchez Figer pour laisser au groupe le temps d’observer la salle. Les joueurs gardent la main dans leurs fenêtres. Touchez Reprendre pour actualiser le téléviseur."
+    ],
+    "en": [
+      "What the group sees",
+      "A TV or projector shows a shared map. Spectators need neither a character nor access to the GM controls.",
+      "Check the picture",
+      "Open Table and choose Projector. The preview shows the public frame. Check that secrets and unexplored rooms are hidden.",
+      "Open the shared screen",
+      "Tap Open spectator and drag the new window onto the TV connected to your computer. Everyone sees the map without your editing tools.",
+      "Hold the picture",
+      "Tap Freeze to give the group time to study the room. Players can still act in their windows. Tap Resume to update the TV."
+    ]
+  },
+  {
+    "key": "camera",
+    "picture": "camera",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        69,
+        42
+      ],
+      [
+        69,
+        52
+      ],
+      [
+        84,
+        76
+      ]
+    ],
+    "fr": [
+      "Suivre Ilyra ou garder le cadre",
+      "Quand Ilyra part en reconnaissance, le groupe peut la suivre à l’écran. Si vous préférez garder la porte en vue pendant son absence, fixez le cadre.",
+      "Suivre le pion",
+      "Dans Diffusion, ouvrez Caméra. Choisissez Suivre le pion. L’image accompagne le personnage actif et s’élargit pour inclure ses compagnons proches.",
+      "Garder la porte à l’écran",
+      "Choisissez Cadre fixe puis Cadrer sur la carte. Touchez le centre de la zone à montrer. Le rectangle couvre 32 cases sur 18. Aperçu vous ramène au panneau.",
+      "Confirmer le cadrage",
+      "Touchez Diffuser à la table pour appliquer le changement. Annuler rétablit le cadre précédent. La croix ou la touche Échap vous permet de quitter la sélection sur la carte."
+    ],
+    "en": [
+      "Follow Ilyra or hold the frame",
+      "When Ilyra scouts ahead the group can follow her on screen. To keep the doorway in view while she is away, lock the frame.",
+      "Follow the hero",
+      "In Projector open Camera. Choose Follow hero. The picture follows the active character and widens to include nearby companions.",
+      "Keep the doorway in view",
+      "Choose Fixed frame and then Choose on map. Tap the centre of the area you want. The rectangle covers 32 by 18 squares. Preview returns to the panel.",
+      "Confirm the change",
+      "Tap Send to table to apply the change. Reset restores the previous frame. Use the cross or Escape to leave the on-map picker."
+    ]
+  },
+  {
+    "key": "areas",
+    "picture": "areas",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        5,
+        89
+      ],
+      [
+        34,
+        69
+      ],
+      [
+        94,
+        12
+      ]
+    ],
+    "fr": [
+      "Changer de salle ou de carte",
+      "Les neuf salles du Labyrinthe appartiennent à la même carte. Vous pouvez passer de la bibliothèque au jardin sans interrompre la vue des joueurs.",
+      "Choisir la carte",
+      "Touchez Cartes pour ouvrir votre bibliothèque. Si vous choisissez le cimetière, il apparaît sur votre console. Les joueurs restent dans le donjon pendant vos préparatifs.",
+      "Retrouver une salle",
+      "Touchez Lieux pour voir les endroits mémorisés sur la carte ouverte. Choisissez le jardin des lanternes. Votre vue se centre sur l’arbre et les pions restent à leur place.",
+      "Montrer le nouveau décor",
+      "Pour faire passer le groupe au cimetière, choisissez cette carte puis ouvrez Table. Vérifiez l’aperçu dans Diffusion et touchez Diffuser à la table."
+    ],
+    "en": [
+      "Change room or change map",
+      "All nine halls belong to one map. You can inspect the garden while players are still looking at the library.",
+      "Choose a board",
+      "Tap Maps to open your library. Choose the cemetery to see it on your console. Your players stay in the dungeon while you prepare.",
+      "Find a room",
+      "Areas shows saved locations on the current board. Choose The Lantern Garden. Your view centres on the tree and the tokens stay in place.",
+      "Show the new setting",
+      "To bring everyone to the cemetery, select its map and open Table. Check the Projector preview and tap Send to table."
+    ],
+    "banner": "grove"
+  },
+  {
+    "key": "load",
+    "picture": "drop",
+    "section": 1,
+    "layout": "screen",
+    "pins": [],
+    "fr": [
+      "Recevoir une nouvelle carte",
+      "Un créateur vous a envoyé un fichier .orrery. Ce package contient la carte, les points de départ et les lieux que l’auteur a choisis pour vous.",
+      "Déposer le fichier",
+      "Depuis le dossier de téléchargement, faites glisser le fichier sur la console. Relâchez-le quand vous voyez « Déposez vos cartes ici ». Vous pouvez aussi toucher Cartes puis Importer.",
+      "Faire un essai en privé",
+      "Retrouvez les portraits avec le bouton du groupe. Sur cette carte, vous placez les pions librement. Les portes dessinées dans le décor restent fixes et toute la carte est visible.",
+      "Préparer la prochaine séance",
+      "La carte reste disponible dans Cartes pendant la séance. Gardez le fichier d’origine pour pouvoir l’importer de nouveau après avoir fermé ou rechargé la console."
+    ],
+    "en": [
+      "Receive a new map",
+      "A creator sent you an .orrery file. This package includes the map, starting points and locations the author chose for you.",
+      "Drop the file",
+      "Drag it from your downloads folder onto the console. Release when you see “Drop maps here”. You can also tap Maps and then Import pack.",
+      "Try it privately",
+      "Find the portraits with the party button. You can place tokens freely on this map. Doors painted into the scenery stay fixed and the whole board is visible.",
+      "Prepare for next time",
+      "The board stays in Maps for the session. Keep the file so you can import it again after closing or reloading the console."
+    ],
+    "banner": "maker"
+  },
+  {
+    "key": "focus",
+    "picture": "focus",
+    "section": 2,
+    "layout": "screen",
+    "pins": [
+      [
+        36,
+        48
+      ],
+      [
+        47,
+        87
+      ],
+      [
+        66,
+        95
+      ]
+    ],
+    "fr": [
+      "Déplacer un personnage",
+      "Vous pouvez déplacer vous-même les personnages des joueurs. Dans le Labyrinthe, Orrery calcule le chemin entre la position du pion et la case que vous touchez.",
+      "Choisir Ilyra",
+      "Touchez son pion sur la carte ou son portrait dans Outils. Un cercle doré l’entoure. Son portrait reste au bas de la console tant que vous la dirigez.",
+      "Faire plusieurs étapes",
+      "Touchez une case libre. Quand Ilyra l’a rejointe, touchez la suivante. Vous pouvez aussi faire glisser le pion et le relâcher au centre d’une autre case.",
+      "Reprendre la carte",
+      "Touchez la croix près du portrait ou appuyez sur Échap. Vous pouvez maintenant toucher un autre personnage. Pour faire défiler le décor, glissez sur le sol."
+    ],
+    "en": [
+      "Move a character",
+      "You can move player characters yourself. In the Labyrinth, Orrery finds a route from the token to the square you tap.",
+      "Choose Ilyra",
+      "Tap her token or select her portrait in Tools. A gold ring surrounds her. Her portrait stays at the bottom of the console while you control her.",
+      "Move in stages",
+      "Tap a free square. When Ilyra reaches it, tap the next one. You can also drag her token and release it over another square.",
+      "Return to the map",
+      "Tap the cross by her portrait or press Escape. Select another character whenever you wish. Drag the floor to pan."
+    ]
+  },
+  {
+    "key": "gates",
+    "picture": "gates",
+    "section": 2,
+    "layout": "screen",
+    "pins": [
+      [
+        13,
+        31
+      ],
+      [
+        32,
+        58
+      ],
+      [
+        42,
+        89
+      ]
+    ],
+    "fr": [
+      "Ouvrir le passage",
+      "Une porte fermée coupe la ligne de vue dans le Labyrinthe. Ouvrez la porte de la bibliothèque et regardez le couloir apparaître dans la fenêtre d’Ilyra.",
+      "Repérer les portes",
+      "Touchez Outils puis Portes. Les charnières ressortent en doré. Avec une souris, le pointeur change au passage sur une porte et indique ce que le clic fera.",
+      "Faire pivoter le battant",
+      "Touchez le battant ou la charnière. Si un pion gêne le mouvement, déplacez-le puis réessayez. Un deuxième appui referme la porte.",
+      "Regarder du côté du joueur",
+      "Le groupe voit maintenant le couloir derrière la porte. Si vous refermez la porte, les endroits déjà explorés restent assombris derrière elle."
+    ],
+    "en": [
+      "Open the passage",
+      "A closed door blocks sight in the Labyrinth. Open the library door and watch the corridor appear in Ilyra’s window.",
+      "Find a door",
+      "Open Tools and tap Doors. Hinges light up in gold. With a mouse, hovering over a door changes the pointer and tells you what clicking will do.",
+      "Swing the door",
+      "Tap the door or hinge. If a token blocks the swing, move it and try again. A second tap closes the door.",
+      "Check the player view",
+      "The group can now see along the open passage. If you close the door, explored areas behind it stay dim."
+    ],
+    "banner": "threshold"
+  },
+  {
+    "key": "figures",
+    "picture": "figures",
+    "section": 2,
+    "layout": "screen",
+    "pins": [
+      [
+        6,
+        19
+      ],
+      [
+        27,
+        23
+      ],
+      [
+        25,
+        43
+      ]
+    ],
+    "fr": [
+      "Préparer une rencontre",
+      "Vous voulez placer deux loups et un coffre derrière la porte. Les pièces que vous ajoutez sont cachées au départ. Vous pouvez donc tout disposer pendant que les joueurs regardent ailleurs.",
+      "Choisir une créature",
+      "Dans Outils, ouvrez Créatures et objets. Sous Créatures, touchez le loup géant. Le panneau se referme et le loup apparaît dans la barre du bas.",
+      "Placer les deux loups",
+      "Touchez une case libre pour le premier loup puis une autre pour le second. La croix termine le placement. Revenez au panneau et choisissez le coffre sous Objets.",
+      "Retrouver une pièce",
+      "La liste Sur la carte regroupe les pièces que vous avez posées. Touchez le nom du second loup pour le sélectionner même si vous avez perdu sa trace."
+    ],
+    "en": [
+      "Prepare an encounter",
+      "You want two wolves and a chest behind the door. New pieces start hidden so you can arrange the room while the group looks elsewhere.",
+      "Choose a creature",
+      "Open Tools and select Monsters & objects. Under Monsters tap the dire wolf. The drawer closes to give you space on the board.",
+      "Place both wolves",
+      "Tap a free square for the first wolf and another for the second. Use the cross to finish. Return to the panel and pick a chest under Objects.",
+      "Find a piece",
+      "On map lists the pieces you placed. Tap the name of the second wolf to select it even if you lost track of it."
+    ]
+  },
+  {
+    "key": "selection",
+    "picture": "selection",
+    "section": 2,
+    "layout": "screen",
+    "pins": [
+      [
+        25,
+        39
+      ],
+      [
+        59,
+        88
+      ],
+      [
+        49,
+        88
+      ]
+    ],
+    "fr": [
+      "Révéler le premier loup",
+      "Ilyra vient d’ouvrir la porte. Vous voulez montrer le loup près du seuil et garder le second à l’abri des regards.",
+      "Reconnaître une pièce cachée",
+      "Touchez le premier loup. Vous voyez la mention Caché au-dessus de lui. Vous pouvez encore toucher une autre case pour le déplacer.",
+      "Choisir le moment",
+      "Touchez Révéler. Les joueurs voient le loup si la case est dans leur champ de vision. Le second reste caché. Masquer vous permet de retirer le premier de leur vue.",
+      "Garder une trace",
+      "Les boutons − et + règlent le compteur de points de vie à votre convenance. Pour un coffre, Ouvrir et Fermer changent son apparence. La corbeille retire la pièce."
+    ],
+    "en": [
+      "Reveal the first wolf",
+      "Ilyra has opened the door. Show the wolf by the threshold while keeping the other one out of sight.",
+      "Recognise a hidden piece",
+      "Tap the first wolf. Hidden appears above it. You can still move it by tapping another square.",
+      "Choose the moment",
+      "Tap Reveal. Players can see the wolf if its square is in view. The second stays hidden. Hide takes the first wolf out of view again.",
+      "Keep track",
+      "Use − and + to adjust the hit point counter as you wish. On a chest, Open and Close change its appearance. The bin removes the piece."
+    ]
+  },
+  {
+    "key": "effects",
+    "picture": "effects",
+    "section": 3,
+    "layout": "screen",
+    "pins": [
+      [
+        13,
+        16
+      ],
+      [
+        27,
+        22
+      ],
+      [
+        30,
+        59
+      ]
+    ],
+    "fr": [
+      "Un signal pour un piège",
+      "Vous aimeriez qu’une flamme apparaisse au pied du coffre. Dans le Labyrinthe, vous pouvez associer cette animation à un piège ou à un sort de votre choix.",
+      "Donner un nom à l’effet",
+      "Dans Outils, touchez Modifier les animations. Remplacez Flamme par Balise. L’icône garde la même animation et le même accompagnement sonore. Le nom reste en mémoire pendant la séance.",
+      "Définir la portée",
+      "Inscrivez 4 dans la colonne Cases et enregistrez. Les cases disponibles se trouvent à quatre cases ou moins du personnage actif. Les murs, les piliers et les limites de la salle bloquent l’effet.",
+      "Déclencher l’alarme",
+      "Dans Outils, touchez Balise puis la case du coffre si elle est éclairée. Vous décidez du moment et des conséquences. Aucun compteur ne change automatiquement."
+    ],
+    "en": [
+      "A cue for a trap",
+      "You want a flame at the foot of the chest. In the Labyrinth, use that animation for a trap or a spell of your choosing.",
+      "Name the effect",
+      "In Tools tap Edit animations. Rename Flame to Beacon. Its picture and sound stay the same. The label lasts for the session.",
+      "Set the reach",
+      "Enter 4 under Squares and save. Targets must be within four squares of the active character. Walls, pillars and room boundaries block the effect.",
+      "Trigger the alarm",
+      "In Tools tap Beacon and then the chest square if it is highlighted. You decide when it happens and what follows. Counters stay unchanged."
+    ],
+    "appendix": "I"
+  },
+  {
+    "key": "dice",
+    "picture": "gm-dice",
+    "section": 3,
+    "layout": "screen",
+    "pins": [],
+    "fr": [
+      "Les dés du maître de jeu",
+      "Quand vous avez besoin d’un résultat discret, ouvrez le plateau de dés dans Outils. Les joueurs et les spectateurs continuent de voir la carte.",
+      "Préparer le lancer",
+      "Choisissez le type de dé. Le nombre de dés indique combien vous en lancez ensemble. Le modificateur ajoute ou soustrait une valeur une seule fois au total.",
+      "Lancer les dés",
+      "Touchez le plateau ou le bouton Lancer. La face qui s’immobilise correspond au résultat inscrit à droite. Pour un d100, lisez les dizaines puis les unités. Un double zéro et un zéro donnent 100.",
+      "Relire un résultat",
+      "Le plateau conserve vos huit derniers lancers pendant la séance. Effacer vide votre historique. La croix vous ramène à la carte."
+    ],
+    "en": [
+      "GM dice",
+      "For a private roll, open Dice tray in Tools. Players and spectators keep seeing the map.",
+      "Prepare a roll",
+      "Choose a die. Dice sets how many to roll together. The modifier adds to or subtracts from the total once.",
+      "Roll the dice",
+      "Tap the tray or Roll. The face that comes to rest matches the result on the right. For d100 read tens followed by units. A 00 and a 0 mean 100.",
+      "Check a result",
+      "The tray remembers your last eight rolls during the session. Clear empties your history. The cross returns you to the board."
+    ],
+    "appendix": "II",
+    "banner": "dice-art"
+  },
+  {
+    "key": "community",
+    "picture": "grove",
+    "section": 3,
+    "layout": "closing",
+    "pins": [],
+    "fr": [
+      "Les outils à venir",
+      "Cette première version vous laisse décider ce que signifie un lancer ou une animation. Les prochains outils garderont cette liberté.",
+      "Vos sorts et vos pièges",
+      "Nous prévoyons des palettes que vous pourrez adapter à votre jeu. Vous pourrez notamment préparer un déclencheur invisible sur une case et choisir l’animation qui lui est associée.",
+      "Les cartes de la communauté",
+      "La place de marché permettra aux créateurs d’héberger leurs cartes. Vous pourrez consulter les aperçus et choisir un package pour votre prochaine séance.",
+      "Une première salle gratuite",
+      "Nous voulons offrir une salle prête à diffuser avec ses fichiers de création. Vous pourrez la reprendre telle quelle ou la transformer avec ChatGPT."
+    ],
+    "en": [
+      "Tools on the way",
+      "In this first release you decide what each roll or animation means. We intend to preserve that freedom as new tools arrive.",
+      "Your spells and traps",
+      "We plan custom palettes for your game. One idea is to set a hidden trigger on a square and choose the animation it activates.",
+      "Community maps",
+      "A marketplace will let creators host their maps. You will be able to preview and choose a package for your next session.",
+      "A free first room",
+      "We want to offer a ready-to-broadcast room with its source files. Use it as it stands or adapt it with ChatGPT."
+    ],
+    "appendix": "III"
+  }
+]

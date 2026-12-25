@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080f16">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Orrery · Game Master</title>
+<!--STYLE-->
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<canvas id="glass" aria-label="Game Master map. Drag to pan, pinch to zoom. Tap a gate or select a hero."></canvas>
+<div id="controls">
+ <div id="left" class="strip"></div>
+ <div id="right" class="strip"></div>
+ <aside id="drawer" aria-label="Map controls" hidden>
+   <header><button id="back" aria-label="Back to tools" hidden></button><h1 id="heading"></h1><button id="close" aria-label="Close drawer"></button></header>
+   <div id="inside"></div><footer id="foot" hidden></footer>
+ </aside>
+ <div id="notice" role="status" hidden></div>
+ <div id="dock"></div>
+ <section id="ribbon" aria-label="Maps and areas" hidden></section>
+ <div id="commands" hidden></div>
+ <div id="tiptext" role="tooltip" hidden></div>
+ <dialog id="reader" aria-label="Field guide"></dialog>
+</div>
+<div id="loading"><strong>Orrery</strong><i></i></div>
+<dialog id="collection" aria-labelledby="catalog-title"></dialog>
+<dialog id="partyEditor" aria-label="Party"></dialog>
+<dialog id="makeMap" aria-label="New map"></dialog>
+<div id="making" role="status"></div>
+<!--SCRIPT-->
+</body>
+</html>

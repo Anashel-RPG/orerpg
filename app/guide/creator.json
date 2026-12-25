@@ -1,0 +1,379 @@
+[
+  {
+    "key": "vision",
+    "picture": "vault",
+    "section": 0,
+    "layout": "opening",
+    "pins": [],
+    "fr": [
+      "Un donjon à votre image",
+      "« Quand la porte s’ouvre, je veux que les joueurs aperçoivent une sphère de cuivre au-dessus d’un puits de lumière. »",
+      "Tout commence par cette phrase",
+      "Vous pouvez décrire une scène à ChatGPT même si vous n’avez jamais ouvert Blender. C’est vous qui décidez de ce que les joueurs découvriront en entrant.",
+      "De votre idée à une carte",
+      "Dans cet atelier, nous appelons Astra l’assistant OpenAI qui travaille dans le dossier de création. Vous lui parlez. Il dessine le plan, construit la salle dans Blender et vous montre le résultat.",
+      "Une salle à partager",
+      "Nous allons suivre la création de la salle des astres. À la fin, vous aurez une carte que le maître de jeu pourra ouvrir dans Orrery et diffuser à toute sa table."
+    ],
+    "en": [
+      "A dungeon of your own",
+      "“When the door opens, I want the players to glimpse a copper sphere above a well of light.”",
+      "Start with that sentence",
+      "You can describe a scene to ChatGPT even if you have never opened Blender. You decide what the players discover when they walk in.",
+      "From an idea to a map",
+      "In this workshop, Astra is our name for the OpenAI assistant working in your project folder. It draws a plan, builds the room in Blender and shows you the result.",
+      "A room to share",
+      "We’ll follow the making of the Hall of Stars. By the end you’ll have a map a game master can open in Orrery and show the whole table."
+    ]
+  },
+  {
+    "key": "flow",
+    "picture": "steps",
+    "section": 0,
+    "layout": "steps",
+    "pins": [],
+    "fr": [
+      "Du plan à la table",
+      "Vous allez voir la même salle sous trois formes. À chaque étape, vous pourrez demander une correction avant de poursuivre.",
+      "Le plan montre où passer",
+      "Vous décrivez les lieux à ChatGPT. Astra en tire un plan. Demandez-lui de vérifier que les quatre personnages peuvent rejoindre l’autel à partir de l’entrée.",
+      "La maquette donne du relief",
+      "Vous choisissez une ambiance parmi les études de Sunburst. Astra confie la construction à Blender et vous montre comment cette lumière tombe sur les marches et les piliers.",
+      "La carte sert à jouer",
+      "Quand le résultat vous plaît, Astra prépare un fichier .orrery. Le maître de jeu le dépose dans sa console. Après la diffusion, chaque joueur retrouve son pion dans la nouvelle salle."
+    ],
+    "en": [
+      "From plan to table",
+      "You will see the same room in three forms. At each stage you can ask for a change before going on.",
+      "The plan shows where to walk",
+      "Describe the place to ChatGPT. Astra proposes a layout. Ask it to check that each of the four characters can reach the altar from the entrance.",
+      "The model adds depth",
+      "Choose a mood from the Sunburst studies. Astra asks Blender to build the room and shows how the light falls on the steps and pillars.",
+      "The board is for play",
+      "When you are happy with the result, Astra prepares an .orrery file. The GM drops it onto the console. Players can then explore the room with their own tokens."
+    ]
+  },
+  {
+    "key": "halls",
+    "picture": "halls",
+    "section": 1,
+    "layout": "brief",
+    "pins": [],
+    "fr": [
+      "Votre première demande",
+      "Nous allons aménager la salle des astres dans la partie ouest du Labyrinthe des neuf salles. Le reste du donjon restera intact.",
+      "Où écrire votre demande",
+      "Ouvrez le dossier d’Orrery dans Codex, l’agent OpenAI qui peut travailler sur votre ordinateur. Un autre agent de programmation convient aussi. Vous pouvez préparer votre idée dans ChatGPT et la lui transmettre ici.",
+      "Ce qu’Astra trouve dans le dossier",
+      "Le fichier AGENTS.md lui indique comment utiliser les outils d’Orrery. Le dossier contient un plan de départ et la méthode à suivre pour produire une carte qui s’ouvrira dans la console.",
+      "Ce que vous recevrez",
+      "Demandez à voir le plan en premier. Vous pourrez encore déplacer une porte ou élargir le passage avant de choisir les matériaux."
+    ],
+    "en": [
+      "Your first request",
+      "We will work on the Hall of Stars in the western wing of the Labyrinth of Nine Halls. The rest of the dungeon will stay intact.",
+      "Where to write",
+      "Open the Orrery folder in Codex, the OpenAI agent that can work on your computer. Another coding agent works too. You can start the idea in ChatGPT and give it to the agent here.",
+      "What Astra finds",
+      "AGENTS.md explains how to use Orrery’s tools. The folder includes a starting plan and a method for producing a map that the GM console can open.",
+      "What comes back",
+      "Ask for the layout first. You can still move a door or widen a passage before choosing materials."
+    ],
+    "example": {
+      "fr": "Votre demande à ChatGPT",
+      "en": "What to ask ChatGPT",
+      "text": {
+        "fr": "Lis AGENTS.md. Dessine une salle des astres. Je veux une entrée à l’ouest pour quatre personnages et un puits au centre. On doit pouvoir le contourner pour rejoindre l’autel à l’est. Montre-moi le plan.",
+        "en": "Read AGENTS.md. Draw a hall of stars. I want a western entrance with four starts and a well in the middle. We should be able to walk around the well to reach the eastern altar. Show me the plan."
+      }
+    }
+  },
+  {
+    "key": "plan",
+    "picture": "layout",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        9,
+        61
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        90,
+        53
+      ]
+    ],
+    "fr": [
+      "Par où entrent les joueurs ?",
+      "Voici le plan que vous obtenez pour la salle des astres. Suivez le trajet du groupe de gauche à droite.",
+      "À l’ouest, l’escalier",
+      "Les quatre points marquent l’arrivée du groupe. Sur votre demande, Astra a réservé assez d’espace pour que chaque pion occupe sa propre case.",
+      "Au centre, le puits",
+      "La salle s’élargit autour du bassin. Les deux passages permettent de le contourner. Indiquez celui que vous aimeriez voir dès l’entrée.",
+      "À l’est, l’autel",
+      "L’autel sert de point de repère pour vérifier les accès. Demandez à Astra de suivre un chemin depuis chacun des quatre départs en supposant les portes ouvertes."
+    ],
+    "en": [
+      "Where do players enter?",
+      "Here is the plan for the Hall of Stars. Follow the party from left to right.",
+      "West stairs",
+      "The four dots mark the party’s arrival. Astra has left enough space for each token to have its own square.",
+      "Central well",
+      "The room opens out around the basin. Two passages lead around it. Tell Astra which one should catch the eye from the doorway.",
+      "Eastern altar",
+      "The altar is the destination for checking access. Ask Astra to follow a route from each starting point with the doors open."
+    ]
+  },
+  {
+    "key": "registration",
+    "picture": "routes",
+    "section": 1,
+    "layout": "wide",
+    "pins": [],
+    "fr": [
+      "Un pilier change le trajet",
+      "Le passage du bas paraît immense. Vous aimeriez le resserrer. Que se passera-t-il si un pilier avance vers le puits ?",
+      "Ce que vous demandez",
+      "« Déplace le pilier du haut à gauche vers le bord sud du bassin. Garde le plan d’origine pour que je puisse comparer les deux. »",
+      "Ce qu’Astra vérifie",
+      "Astra modifie une copie et lance le même test sur les deux plans. Depuis le premier départ, le chemin passe de 28 à 30 cases. Les trois autres trajets s’allongent aussi de deux cases.",
+      "Votre décision",
+      "Les deux plans permettent de rejoindre l’autel. Pour cette salle, gardons le passage plus large. Demandez à Astra de reprendre le premier plan pour la suite."
+    ],
+    "en": [
+      "One pillar changes the route",
+      "The southern passage feels too wide. What would happen if a pillar moved closer to the well?",
+      "What to ask",
+      "“Move the upper left pillar to the south side of the basin. Keep the original plan so I can compare them.”",
+      "What Astra checks",
+      "Astra edits a copy and runs the same check on both plans. The first route grows from 28 to 30 squares. The other three grow by two squares as well.",
+      "Your decision",
+      "Both plans still work. For this room let’s keep the wider passage. Ask Astra to use the original plan from here on."
+    ]
+  },
+  {
+    "key": "sunburst",
+    "picture": "ideas",
+    "section": 2,
+    "layout": "studies",
+    "pins": [],
+    "fr": [
+      "Quelle lumière vous attire ?",
+      "Astra part du plan pour préparer deux essais avec Sunburst, l’outil de création d’images. Vous choisissez ce qui mérite de rester dans le décor.",
+      "La chaleur des torches",
+      "Dans la première étude, les flammes attirent le regard vers les murs. On distingue bien la bibliothèque et l’autel. La lueur bleue reste près du puits.",
+      "Le reflet du bassin",
+      "Dans la seconde, le bleu gagne les dalles. La sphère devient le premier objet que l’on remarque en entrant. C’est l’effet que nous cherchions.",
+      "Votre réponse à Astra",
+      "« Garde les reflets bleus de la deuxième image et la lumière chaude de la bibliothèque. Je veux encore distinguer les cases près de la porte. »"
+    ],
+    "en": [
+      "Which light draws your eye?",
+      "You have chosen the plan. These studies show what happens when the lighting changes in the same room.",
+      "Torchlight",
+      "In the first study the flames draw the eye to the walls. The library and altar are easy to see. Blue light stays close to the well.",
+      "Light from the basin",
+      "In the second study blue spills onto the tiles. The sphere becomes the first thing you notice from the doorway. That is the effect we wanted.",
+      "Your answer to Astra",
+      "“Keep the blue reflections from the second image and the warm library light. I still want to see each square by the door.”"
+    ]
+  },
+  {
+    "key": "clay",
+    "picture": "clay",
+    "section": 2,
+    "layout": "wide",
+    "pins": [],
+    "fr": [
+      "Comment Astra dirige Blender",
+      "Le dessin choisi donne le ton. Pour construire la salle, Astra reprend le plan dont vous avez vérifié les passages.",
+      "La méthode fournie avec Orrery",
+      "Le kit fixe la taille des cases et la position des murs. Il fournit à Astra un script qui transforme chaque élément du plan en objet dans Blender.",
+      "La première image",
+      "Astra lance Blender sur votre ordinateur et vous présente cette maquette sans peinture. Le relief suffit pour repérer un pilier mal placé ou une porte trop étroite.",
+      "Ce que vous pouvez corriger",
+      "Demandez à voir la porte ouverte et fermée. Si elle traverse un mur, Astra corrige le point autour duquel elle pivote. Blender produit alors une nouvelle vue du même seuil."
+    ],
+    "en": [
+      "How Astra directs Blender",
+      "The study sets the mood. To build the room Astra returns to the layout you checked for access.",
+      "Orrery’s method",
+      "The kit fixes the size of each square and the position of the walls. It gives Astra a script that turns each element of the plan into a Blender object.",
+      "The first image",
+      "Astra runs Blender on your computer and presents this unpainted model. The shapes alone let you spot a misplaced column or a narrow doorway.",
+      "What you can change",
+      "Ask to see a door open and closed. If it passes through a wall, Astra corrects its pivot. Blender renders the same threshold again."
+    ],
+    "banner": "gate"
+  },
+  {
+    "key": "views",
+    "picture": "gate",
+    "section": 2,
+    "layout": "perspectives",
+    "pins": [],
+    "fr": [
+      "Ce que l’on voit depuis la porte",
+      "La maquette est prête. Astra ajoute le bassin, les anneaux de cuivre et les lampes dans une copie de la scène. Vous pouvez enfin vérifier votre idée de départ.",
+      "Depuis le seuil",
+      "La lumière passe entre l’eau et les anneaux. On comprend que la sphère flotte. Si le pilier masquait le centre, vous pourriez demander à Astra de changer sa position.",
+      "Depuis la galerie",
+      "Le second angle montre les reflets sur le cuivre. Les deux vues proviennent du même fichier Blender. Le vôtre reste à côté de la carte sous le nom map.blend.",
+      "Pour la carte de jeu",
+      "Ces perspectives servent à juger le décor. Le maître de jeu a besoin d’une vue verticale pour que le centre des pions coïncide avec celui des cases."
+    ],
+    "en": [
+      "What the doorway reveals",
+      "The model is ready. Astra adds the pool, brass rings and lamps to a copy of the scene. Now you can check the idea you started with.",
+      "From the threshold",
+      "Light passes between the water and the rings. The sphere appears to float. If the pillar blocked the centre you could ask Astra to move it.",
+      "From the gallery",
+      "The second angle reveals the reflections on the brass. Both views come from the same Blender file. Yours is kept beside the map as map.blend.",
+      "For the game board",
+      "The perspectives help you judge the scenery. The GM needs an overhead view so that the tokens line up with the squares."
+    ],
+    "second": "reverse"
+  },
+  {
+    "key": "floor",
+    "picture": "finishing",
+    "section": 2,
+    "layout": "wide",
+    "pins": [],
+    "fr": [
+      "Les dernières retouches",
+      "Une image peut être magnifique à hauteur des yeux et difficile à lire sur une tablette. C’est sur la vue de dessus que vous déciderez si la carte est prête.",
+      "Un sol à la bonne échelle",
+      "Astra utilise la maquette comme référence pour la peinture du sol avec OpenAI. Blender pose cette image sous les murs et les piliers. Chaque dalle garde sa place sur les cases.",
+      "Une correction à la fois",
+      "« Réduis le reflet bleu devant la porte. Garde la lumière du bassin et montre-moi la même vue. » Vous pouvez alors comparer les joints des dalles sans que le cadrage ait changé.",
+      "La dernière vérification",
+      "Demandez une vue de dessus et une vue inclinée. Le sommet d’un pilier semble se déplacer avec la perspective. Son pied doit rester posé sur la même dalle."
+    ],
+    "en": [
+      "Finishing touches",
+      "A scene that looks beautiful at eye level can be hard to read on a tablet. Use the overhead image to decide whether the board is ready.",
+      "A floor that fits",
+      "Astra uses the blockout as a reference for the OpenAI floor painting. Blender lays the image under the walls and pillars. Each stone keeps its place on the squares.",
+      "One change at a time",
+      "“Reduce the blue reflection by the door. Keep the light in the basin and show me the same view.” Now you can compare tile seams without a change of angle.",
+      "A last check",
+      "Ask for an overhead image and a tilted one. The top of a pillar shifts with perspective. Its base should stay on the same tile."
+    ]
+  },
+  {
+    "key": "imported",
+    "picture": "registration",
+    "section": 3,
+    "layout": "screen",
+    "pins": [],
+    "fr": [
+      "Le fichier à remettre au MJ",
+      "Votre salle est prête. Demandez à Astra de préparer le package de la salle des astres et de vérifier qu’il s’ouvre dans Orrery.",
+      "Un seul fichier pour la table",
+      "Astra assemble la vue du dessus et les données de la carte. Le package .orrery contient aussi les points de départ, les lumières et les raccourcis vers chaque lieu.",
+      "Deux versions à essayer",
+      "Elles sont dans le dossier examples. La version r1 contient la maquette. Choisissez orrery-vault-r2.orrery pour obtenir le sol peint. La grille privée du MJ vous permet de vérifier l’alignement des cases.",
+      "Ce que vous conservez",
+      "Gardez la scène Blender et le plan dans votre dossier de création. Vous pourrez rouvrir le projet pour agrandir la salle sans demander au MJ de modifier son fichier."
+    ],
+    "en": [
+      "The file for your GM",
+      "The room is ready. Ask Astra to prepare the Hall of Stars package and check that it opens in Orrery.",
+      "One file for the table",
+      "The .orrery package contains the overhead board, four starting positions, lights and bookmarks the GM can reach with a tap.",
+      "Two versions to try",
+      "Both are in the examples folder. Revision r1 contains the blockout. Choose orrery-vault-r2.orrery for the painted floor. The GM’s private grid lets you check tile alignment.",
+      "What to keep",
+      "Keep the Blender scene and plan in your own project folder. You can reopen the room to expand it without asking the GM to edit the file."
+    ]
+  },
+  {
+    "key": "maps",
+    "picture": "drop",
+    "section": 3,
+    "layout": "screen",
+    "pins": [],
+    "fr": [
+      "Déposer la carte dans Orrery",
+      "Ouvrez la console du maître de jeu. Vous allez importer la salle dans votre espace de travail avant de la montrer au groupe.",
+      "Depuis le dossier des exemples",
+      "Ouvrez le dossier examples. Faites glisser le fichier orrery-vault-r2.orrery sur la carte. Quand le message « Déposez vos cartes ici » apparaît, relâchez le fichier.",
+      "Sur un écran tactile",
+      "Vous pouvez aussi toucher Cartes puis Importer et choisir le même fichier. La salle s’affiche sur votre console. Les joueurs voient encore la carte précédente.",
+      "Ce que vous pouvez essayer",
+      "Déplacez un pion sur le sol peint. Sur cet exemple, vous le posez librement. Le calcul des trajets, les portes mobiles et le brouillard de guerre viennent avec les cartes intégrées et avec celles que peint Orrery."
+    ],
+    "en": [
+      "Drop the board into Orrery",
+      "Open the GM console. You are going to load the room privately before showing it to the group.",
+      "From the examples",
+      "Open the examples folder. Drag orrery-vault-r2.orrery onto the board. Release it when “Drop maps here” appears.",
+      "On a touch screen",
+      "You can also tap Maps, then Import pack and choose the same file. The room appears on your console. Players still see the previous map.",
+      "Try it",
+      "Place a token on the painted floor. This sample uses manual placement. Automatic paths, moving doors and fog of war come with the built-in maps and with the maps Orrery paints."
+    ],
+    "banner": "maker"
+  },
+  {
+    "key": "send",
+    "picture": "send",
+    "section": 3,
+    "layout": "duo",
+    "pins": [],
+    "fr": [
+      "La salle arrive à la table",
+      "Il reste une question avant de partager votre création. Que verra une personne qui ouvre la carte pour la première fois ?",
+      "Sur la console du MJ",
+      "Ouvrez Table puis Diffusion. L’aperçu vous permet de vérifier le cadrage de départ. Vous pouvez encore l’ajuster dans Caméra.",
+      "Dans la fenêtre d’Ilyra",
+      "Ouvrez Joueurs et touchez Ilyra. Revenez à Diffusion et touchez Diffuser à la table. La fenêtre d’Ilyra doit maintenant montrer la salle et son pion près de l’escalier.",
+      "Chez un autre maître de jeu",
+      "Pour partager votre propre carte, transmettez le fichier .orrery avec son aperçu et ses conditions de réutilisation. Le destinataire pourra le déposer dans sa console à son tour."
+    ],
+    "en": [
+      "The room reaches the table",
+      "One question remains before you share your work. What will someone see when they open this map for the first time?",
+      "On the GM console",
+      "Open Table, then Projector. Check the starting frame in the preview. You can still adjust it in Camera.",
+      "In Ilyra’s window",
+      "Open Players and tap Ilyra. Return to Projector and tap Send to table. Ilyra’s window should now show the room and her token near the stairs.",
+      "At another table",
+      "Share your own map by sending the .orrery file with a preview and your terms of use. The other GM can drop it onto their console."
+    ],
+    "second": "received"
+  },
+  {
+    "key": "community",
+    "picture": "grove",
+    "section": 4,
+    "layout": "closing",
+    "pins": [],
+    "fr": [
+      "Des cartes à partager",
+      "Un autre groupe pourrait découvrir votre salle et imaginer un jardin derrière l’autel. Nous aimerions qu’il puisse à son tour vous en ouvrir les portes.",
+      "Ce que vous pouvez partager",
+      "Donnez le package à la personne qui veut jouer. Pour un créateur qui souhaite prolonger votre donjon, joignez le plan, les sources Blender et les crédits que vous avez le droit de transmettre.",
+      "La place de marché",
+      "Nous prévoyons un catalogue où chacun pourra héberger ses créations. Une fiche présentera les images, le nom de l’auteur, les versions et les conditions de réutilisation.",
+      "Une première salle gratuite",
+      "Nous voulons proposer une salle complète que chacun pourra modifier. Vous pouvez déjà réutiliser les cartes livrées avec Orrery. Citez « Orrery by Anashel »."
+    ],
+    "en": [
+      "Maps worth sharing",
+      "Another group might discover your room and imagine a garden beyond the altar. We would love for them to open its gates to you in turn.",
+      "What to share",
+      "Give a GM the package to play. For a creator who wants to extend your dungeon, include the plan, Blender sources and credits that you have permission to distribute.",
+      "The marketplace",
+      "We plan to host community creations in a catalogue. Each listing will include pictures, author, revisions and terms of reuse.",
+      "A free first download",
+      "We aim to offer a complete room anyone can adapt. You may already reuse the maps shipped with Orrery. Credit “Orrery by Anashel”."
+    ],
+    "appendix": "I"
+  }
+]

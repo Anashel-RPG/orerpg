@@ -1,0 +1,110 @@
+[
+  {
+    "title": "Le Labyrinthe des neuf salles",
+    "group": "donjon",
+    "summary": "Du miroir de lune au sanctuaire du serpent, trois nouveaux passages relient les ailes du Labyrinthe.",
+    "main": 0,
+    "key": "nine-halls-r1",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "f9d87d0ecd0860975f93022794e8c3eb9b7bd76b2cc2672b0468ad341a5f6fa0",
+    "signature": "a73a7247624e1ccb6bbc1864e7835d69d21544c6116dccceb25579b2bd971a46",
+    "en": {
+      "title": "The Labyrinth of Nine Halls",
+      "summary": "From the moon mirror to the serpent’s shrine, three new passages join the wings of the Labyrinth."
+    }
+  },
+  {
+    "title": "Le Puits de lune",
+    "group": "donjon",
+    "summary": "Suivez les racines jusqu’au pont de pierre. Touchez le cadran pour réveiller le puits.",
+    "dungeon": "moon-well",
+    "key": "moon-well-r3",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "26c1b73d032b99ece008d16d7834ab7d14afca464b5a112b0cdc2bd1ce3ae99e",
+    "signature": "b3d795f07944f090fb6657b63e240a9035e4244f2b83076ecca3ada27da1c852",
+    "en": {
+      "title": "The Moon Well",
+      "summary": "Follow the roots to the stone bridge. Touch the dial to wake the well."
+    }
+  },
+  {
+    "title": "La Cloche engloutie",
+    "group": "donjon",
+    "summary": "Depuis le bassin de la cloche, gagnez le chœur des noyés ou descendez jusqu’aux geôles.",
+    "dungeon": "drowned-bell",
+    "key": "drowned-bell-r3",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "b7cf75552676163a83b3c5a93532dcb8569c21d618335c4e810910470b8e3f57",
+    "signature": "a98c2d69ff860c7820a3bec289c6091757c62560263c0b8055d7ce12ea89eff8",
+    "en": {
+      "title": "The Drowned Bell",
+      "summary": "From the bell’s pool, reach the choir of the drowned or go down to the cells."
+    }
+  },
+  {
+    "title": "Le grand cimetière",
+    "group": "monde",
+    "summary": "Passez la porte du sud. Pour rejoindre le chêne rouge au-delà de la rivière, choisissez l’un des trois ponts.",
+    "main": 1,
+    "key": "great-yard-r2",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "d1bb292c56aa46c5f9d695b5e0d95944ff6485902d8c79cdc696b3028d5b537e",
+    "signature": "7114d8becc95dbbe147e31f3a9de0880d56795ae656c69da310820e1d54fdd54",
+    "en": {
+      "title": "Saints’ Rest",
+      "summary": "Enter by the south gate. To reach the red oak beyond the river, choose one of three bridges."
+    }
+  },
+  {
+    "title": "Le quai de Belle-Eau",
+    "group": "monde",
+    "summary": "Le grand pont relie les étals du marché à la criée. Un galion attend au bout des pontons.",
+    "main": 2,
+    "key": "bellwater-r2",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "fab15e6e73ef74beccb4de8006730448b326a6f6b56d28a56cb26e54895d1350",
+    "signature": "c7c75ddf904abaa2d236e787de536d26e2712d0f6b53c1d1820854084f433c2a",
+    "en": {
+      "title": "Bellwater",
+      "summary": "The great bridge joins the market stalls to the fish hall. A galleon waits at the end of the piers."
+    }
+  },
+  {
+    "title": "La cour de l’ange",
+    "group": "monde",
+    "summary": "Le pont des gardiens ouvre sur la fontaine. Une allée sous les glycines mène à l’escalier en colimaçon.",
+    "main": 3,
+    "key": "saints-rest-r2",
+    "grid": [
+      64,
+      54
+    ],
+    "zones": 9,
+    "sha": "eae2bda0c681569a6de8ff674b83c91dd1e895853bc929dc9c3d65d9f4822cc1",
+    "signature": "9f82de7bd25d882b6ccbcdb4e8b21a022cd354017971bb99f3919407a8a3191c",
+    "en": {
+      "title": "Angel Court",
+      "summary": "The guardians’ bridge opens on the fountain. A path under the wisteria leads to the spiral stair."
+    }
+  }
+]

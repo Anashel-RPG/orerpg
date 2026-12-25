@@ -1,0 +1,249 @@
+/* Silver: materials only. Sizes, places and padding live in the other styles. */
+:root {
+  --gold: #dbe5f0;
+  --line: #b9c9dc38;
+  --edge-tint: #b9c9dc80;
+  --paper: var(--tex) 0 0/360px auto;
+  --plank: var(--tex) 0 0/360px auto;
+}
+.strip,
+#commands,
+#dock .cluster,
+#ribbon {
+  border-color: transparent;
+  border-radius: 3px;
+  border-image: var(--frame) 62/14px stretch;
+  box-shadow: 0 3px 18px #000b;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+#drawer {
+  background: var(--tex) 0 0/360px auto;
+  border-color: transparent;
+  border-image: var(--frame) 62/22px stretch;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+#notice,
+#tiptext,
+#trail {
+  background: var(--tex) 0 0/360px auto;
+  border-color: #b9c9dc80;
+  color: var(--ivory);
+}
+button:active,
+button[aria-pressed='true'] {
+  background-color: #7fa9d424;
+  color: #fff;
+}
+@media (hover: hover) {
+  button:enabled:hover {
+    background-color: #9fc0e21c;
+    color: #fff;
+  }
+}
+.strip button,
+header button,
+.viewOnly button,
+.sendBar button,
+#commands em {
+  color: var(--ivory);
+}
+.row .minor svg {
+  color: var(--gold);
+}
+.portrait:not(.spell .portrait),
+.cameo {
+  position: relative;
+  box-shadow: 0 4px 8px #0008;
+}
+.portrait:not(.spell .portrait)::after,
+.cameo::after {
+  content: '';
+  position: absolute;
+  inset: -11%;
+  background: var(--ring) 0 0/100% 100%;
+  pointer-events: none;
+}
+.tile[aria-pressed='true'] .portrait {
+  outline: 0;
+  box-shadow: 0 0 0 8px var(--ivory);
+  filter: none;
+}
+.tile.spell[aria-pressed='true'] .portrait {
+  box-shadow: 0 0 0 3px var(--ivory);
+}
+.spell .portrait {
+  box-shadow:
+    0 0 0 1px #b9c9dc,
+    0 4px 12px #0006;
+}
+.warden {
+  box-shadow: 0 4px 8px #0008;
+}
+.addUnit .row,
+.actions button,
+.outline,
+.pad button,
+.companion button:last-child,
+#heading.tabs button[aria-pressed='true'] {
+  border-color: transparent;
+  background: none;
+  border-image: var(--quiet) 0 62 fill/0 14px/0 4px stretch;
+}
+.actions button[aria-pressed='true'],
+.framing button[aria-pressed='true'] {
+  border-color: transparent;
+  background: none;
+  border-image: var(--on) 0 62 fill/0 14px/0 4px stretch;
+  color: #fff;
+}
+#heading.tabs button[aria-pressed='true'] {
+  color: #fff;
+}
+.framing button[aria-pressed='true'] {
+  border-image-outset: 0;
+}
+.framing {
+  border-color: #b9c9dc4a;
+}
+button.send,
+button.send:hover:enabled {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  border-image: var(--primary) 0 62 fill/0 18px/0 5px stretch;
+  color: #10161f;
+}
+.switch {
+  border-color: #8fa1b5;
+}
+[aria-pressed='true'] .switch {
+  background: #3f6a97;
+  border-color: #dbe5f0;
+}
+[aria-pressed='true'] .switch:before {
+  background: #fff;
+}
+.atlasTile,
+.place {
+  border-color: #b9c9dc80;
+}
+.atlasTile[aria-pressed='true'] {
+  border-color: #dbe5f0;
+  outline-color: #dbe5f0;
+  color: #fff;
+}
+#preview {
+  outline-color: #b9c9dc80;
+}
+.fx-titles,
+.fx-row input {
+  color: var(--ivory);
+}
+.fx-row input {
+  border-color: #b9c9dc80;
+}
+.fx-row input:focus {
+  outline-color: #dbe5f0;
+}
+.entry,
+.oneSeat + .oneSeat,
+.stamps {
+  border-color: #b9c9dc38;
+}
+/* The atlas of maps */
+#collection {
+  border-color: #b9c9dc80;
+  box-shadow:
+    0 36px 100px #000c,
+    0 0 0 4px #0a141f,
+    0 0 0 5px #dbe5f060;
+}
+.atlasIndex {
+  background: var(--tex) 0 0/360px auto;
+}
+#collection header {
+  background: none;
+}
+.atlasIdentity > svg,
+.atlasIdentity span,
+.atlasDetail small,
+.legend em,
+.vista > svg,
+.formats,
+#collection a,
+#original a {
+  color: #dbe5f0;
+}
+#collection .atlasIdentity > svg {
+  color: #dbe5f0;
+}
+#collection .atlasIdentity::after {
+  background: linear-gradient(90deg, transparent, #dbe5f060, transparent);
+}
+.atlasCard {
+  border-color: #b9c9dc80;
+}
+.atlasCard::after {
+  border-color: #dbe5f040;
+}
+.atlasCard.current,
+.atlasCard:hover {
+  border-color: #fff;
+}
+.atlasCard.current::after {
+  border-color: #dbe5f090;
+}
+.current .vista small {
+  background: #dbe5f0;
+  color: #10161f;
+}
+.plateInfo span {
+  border-color: #dbe5f0a0;
+}
+#collection .plateInfo {
+  color: #dbe5f0;
+}
+#collection .addPack,
+.editionActions button {
+  background: none;
+  border-color: transparent;
+  border-image: var(--quiet) 0 62 fill/0 14px/0 4px stretch;
+  color: var(--ivory);
+}
+.openBoard {
+  background: none;
+  border-color: transparent;
+  border-image: var(--primary) 0 62 fill/0 18px/0 5px stretch;
+  box-shadow: none;
+  color: #10161f;
+}
+#collection .exitAtlas {
+  border-color: #b9c9dc80;
+}
+.atlasHint {
+  border-color: #b9c9dc38;
+}
+.atlasTile {
+  background: #0a121d;
+}
+#ribbon > [data-do='closeRail'] {
+  border-color: transparent;
+  background:
+    var(--ring) center/100% 100%,
+    radial-gradient(#142033 0 58%, transparent 60%);
+}
+.face::after {
+  content: '';
+  position: absolute;
+  inset: -11%;
+  background: var(--ring) 0 0/100% 100%;
+  pointer-events: none;
+}
+.heroCard.new .face::after {
+  display: none;
+}
+#heading.words button:hover {
+  background: none;
+}

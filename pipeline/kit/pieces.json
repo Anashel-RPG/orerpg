@@ -1,0 +1,198 @@
+[
+  {
+    "piece": "war-table",
+    "height": 0.62,
+    "words": ["war table", "war map", "map table", "strategy"],
+    "kinds": ["table"]
+  },
+  { "piece": "banquet", "height": 0.62, "words": ["banquet", "feast"], "kinds": ["table"], "row": true },
+  {
+    "piece": "food-table",
+    "height": 0.62,
+    "words": ["kitchen table", "food", "butcher"],
+    "kinds": ["table"],
+    "row": true
+  },
+  { "piece": "alchemy", "height": 0.8, "words": ["alchem", "laborator"], "kinds": ["table"], "row": true },
+  { "piece": "card-table", "height": 0.6, "words": ["card", "dice", "gaming", "gambling"], "kinds": ["table"] },
+  { "piece": "desk", "height": 0.66, "words": ["desk", "writing"], "kinds": ["table"], "row": true },
+  { "piece": "bar", "height": 0.66, "words": ["bar", "counter"], "kinds": ["table", "shelf"], "row": true },
+  { "piece": "round-table", "height": 0.55, "words": ["round table", "round dining"], "kinds": ["table"] },
+  { "piece": "market-stall", "height": 1.1, "words": ["stall", "market"], "kinds": ["table", "tent"], "row": true },
+  {
+    "piece": "kegs",
+    "height": 0.85,
+    "words": ["kegs", "keg rack", "barrel rack", "cask rack", "ale barrels"],
+    "kinds": ["barrel", "shelf"],
+    "row": true
+  },
+  {
+    "piece": "wine-rack",
+    "height": 0.88,
+    "words": ["wine rack", "wine shelf", "bottle rack"],
+    "kinds": ["shelf"],
+    "row": true
+  },
+  { "piece": "potions", "height": 0.95, "words": ["potion", "apothecary"], "kinds": ["shelf", "table"] },
+  { "piece": "wardrobe", "height": 1.05, "words": ["wardrobe", "armoire", "cupboard", "closet"], "kinds": ["shelf"] },
+  {
+    "piece": "weapon-rack",
+    "height": 0.9,
+    "words": ["weapon", "sword rack", "spear rack"],
+    "kinds": ["shelf"],
+    "row": true
+  },
+  { "piece": "shields", "height": 0.75, "words": ["shield"], "kinds": ["shelf"], "row": true },
+  {
+    "piece": "meat-rack",
+    "height": 0.95,
+    "words": ["meat", "ham", "hams", "sausage"],
+    "kinds": ["shelf"],
+    "row": true
+  },
+  { "piece": "oven", "height": 0.95, "words": ["oven"], "kinds": ["hearth"], "light": [0.6, 24, [1, 0.5, 0.2]] },
+  {
+    "piece": "spit",
+    "height": 0.6,
+    "words": ["spit", "roasting"],
+    "kinds": ["campfire", "hearth"],
+    "light": [0.6, 58, [1, 0.5, 0.2]],
+    "fire": true
+  },
+  {
+    "piece": "campfire",
+    "height": 0.7,
+    "words": ["cook fire", "cooking fire", "fire with a pot"],
+    "kinds": ["campfire"],
+    "light": [0.8, 58, [1, 0.52, 0.22]],
+    "fire": true
+  },
+  { "piece": "cauldron", "height": 0.6, "words": ["cauldron"], "kinds": ["pot"] },
+  { "piece": "pot", "height": 0.45, "words": ["jar", "vase", "urn", "amphora", "clay pot"], "kinds": ["pot"] },
+  { "piece": "vegetables", "height": 0.4, "words": ["vegetable", "vegetables"], "kinds": ["crate"] },
+  { "piece": "fish-crate", "height": 0.42, "words": ["fish"], "kinds": ["crate"] },
+  { "piece": "throne", "height": 1.15, "words": ["throne"], "kinds": ["chair", "statue"] },
+  { "piece": "pew", "height": 0.62, "words": ["pew", "church bench"], "kinds": ["bench"], "row": true },
+  { "piece": "harp", "height": 1.0, "words": ["harp"], "kinds": [] },
+  { "piece": "mirror", "height": 1.05, "words": ["mirror"], "kinds": [] },
+  {
+    "piece": "candelabra",
+    "height": 0.95,
+    "words": ["candelabra", "candelabrum", "standing candlestick"],
+    "kinds": ["candles", "torch"],
+    "light": [1.2, 30, [1, 0.6, 0.28]],
+    "fire": true
+  },
+  {
+    "piece": "armor",
+    "height": 1.1,
+    "words": ["suit of armor", "suit of armour", "armor stand", "armour stand"],
+    "kinds": ["statue"]
+  },
+  {
+    "piece": "bearskin",
+    "height": 0.12,
+    "words": ["bearskin", "bear skin", "bear hide", "bear rug"],
+    "kinds": ["rug"]
+  },
+  { "piece": "toothed-chest", "height": 0.55, "words": ["teeth", "toothed", "mimic"], "kinds": ["chest"] },
+  { "piece": "strongbox", "height": 0.5, "words": ["strongbox", "safe", "lockbox"], "kinds": ["chest"] },
+  {
+    "piece": "iron-chest",
+    "height": 0.5,
+    "words": ["iron chest", "metal chest", "locked chest", "black chest"],
+    "kinds": ["chest"]
+  },
+  { "piece": "gold", "height": 0.4, "words": ["gold", "treasure", "coins", "hoard"], "kinds": ["rubble"] },
+  { "piece": "crown", "height": 0.8, "words": ["crown"], "kinds": [] },
+  { "piece": "gems", "height": 0.25, "words": ["gems", "jewels"], "kinds": [] },
+  { "piece": "dragon-eggs", "height": 0.35, "words": ["egg", "eggs", "nest"], "kinds": [] },
+  {
+    "piece": "summoning",
+    "height": 0.12,
+    "words": ["summoning", "ritual circle", "magic circle"],
+    "kinds": ["rug"],
+    "light": [0.6, 14, [0.2, 0.5, 1]]
+  },
+  { "piece": "crystal-ball", "height": 0.8, "words": ["crystal ball", "scrying"], "kinds": [] },
+  { "piece": "telescope", "height": 0.85, "words": ["telescope"], "kinds": [] },
+  { "piece": "spellbook", "height": 0.75, "words": ["spellbook", "spell book", "grimoire", "tome"], "kinds": [] },
+  {
+    "piece": "crystals",
+    "height": 0.7,
+    "words": ["crystal", "crystals"],
+    "kinds": ["rubble"],
+    "light": [0.8, 10, [0.15, 0.7, 0.9]]
+  },
+  { "piece": "globe", "height": 0.7, "words": ["globe"], "kinds": [] },
+  {
+    "piece": "portal",
+    "height": 1.15,
+    "words": ["portal", "gateway"],
+    "kinds": [],
+    "light": [0.7, 34, [0.1, 0.85, 0.9]]
+  },
+  { "piece": "cage", "height": 0.95, "words": ["cage"], "kinds": [] },
+  { "piece": "stocks", "height": 0.9, "words": ["stocks", "pillory"], "kinds": [] },
+  { "piece": "chains", "height": 1.0, "words": ["chains", "shackles", "manacles"], "kinds": [] },
+  { "piece": "spike-pit", "height": 0.12, "words": ["spike", "spikes", "spiked pit"], "kinds": ["pool"] },
+  { "piece": "lever", "height": 0.45, "words": ["lever"], "kinds": [] },
+  { "piece": "pressure-plate", "height": 0.06, "words": ["pressure plate"], "kinds": ["rug"] },
+  { "piece": "grate", "height": 0.1, "words": ["grate", "drain", "sewer"], "kinds": [] },
+  { "piece": "portcullis", "height": 1.15, "words": ["portcullis"], "kinds": [] },
+  { "piece": "trapdoor", "height": 0.3, "words": ["trapdoor", "trap door"], "kinds": [] },
+  { "piece": "spiral-stair", "height": 1.05, "words": ["spiral"], "kinds": ["stairs"] },
+  { "piece": "offering-altar", "height": 0.72, "words": ["altar"], "kinds": ["altar"], "row": true },
+  { "piece": "sarcophagus", "height": 0.62, "words": ["sarcophagus", "tomb"], "kinds": ["altar"] },
+  { "piece": "coffin", "height": 0.5, "words": ["coffin", "casket"], "kinds": ["chest"] },
+  {
+    "piece": "font",
+    "height": 0.72,
+    "words": ["font", "holy water", "baptismal", "wash basin"],
+    "kinds": ["well", "altar"]
+  },
+  { "piece": "organ", "height": 1.15, "words": ["organ"], "kinds": [] },
+  { "piece": "lectern", "height": 0.95, "words": ["lectern", "pulpit", "podium"], "kinds": [] },
+  {
+    "piece": "gravestone",
+    "height": 0.7,
+    "words": ["gravestone", "tombstone", "headstone", "grave"],
+    "kinds": ["statue"]
+  },
+  { "piece": "gargoyle", "height": 1.05, "words": ["gargoyle"], "kinds": ["statue"] },
+  { "piece": "statue", "height": 1.15, "words": ["winged", "angel", "wings"], "kinds": ["statue"] },
+  {
+    "piece": "bedroll",
+    "height": 0.16,
+    "words": ["bedroll", "bed roll", "sleeping bag", "sleeping mat"],
+    "kinds": ["bed", "rug"]
+  },
+  { "piece": "wagon", "height": 1.05, "words": ["wagon", "carriage", "caravan"], "kinds": [] },
+  { "piece": "handcart", "height": 0.65, "words": ["cart", "handcart", "wheelbarrow"], "kinds": [] },
+  { "piece": "signpost", "height": 1.1, "words": ["sign", "signpost"], "kinds": [] },
+  { "piece": "backpacks", "height": 0.5, "words": ["backpack", "backpacks", "packs", "luggage"], "kinds": ["sacks"] },
+  {
+    "piece": "forge",
+    "height": 0.9,
+    "words": ["forge", "smithy"],
+    "kinds": ["hearth"],
+    "light": [0.7, 40, [1, 0.45, 0.18]],
+    "fire": true
+  },
+  { "piece": "trough", "height": 0.42, "words": ["trough"], "kinds": [] },
+  { "piece": "haystack", "height": 0.85, "words": ["hay", "haystack"], "kinds": [] },
+  { "piece": "beehives", "height": 0.7, "words": ["beehive", "beehives", "hives"], "kinds": [], "row": true },
+  { "piece": "scarecrow", "height": 1.1, "words": ["scarecrow"], "kinds": [] },
+  { "piece": "gallows", "height": 1.15, "words": ["gallows"], "kinds": [] },
+  { "piece": "fountain", "height": 0.9, "words": ["fountain"], "kinds": ["well", "statue"] },
+  { "piece": "rowboat", "height": 0.4, "words": ["boat", "rowboat", "canoe"], "kinds": [] },
+  { "piece": "oak", "height": 1.7, "words": ["oak"], "kinds": ["tree"] },
+  { "piece": "log", "height": 0.42, "words": ["fallen log", "fallen tree", "mossy log"], "kinds": ["tree", "bench"] },
+  { "piece": "boulder", "height": 0.6, "words": ["boulder", "boulders"], "kinds": ["rubble"] },
+  { "piece": "mushrooms", "height": 0.95, "words": ["mushroom", "mushrooms", "toadstool"], "kinds": ["plant", "tree"] },
+  { "piece": "stump", "height": 0.42, "words": ["stump"], "kinds": ["tree", "stool"] },
+  { "piece": "brambles", "height": 0.5, "words": ["bramble", "brambles", "thorn", "thorns"], "kinds": ["plant"] },
+  { "piece": "skeleton", "height": 0.35, "words": ["skeleton", "carcass"], "kinds": ["rubble"] },
+  { "piece": "web", "height": 0.4, "words": ["web", "webs", "cobweb", "cocoon"], "kinds": [] },
+  { "piece": "stalagmites", "height": 0.95, "words": ["stalagmite", "stalagmites"], "kinds": ["rubble"] }
+]

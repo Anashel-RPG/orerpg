@@ -1,0 +1,5 @@
+line-length = 120
+extend-exclude = ["data", "private", "node_modules"]
+
+[format]
+preview = true

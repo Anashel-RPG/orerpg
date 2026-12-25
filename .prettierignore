@@ -1,0 +1,15 @@
+app/engine/regions.mjs
+app/maps/
+app/guide/
+app/src/index.html
+*.md
+*.yml
+package-lock.json
+dist*/
+data/
+private/
+checks/results/
+examples/
+pipeline/kit/pieces/
+pipeline/kit/stone/
+pipeline/kit.json

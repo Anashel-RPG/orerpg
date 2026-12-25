@@ -1,0 +1,30 @@
+/* The dice tray, in the DM window and in the player window */
+dialog#diceTray {
+  border-color: #b9c9dc80;
+  background: var(--tex) 0 0/360px auto;
+}
+dialog#diceTray .rollPanel,
+dialog#diceTray .diceBody {
+  background: none;
+}
+dialog#diceTray .diceKinds button,
+dialog#diceTray .diceSetting button {
+  border-color: #b9c9dc60;
+  color: #fff0d2;
+}
+dialog#diceTray .diceKinds button[aria-pressed='true'] {
+  background: #3f6a97;
+  border-color: #fff;
+  color: #fff;
+}
+dialog#diceTray .rollNow,
+dialog#diceTray .rollNow:hover:not(:disabled) {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  border-image: var(--primary) 0 62 fill/0 24px stretch;
+  color: #10161f;
+}
+dialog#diceTray .diceLast button {
+  color: #dbe5f0;
+}

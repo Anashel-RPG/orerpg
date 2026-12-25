@@ -1,0 +1,288 @@
+[
+  {
+    "key": "seat",
+    "picture": "seat",
+    "section": 0,
+    "layout": "screen",
+    "pins": [
+      [
+        9,
+        12
+      ],
+      [
+        91,
+        12
+      ],
+      [
+        91,
+        94
+      ]
+    ],
+    "fr": [
+      "Suivre son personnage",
+      "Le maître de jeu vous a confié Ilyra. Sur votre écran, vous pouvez regarder au-delà de la porte ou faire avancer Ilyra jusqu’au seuil. Tout dépend du mode que vous choisissez.",
+      "Retrouver votre pion",
+      "Touchez le portrait d’Ilyra en haut à gauche. La carte se recentre sur elle. La mention Suivi actif vous indique que la vue accompagnera son prochain déplacement.",
+      "Choisir votre geste",
+      "En mode Jouer, toucher une case envoie Ilyra à cet endroit. En mode Observer, vous pouvez examiner la carte sans risquer de la déplacer.",
+      "Agrandir la carte",
+      "Le bouton aux quatre coins en bas à droite ouvre le plein écran. Touchez-le à nouveau pour retrouver les commandes. Le petit livre en bas à gauche rouvre ce guide."
+    ],
+    "en": [
+      "Follow your character",
+      "The GM has given you Ilyra. You can look beyond the doorway or walk Ilyra up to the threshold. What happens depends on the mode you choose.",
+      "Find your token",
+      "Tap Ilyra’s portrait at the top left. The map centres on her. Following tells you the view will move with her next step.",
+      "Choose your gesture",
+      "In Play, tapping a square sends Ilyra there. In Look, you can inspect the map without moving her.",
+      "Use the full screen",
+      "The four corners at the bottom right open the full screen. Tap again to bring the controls back. The little book at the bottom left reopens this guide."
+    ],
+    "banner": "lantern"
+  },
+  {
+    "key": "look",
+    "picture": "look",
+    "section": 0,
+    "layout": "screen",
+    "pins": [
+      [
+        59,
+        64
+      ],
+      [
+        77,
+        43
+      ],
+      [
+        8,
+        13
+      ]
+    ],
+    "fr": [
+      "Regarder au-delà de la porte",
+      "Vous voulez voir où mène le couloir avant de déplacer Ilyra. Touchez Observer. Vous pouvez maintenant parcourir la carte pendant que votre pion attend près de l’escalier.",
+      "Explorer la carte",
+      "Posez un doigt sur le sol et faites glisser la carte. Ce geste change uniquement votre vue. Les autres joueurs gardent la leur.",
+      "Voir un détail",
+      "Écartez deux doigts pour examiner la serrure. Rapprochez-les pour retrouver les murs qui entourent la pièce.",
+      "Revenir à Ilyra",
+      "Si vous perdez votre pion de vue, touchez son portrait. La carte revient sur Ilyra. Touchez Jouer quand vous voulez la déplacer."
+    ],
+    "en": [
+      "Look past the doorway",
+      "Want to see where the corridor leads before moving Ilyra? Tap Look to explore the board while your token waits by the stairs.",
+      "Explore the map",
+      "Place a finger on the floor and drag. This changes only your view. Other players keep their own framing.",
+      "Inspect a detail",
+      "Spread two fingers to examine the lock. Pinch to see the walls around the room again.",
+      "Return to Ilyra",
+      "If you lose your token, tap the portrait. The map returns to Ilyra. Tap Play when you want to move."
+    ]
+  },
+  {
+    "key": "door",
+    "picture": "door",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        55,
+        61
+      ],
+      [
+        61,
+        95
+      ],
+      [
+        95,
+        13
+      ]
+    ],
+    "fr": [
+      "Ouvrir la porte",
+      "Ilyra est près de la porte de la bibliothèque. En mode Jouer, une commande apparaît en bas de l’écran dès qu’elle peut atteindre la poignée.",
+      "À portée de main",
+      "Touchez Ouvrir la porte ou touchez directement le battant. Sur un ordinateur, le pointeur change au-dessus d’une porte accessible. La touche E actionne la porte indiquée.",
+      "Une fois la porte ouverte",
+      "Le couloir apparaît. Le bouton indique maintenant Fermer la porte. C’est l’action que vous pourrez faire si vous touchez de nouveau le bouton.",
+      "Si la commande disparaît",
+      "Vérifiez que Jouer est sélectionné. Si Ilyra s’est éloignée, touchez une case libre près de la porte pour l’en rapprocher."
+    ],
+    "en": [
+      "Open the door",
+      "Ilyra is by the library door. In Play, a button appears at the bottom of the screen as soon as she can reach the handle.",
+      "Within reach",
+      "Tap Open door or the door itself. On a computer the pointer changes over a reachable door. The E key operates the indicated door.",
+      "Once it opens",
+      "The corridor appears. The button now reads Close door. That tells you what another tap will do.",
+      "If the button disappears",
+      "Make sure Play is selected. If Ilyra moved away, tap an empty square near the door to bring her back."
+    ],
+    "banner": "threshold"
+  },
+  {
+    "key": "move",
+    "picture": "fog",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        90,
+        12
+      ],
+      [
+        49,
+        40
+      ],
+      [
+        30,
+        60
+      ]
+    ],
+    "fr": [
+      "Avancer dans le couloir",
+      "La porte est ouverte. Vous pouvez rejoindre le premier pilier sans indiquer chaque pas à Ilyra.",
+      "Choisir une destination",
+      "Touchez Jouer puis une case libre de l’autre côté de la porte. Dans le Labyrinthe, Ilyra emprunte un chemin connu du groupe et contourne les obstacles.",
+      "Continuer à marcher",
+      "Attendez qu’Ilyra s’arrête. Pour aller plus loin, touchez simplement une autre case. Vous gardez le contrôle du même pion.",
+      "Si Ilyra reste sur place",
+      "Lisez le message au bas de l’écran. Une porte fermée ou un autre pion peut barrer le passage. Essayez une case libre plus proche."
+    ],
+    "en": [
+      "Walk along the corridor",
+      "The door is open. You can reach the first pillar without telling Ilyra where to put each foot.",
+      "Choose a destination",
+      "Tap Play and an empty square beyond the door. In the Labyrinth, Ilyra follows a route explored by the group and walks around obstacles.",
+      "Keep walking",
+      "Wait for Ilyra to stop. Tap another square to continue. You keep control of the same token.",
+      "If Ilyra stays put",
+      "Read the message at the bottom. A shut door or another token can block the way. Try a closer empty square."
+    ]
+  },
+  {
+    "key": "fog",
+    "picture": "visibility",
+    "section": 1,
+    "layout": "wide",
+    "pins": [],
+    "fr": [
+      "Le brouillard de guerre",
+      "La lumière bleue du bassin éclaire les dalles. Le brouillard de guerre vous indique jusqu’où le groupe a exploré le donjon. Comment distinguer les deux ?",
+      "Ce que vous voyez maintenant",
+      "Les torches et les reflets colorent le sol. Une dalle peut être sombre et rester accessible. Ouvrir une porte permet de voir plus loin dans le couloir.",
+      "Ce que le groupe a déjà vu",
+      "Les endroits qui sortent du champ de vision s’assombrissent. Leurs contours vous permettent de retrouver votre chemin. Les quatre personnages partagent leurs découvertes.",
+      "Ce qui reste à découvrir",
+      "Le nuage épais masque les endroits inconnus. Vous pourrez y choisir une destination quand le passage sera visible. Déplacer la caméra ne dissipe pas le brouillard."
+    ],
+    "en": [
+      "Fog of war",
+      "Blue light from the pool falls on the tiles. Fog of war shows how far the group has explored. How can you tell them apart?",
+      "What you see now",
+      "Torches and reflections colour the floor. A dark square can still be accessible. Opening a door lets you see farther down the corridor.",
+      "What the group has seen",
+      "Areas outside the current view grow dim. Their outlines help you find your way back. All four characters share discoveries.",
+      "What remains unknown",
+      "Thick cloud covers unexplored areas. You can choose a destination there once the passage comes into view. Panning alone does not clear the fog."
+    ]
+  },
+  {
+    "key": "paused",
+    "picture": "paused",
+    "section": 1,
+    "layout": "screen",
+    "pins": [
+      [
+        8,
+        13
+      ],
+      [
+        95,
+        14
+      ],
+      [
+        37,
+        59
+      ]
+    ],
+    "fr": [
+      "Quand le bouton Jouer est grisé",
+      "Vous pouvez encore regarder la carte mais Ilyra ne répond plus. Regardez la mention sous son portrait.",
+      "En pause",
+      "Le maître de jeu a suspendu les déplacements de votre personnage. Vous pouvez toujours parcourir la carte avec Observer et ouvrir votre plateau de dés.",
+      "Reprendre la main",
+      "Lorsque le maître de jeu vous rend la main, le bouton Jouer redevient disponible. Touchez-le pour reprendre les déplacements. Le bouton sélectionné se colore en doré.",
+      "Si la carte a changé",
+      "Touchez votre portrait pour retrouver Ilyra sur la nouvelle carte. Sur une carte importée, votre pion se place directement sur la case libre que vous touchez."
+    ],
+    "en": [
+      "When Play is greyed out",
+      "You can still see the map but Ilyra has stopped responding. Look under her portrait.",
+      "DM paused",
+      "The GM has paused movement for your character. You can still explore in Look and open the dice tray.",
+      "Regain control",
+      "When the GM restores control, Play becomes available again. Tap it to resume movement. The selected button turns gold.",
+      "If the board changed",
+      "Tap your portrait to find Ilyra on the new board. On an imported map your token goes directly to the free square you tap."
+    ]
+  },
+  {
+    "key": "dice",
+    "picture": "dice",
+    "section": 2,
+    "layout": "screen",
+    "pins": [],
+    "fr": [
+      "Lancer les dés",
+      "Touchez le dé à côté du livre en bas à gauche. Le plateau s’ouvre par-dessus votre carte. Vous seul voyez les résultats.",
+      "Préparer les dés",
+      "Choisissez d6 et réglez le nombre de dés à trois. Pour ajouter deux au total, indiquez 2 sous Modificateur. Le bouton indique maintenant Lancer 3d6 + 2.",
+      "Lire le résultat",
+      "Touchez le plateau pour lancer les trois dés. Vous retrouvez leurs valeurs sous le bouton. Le grand nombre à droite comprend déjà le modificateur.",
+      "Retrouver un lancer",
+      "Vous pouvez fermer le plateau avec la croix et le rouvrir pendant la séance. Vos huit derniers lancers restent disponibles jusqu’à ce que vous les effaciez ou que la fenêtre se ferme."
+    ],
+    "en": [
+      "Roll the dice",
+      "Tap the die beside the book at the bottom left. Your tray opens over the map. Only you see the results.",
+      "Set up the dice",
+      "Choose d6 and set Dice to three. To add two to the total, enter 2 in Modifier. The button now reads Roll 3d6 + 2.",
+      "Read the result",
+      "Tap the tray to roll all three dice. Their values appear below the button. The large number on the right already includes the modifier.",
+      "Find a past roll",
+      "Close the tray with the cross and reopen it during the session. Your last eight rolls remain available until you clear them or close the window."
+    ],
+    "appendix": "I",
+    "banner": "dice-art"
+  },
+  {
+    "key": "spells",
+    "picture": "magic",
+    "section": 2,
+    "layout": "campfire",
+    "pins": [],
+    "fr": [
+      "Les effets sur la carte",
+      "Une flamme vient d’apparaître devant le coffre. Elle a été déclenchée par le maître de jeu. Vous la voyez dans votre fenêtre dès que la case est visible.",
+      "Ce que fait l’animation",
+      "Le maître de jeu choisit un effet pour attirer votre attention sur un endroit. Vos dés et votre pion restent sous votre contrôle.",
+      "La boîte à sorts prévue",
+      "Nous voulons vous permettre de donner un nom à une animation et de la retrouver dans votre propre palette. La même lumière pourra évoquer un sort ou servir de signal.",
+      "D’autres lieux à explorer",
+      "Une future place de marché permettra de partager des cartes. Nous prévoyons une première salle gratuite. Le MJ l’ouvrira pour le groupe et vous garderez votre fenêtre habituelle."
+    ],
+    "en": [
+      "Effects on the map",
+      "A flame has appeared in front of the chest. The GM triggered it. You see it in your window once the square is in view.",
+      "What the effect does",
+      "The GM chooses an animation to draw your attention to a place. You keep control of your dice and token.",
+      "The planned spell toolbox",
+      "We want you to be able to name an animation and keep it in your own palette. The same light could mean a spell or a signal.",
+      "Other places to explore",
+      "A future marketplace will let people share maps. A free first room is planned. The GM will open it for the group and you will keep your usual window."
+    ],
+    "appendix": "II"
+  }
+]
