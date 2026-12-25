@@ -16,10 +16,11 @@ You are helping on OreRPG, a tabletop assistant for game masters. This page is e
 | Command | Does | Billed |
 |---|---|---|
 | `npm run build` | builds `dist/` for the server | no |
-| `npm start` | serves the app at http://localhost:4179, this computer only | no |
+| `npm start` | installs what is missing, builds, runs the server and connection checks when something changed, then serves the app at http://localhost:4179, this computer only. `npm start -- --open` opens the browser too | no |
 | `npm run setup` | gets this computer ready to make maps: Blender's Python, Pillow, the 3D kit | no |
 | `npm run doctor` | says whether portraits and maps can be made here | no |
 | `npm test` | checks the server and the pipeline without calling a model. The pipeline part needs `npm run setup` | no |
+| `npm run test:start` | runs `npm start` twice as a new user does, and stops it | no |
 | `npm run format` | lays out the code. It needs [uv](https://docs.astral.sh/uv/) for the Python files | no |
 | `npm run guide` | takes the guide's pictures of the app again, in both languages. Run it after a change to the screens, then look at them. It needs `npm run build` and Chrome | no |
 | `npm run test:app` | builds the single file and plays through it. It needs Chrome | no |
@@ -82,7 +83,7 @@ There are two roads and one result. [docs/MAPS.md](docs/MAPS.md) holds the forma
 | `app/skin/`, `app/art/` | the silver finish, and the pictures the app draws with |
 | `app/build.cjs` | the build |
 | `pipeline/` | the map pipeline, in Blender and its Python. The 3D kit is fetched by `npm run setup` |
-| `server/` | `server.mjs` the local server, `ai.mjs` portraits and the OpenRouter connection, `tools.mjs` what this computer has, `setup.mjs` the setup |
+| `server/` | `start.mjs` what `npm start` does, `server.mjs` the local server, `ai.mjs` portraits and the OpenRouter connection, `tools.mjs` what this computer has, `setup.mjs` the setup |
 | `checks/` | the checks. `checks/app/` plays through the app in Chrome |
 | `data/` | what this computer made. Git ignores it. Never delete it without asking |
 

@@ -9,16 +9,16 @@ A tabletop assistant for game masters. It shows living maps with fog of war, lig
 You need [Node.js](https://nodejs.org) 22 or later. The download is about 175 MB, because six painted maps come with it.
 
 ```bash
-git clone --depth 1 https://github.com/Anashel-RPG/orerpg.git
-cd orerpg
-npm install
-npm run build
-npm start
+git clone --depth 1 https://github.com/Anashel-RPG/orerpg.git && cd orerpg && npm start
 ```
 
-Open http://localhost:4179. The app speaks English and French, and follows the language of your browser. Add `?lang=en` or `?lang=fr` to choose.
+This one line downloads the app, installs what it needs, builds it, checks that it works and starts it. If Windows PowerShell refuses `&&`, write `;` in its place.
 
-On a Mac or a Windows PC, `Start OreRPG.command` or `Start OreRPG.bat` does all of this with a double click, once Node.js is installed. After a ZIP download, macOS may ask you to allow it in System Settings → Privacy & Security.
+Open http://localhost:4179. To play again another day, `npm start` in the `orerpg` folder is enough. After a `git pull`, it installs, builds and checks again by itself.
+
+The app speaks English and French, and follows the language of your browser. Add `?lang=en` or `?lang=fr` to choose.
+
+On a Mac or a Windows PC, `Start OreRPG.command` or `Start OreRPG.bat` does the same with a double click and opens your browser, once Node.js is installed. After a ZIP download, macOS may ask you to allow it in System Settings → Privacy & Security.
 
 That is enough to play. It needs no account and no key, and nothing leaves your computer.
 

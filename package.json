@@ -15,7 +15,7 @@
     "build": "node app/build.cjs",
     "setup": "node server/setup.mjs",
     "kit": "node server/setup.mjs --pack",
-    "start": "node server/server.mjs",
+    "start": "node server/start.mjs",
     "doctor": "node server/tools.mjs pipeline/doctor.py",
     "guide": "node app/guide/shoot.cjs",
     "file": "node app/build.cjs --file \"dist-file/OreRPG.html\"",
@@ -24,6 +24,7 @@
     "portrait": "node server/ai.mjs",
     "format": "npx --yes prettier@3.10.3 --write . && uvx ruff@0.14 format --no-cache",
     "test": "node checks/server.mjs && node checks/ai.mjs && node server/tools.mjs checks/pipeline.py",
+    "test:start": "node checks/start.mjs",
     "test:public": "node server/tools.mjs checks/public.py",
     "test:app": "npm run file && node checks/app.mjs"
   },

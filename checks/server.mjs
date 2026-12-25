@@ -12,10 +12,12 @@ const open = (more) =>
     const s = spawn(process.execPath, ['server/server.mjs'], { cwd: root, env: { ...env, ...more } })
     s.stdout.on('data', (d) => {
       const m = String(d).match(/localhost:(\d+)/)
-      if (m) yes({ s, port: +m[1] })
+      if (!m) return
+      clearTimeout(late)
+      yes({ s, port: +m[1] })
     })
     s.on('exit', (c) => no(Error('server stopped ' + c)))
-    setTimeout(() => no(Error('no server')), 9000)
+    const late = setTimeout(() => no(Error('no server')), 20000)
   })
 const ask = (port, method, url, headers = {}, body) =>
   new Promise((yes, no) => {
