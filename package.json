@@ -1,11 +1,11 @@
 {
-  "name": "orrery",
+  "name": "orerpg",
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Anashel-RPG/orrery.git"
+    "url": "git+https://github.com/Anashel-RPG/orerpg.git"
   },
   "description": "A tabletop assistant for game masters: living maps, fog of war, a party, a private view and a public one.",
   "engines": {
@@ -17,7 +17,8 @@
     "kit": "node server/setup.mjs --pack",
     "start": "node server/server.mjs",
     "doctor": "node server/tools.mjs pipeline/doctor.py",
-    "file": "node app/build.cjs --file \"dist-file/Orrery.html\"",
+    "guide": "node app/guide/shoot.cjs",
+    "file": "node app/build.cjs --file \"dist-file/OreRPG.html\"",
     "map": "node server/tools.mjs pipeline/run.py",
     "plan": "node server/tools.mjs pipeline/plan.py",
     "portrait": "node server/ai.mjs",

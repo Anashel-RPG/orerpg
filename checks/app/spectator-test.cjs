@@ -4,7 +4,7 @@ const fs = require('node:fs'),
   { pathToFileURL } = require('node:url')
 const { chromium } = require('playwright')
 const dir = path.resolve(process.argv[2] || path.join(__dirname, '../results/spectator'))
-const html = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/Orrery.html'))
+const html = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/OreRPG.html'))
 fs.mkdirSync(dir, { recursive: true })
 const report = {
   environment: 'Offline Chromium, local DM, spectator and one player. Mouse and touch support. No external hardware.',

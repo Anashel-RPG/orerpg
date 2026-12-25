@@ -27,7 +27,7 @@ async function hash(f) {
 // Node's own https, since fetch can stop the whole program when a server closes a long download.
 function get(url, file, turns = 5) {
   return new Promise((yes, no) => {
-    const q = https.get(url, { headers: { 'User-Agent': 'orrery' } }, (r) => {
+    const q = https.get(url, { headers: { 'User-Agent': 'orerpg' } }, (r) => {
       if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && turns) {
         r.resume()
         const to = new URL(r.headers.location, url)
@@ -54,7 +54,7 @@ if (process.argv[2] === '--pack') {
         .sort()
         .map((f) => p + '/' + f),
     ),
-    f = path.join(to, 'orrery-kit.tar')
+    f = path.join(to, 'orerpg-kit.tar')
   const bsd = /bsdtar/.test(spawnSync('tar', ['--version'], { encoding: 'utf8' }).stdout || '') // no user name of this computer in the archive
   tar(
     [
@@ -71,7 +71,7 @@ if (process.argv[2] === '--pack') {
     JSON.stringify({ url: old.url || '', bytes: fs.statSync(f).size, sha256: await hash(f), files }, null, 1) + '\n',
   )
   console.log(
-    'dist-kit/orrery-kit.tar',
+    'dist-kit/orerpg-kit.tar',
     Math.round(fs.statSync(f).size / 1048576),
     'MB. Attach it to the release named in pipeline/kit.json.',
   )

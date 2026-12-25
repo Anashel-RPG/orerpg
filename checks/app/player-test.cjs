@@ -4,7 +4,7 @@ const fs = require('node:fs'),
   path = require('node:path'),
   { pathToFileURL } = require('node:url')
 const { chromium } = require('playwright')
-const file = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/Orrery.html'))
+const file = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/OreRPG.html'))
 const out = path.resolve(process.argv[2] || path.join(__dirname, '../results/player-test.json'))
 const report = {
   environment: 'Local Chromium with a touch viewport and a second browser window',

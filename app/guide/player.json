@@ -4,20 +4,36 @@
     "picture": "seat",
     "section": 0,
     "layout": "screen",
-    "pins": [
-      [
-        9,
-        12
+    "pins": {
+      "en": [
+        [
+          7.6,
+          11.8
+        ],
+        [
+          95.3,
+          10.9
+        ],
+        [
+          97.2,
+          89.1
+        ]
       ],
-      [
-        91,
-        12
-      ],
-      [
-        91,
-        94
+      "fr": [
+        [
+          7.7,
+          11.8
+        ],
+        [
+          94.9,
+          10.9
+        ],
+        [
+          97.2,
+          89.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Suivre son personnage",
       "Le maître de jeu vous a confié Ilyra. Sur votre écran, vous pouvez regarder au-delà de la porte ou faire avancer Ilyra jusqu’au seuil. Tout dépend du mode que vous choisissez.",
@@ -45,20 +61,36 @@
     "picture": "look",
     "section": 0,
     "layout": "screen",
-    "pins": [
-      [
-        59,
-        64
+    "pins": {
+      "en": [
+        [
+          62.3,
+          64.3
+        ],
+        [
+          41,
+          60.3
+        ],
+        [
+          7.6,
+          11.8
+        ]
       ],
-      [
-        77,
-        43
-      ],
-      [
-        8,
-        13
+      "fr": [
+        [
+          62.3,
+          64.3
+        ],
+        [
+          41,
+          60.3
+        ],
+        [
+          7.7,
+          11.8
+        ]
       ]
-    ],
+    },
     "fr": [
       "Regarder au-delà de la porte",
       "Vous voulez voir où mène le couloir avant de déplacer Ilyra. Touchez Observer. Vous pouvez maintenant parcourir la carte pendant que votre pion attend près de l’escalier.",
@@ -85,20 +117,36 @@
     "picture": "door",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        55,
-        61
+    "pins": {
+      "en": [
+        [
+          59,
+          66.6
+        ],
+        [
+          58.4,
+          95.2
+        ],
+        [
+          95.3,
+          10.9
+        ]
       ],
-      [
-        61,
-        95
-      ],
-      [
-        95,
-        13
+      "fr": [
+        [
+          59,
+          66.6
+        ],
+        [
+          59.6,
+          95.2
+        ],
+        [
+          94.9,
+          10.9
+        ]
       ]
-    ],
+    },
     "fr": [
       "Ouvrir la porte",
       "Ilyra est près de la porte de la bibliothèque. En mode Jouer, une commande apparaît en bas de l’écran dès qu’elle peut atteindre la poignée.",
@@ -126,20 +174,36 @@
     "picture": "fog",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        90,
-        12
+    "pins": {
+      "en": [
+        [
+          95.3,
+          10.9
+        ],
+        [
+          56.7,
+          40.6
+        ],
+        [
+          50,
+          89.1
+        ]
       ],
-      [
-        49,
-        40
-      ],
-      [
-        30,
-        60
+      "fr": [
+        [
+          94.9,
+          10.9
+        ],
+        [
+          56.7,
+          40.6
+        ],
+        [
+          50,
+          89.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Avancer dans le couloir",
       "La porte est ouverte. Vous pouvez rejoindre le premier pilier sans indiquer chaque pas à Ilyra.",
@@ -193,27 +257,43 @@
     "picture": "paused",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        8,
-        13
+    "pins": {
+      "en": [
+        [
+          7.9,
+          11.8
+        ],
+        [
+          95.3,
+          10.9
+        ],
+        [
+          43.6,
+          57.1
+        ]
       ],
-      [
-        95,
-        14
-      ],
-      [
-        37,
-        59
+      "fr": [
+        [
+          7.5,
+          11.8
+        ],
+        [
+          94.9,
+          10.9
+        ],
+        [
+          43.6,
+          57.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Quand le bouton Jouer est grisé",
       "Vous pouvez encore regarder la carte mais Ilyra ne répond plus. Regardez la mention sous son portrait.",
       "En pause",
       "Le maître de jeu a suspendu les déplacements de votre personnage. Vous pouvez toujours parcourir la carte avec Observer et ouvrir votre plateau de dés.",
       "Reprendre la main",
-      "Lorsque le maître de jeu vous rend la main, le bouton Jouer redevient disponible. Touchez-le pour reprendre les déplacements. Le bouton sélectionné se colore en doré.",
+      "Lorsque le maître de jeu vous rend la main, le bouton Jouer redevient disponible. Touchez-le pour reprendre les déplacements. Un cadre de métal entoure le bouton sélectionné.",
       "Si la carte a changé",
       "Touchez votre portrait pour retrouver Ilyra sur la nouvelle carte. Sur une carte importée, votre pion se place directement sur la case libre que vous touchez."
     ],
@@ -223,7 +303,7 @@
       "DM paused",
       "The GM has paused movement for your character. You can still explore in Look and open the dice tray.",
       "Regain control",
-      "When the GM restores control, Play becomes available again. Tap it to resume movement. The selected button turns gold.",
+      "When the GM restores control, Play becomes available again. Tap it to resume movement. A metal frame surrounds the selected button.",
       "If the board changed",
       "Tap your portrait to find Ilyra on the new board. On an imported map your token goes directly to the free square you tap."
     ]

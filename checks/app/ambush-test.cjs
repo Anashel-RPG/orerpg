@@ -4,7 +4,7 @@ const { chromium } = require('playwright'),
   fs = require('fs'),
   assert = require('assert/strict')
 const dir = path.resolve(process.argv[2] || path.join(__dirname, '../results/ambush'))
-const html = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/Orrery.html'))
+const html = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/OreRPG.html'))
 fs.mkdirSync(dir, { recursive: true })
 ;(async () => {
   const br = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined, args: ['--mute-audio'] })

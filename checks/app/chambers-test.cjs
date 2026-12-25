@@ -3,7 +3,7 @@ const { chromium } = require('playwright'),
   fs = require('fs'),
   path = require('path'),
   assert = require('node:assert/strict')
-const file = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/Orrery.html')),
+const file = path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/OreRPG.html')),
   out = path.resolve(process.argv[2] || path.join(__dirname, '../results/chambers'))
 fs.mkdirSync(out, { recursive: true })
 const r = {

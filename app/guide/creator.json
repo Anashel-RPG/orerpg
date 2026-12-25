@@ -13,7 +13,7 @@
       "De votre idée à une carte",
       "Dans cet atelier, nous appelons Astra l’assistant OpenAI qui travaille dans le dossier de création. Vous lui parlez. Il dessine le plan, construit la salle dans Blender et vous montre le résultat.",
       "Une salle à partager",
-      "Nous allons suivre la création de la salle des astres. À la fin, vous aurez une carte que le maître de jeu pourra ouvrir dans Orrery et diffuser à toute sa table."
+      "Nous allons suivre la création de la salle des astres. À la fin, vous aurez une carte que le maître de jeu pourra ouvrir dans OreRPG et diffuser à toute sa table."
     ],
     "en": [
       "A dungeon of your own",
@@ -23,7 +23,7 @@
       "From an idea to a map",
       "In this workshop, Astra is our name for the OpenAI assistant working in your project folder. It draws a plan, builds the room in Blender and shows you the result.",
       "A room to share",
-      "We’ll follow the making of the Hall of Stars. By the end you’ll have a map a game master can open in Orrery and show the whole table."
+      "We’ll follow the making of the Hall of Stars. By the end you’ll have a map a game master can open in OreRPG and show the whole table."
     ]
   },
   {
@@ -63,9 +63,9 @@
       "Votre première demande",
       "Nous allons aménager la salle des astres dans la partie ouest du Labyrinthe des neuf salles. Le reste du donjon restera intact.",
       "Où écrire votre demande",
-      "Ouvrez le dossier d’Orrery dans Codex, l’agent OpenAI qui peut travailler sur votre ordinateur. Un autre agent de programmation convient aussi. Vous pouvez préparer votre idée dans ChatGPT et la lui transmettre ici.",
+      "Ouvrez le dossier d’OreRPG dans Codex, l’agent OpenAI qui peut travailler sur votre ordinateur. Un autre agent de programmation convient aussi. Vous pouvez préparer votre idée dans ChatGPT et la lui transmettre ici.",
       "Ce qu’Astra trouve dans le dossier",
-      "Le fichier AGENTS.md lui indique comment utiliser les outils d’Orrery. Le dossier contient un plan de départ et la méthode à suivre pour produire une carte qui s’ouvrira dans la console.",
+      "Le fichier AGENTS.md lui indique comment utiliser les outils d’OreRPG. Le dossier contient un plan de départ et la méthode à suivre pour produire une carte qui s’ouvrira dans la console.",
       "Ce que vous recevrez",
       "Demandez à voir le plan en premier. Vous pourrez encore déplacer une porte ou élargir le passage avant de choisir les matériaux."
     ],
@@ -73,9 +73,9 @@
       "Your first request",
       "We will work on the Hall of Stars in the western wing of the Labyrinth of Nine Halls. The rest of the dungeon will stay intact.",
       "Where to write",
-      "Open the Orrery folder in Codex, the OpenAI agent that can work on your computer. Another coding agent works too. You can start the idea in ChatGPT and give it to the agent here.",
+      "Open the OreRPG folder in Codex, the OpenAI agent that can work on your computer. Another coding agent works too. You can start the idea in ChatGPT and give it to the agent here.",
       "What Astra finds",
-      "AGENTS.md explains how to use Orrery’s tools. The folder includes a starting plan and a method for producing a map that the GM console can open.",
+      "AGENTS.md explains how to use OreRPG’s tools. The folder includes a starting plan and a method for producing a map that the GM console can open.",
       "What comes back",
       "Ask for the layout first. You can still move a door or widen a passage before choosing materials."
     ],
@@ -191,7 +191,7 @@
     "fr": [
       "Comment Astra dirige Blender",
       "Le dessin choisi donne le ton. Pour construire la salle, Astra reprend le plan dont vous avez vérifié les passages.",
-      "La méthode fournie avec Orrery",
+      "La méthode fournie avec OreRPG",
       "Le kit fixe la taille des cases et la position des murs. Il fournit à Astra un script qui transforme chaque élément du plan en objet dans Blender.",
       "La première image",
       "Astra lance Blender sur votre ordinateur et vous présente cette maquette sans peinture. Le relief suffit pour repérer un pilier mal placé ou une porte trop étroite.",
@@ -201,7 +201,7 @@
     "en": [
       "How Astra directs Blender",
       "The study sets the mood. To build the room Astra returns to the layout you checked for access.",
-      "Orrery’s method",
+      "OreRPG’s method",
       "The kit fixes the size of each square and the position of the walls. It gives Astra a script that turns each element of the plan into a Blender object.",
       "The first image",
       "Astra runs Blender on your computer and presents this unpainted model. The shapes alone let you spot a misplaced column or a narrow doorway.",
@@ -273,21 +273,21 @@
     "pins": [],
     "fr": [
       "Le fichier à remettre au MJ",
-      "Votre salle est prête. Demandez à Astra de préparer le package de la salle des astres et de vérifier qu’il s’ouvre dans Orrery.",
+      "Votre salle est prête. Demandez à Astra de préparer le package de la salle des astres et de vérifier qu’il s’ouvre dans OreRPG.",
       "Un seul fichier pour la table",
       "Astra assemble la vue du dessus et les données de la carte. Le package .orrery contient aussi les points de départ, les lumières et les raccourcis vers chaque lieu.",
       "Deux versions à essayer",
-      "Elles sont dans le dossier examples. La version r1 contient la maquette. Choisissez orrery-vault-r2.orrery pour obtenir le sol peint. La grille privée du MJ vous permet de vérifier l’alignement des cases.",
+      "Elles sont dans le dossier examples. La version r1 contient la maquette. Choisissez hall-of-stars-r2.orrery pour obtenir le sol peint. La grille privée du MJ vous permet de vérifier l’alignement des cases.",
       "Ce que vous conservez",
       "Gardez la scène Blender et le plan dans votre dossier de création. Vous pourrez rouvrir le projet pour agrandir la salle sans demander au MJ de modifier son fichier."
     ],
     "en": [
       "The file for your GM",
-      "The room is ready. Ask Astra to prepare the Hall of Stars package and check that it opens in Orrery.",
+      "The room is ready. Ask Astra to prepare the Hall of Stars package and check that it opens in OreRPG.",
       "One file for the table",
       "The .orrery package contains the overhead board, four starting positions, lights and bookmarks the GM can reach with a tap.",
       "Two versions to try",
-      "Both are in the examples folder. Revision r1 contains the blockout. Choose orrery-vault-r2.orrery for the painted floor. The GM’s private grid lets you check tile alignment.",
+      "Both are in the examples folder. Revision r1 contains the blockout. Choose hall-of-stars-r2.orrery for the painted floor. The GM’s private grid lets you check tile alignment.",
       "What to keep",
       "Keep the Blender scene and plan in your own project folder. You can reopen the room to expand it without asking the GM to edit the file."
     ]
@@ -299,24 +299,24 @@
     "layout": "screen",
     "pins": [],
     "fr": [
-      "Déposer la carte dans Orrery",
+      "Déposer la carte dans OreRPG",
       "Ouvrez la console du maître de jeu. Vous allez importer la salle dans votre espace de travail avant de la montrer au groupe.",
       "Depuis le dossier des exemples",
-      "Ouvrez le dossier examples. Faites glisser le fichier orrery-vault-r2.orrery sur la carte. Quand le message « Déposez vos cartes ici » apparaît, relâchez le fichier.",
+      "Ouvrez le dossier examples. Faites glisser le fichier hall-of-stars-r2.orrery sur la carte. Quand le message « Déposez vos cartes ici » apparaît, relâchez le fichier.",
       "Sur un écran tactile",
       "Vous pouvez aussi toucher Cartes puis Importer et choisir le même fichier. La salle s’affiche sur votre console. Les joueurs voient encore la carte précédente.",
       "Ce que vous pouvez essayer",
-      "Déplacez un pion sur le sol peint. Sur cet exemple, vous le posez librement. Le calcul des trajets, les portes mobiles et le brouillard de guerre viennent avec les cartes intégrées et avec celles que peint Orrery."
+      "Déplacez un pion sur le sol peint. Sur cet exemple, vous le posez librement. Le calcul des trajets, les portes mobiles et le brouillard de guerre viennent avec les cartes intégrées et avec celles que peint OreRPG."
     ],
     "en": [
-      "Drop the board into Orrery",
+      "Drop the board into OreRPG",
       "Open the GM console. You are going to load the room privately before showing it to the group.",
       "From the examples",
-      "Open the examples folder. Drag orrery-vault-r2.orrery onto the board. Release it when “Drop maps here” appears.",
+      "Open the examples folder. Drag hall-of-stars-r2.orrery onto the board. Release it when “Drop maps here” appears.",
       "On a touch screen",
       "You can also tap Maps, then Import pack and choose the same file. The room appears on your console. Players still see the previous map.",
       "Try it",
-      "Place a token on the painted floor. This sample uses manual placement. Automatic paths, moving doors and fog of war come with the built-in maps and with the maps Orrery paints."
+      "Place a token on the painted floor. This sample uses manual placement. Automatic paths, moving doors and fog of war come with the built-in maps and with the maps OreRPG paints."
     ],
     "banner": "maker"
   },
@@ -362,7 +362,7 @@
       "La place de marché",
       "Nous prévoyons un catalogue où chacun pourra héberger ses créations. Une fiche présentera les images, le nom de l’auteur, les versions et les conditions de réutilisation.",
       "Une première salle gratuite",
-      "Nous voulons proposer une salle complète que chacun pourra modifier. Vous pouvez déjà réutiliser les cartes livrées avec Orrery. Citez « Orrery by Anashel »."
+      "Nous voulons proposer une salle complète que chacun pourra modifier. Vous pouvez déjà réutiliser les cartes livrées avec OreRPG. Citez « OreRPG by Anashel »."
     ],
     "en": [
       "Maps worth sharing",
@@ -372,7 +372,7 @@
       "The marketplace",
       "We plan to host community creations in a catalogue. Each listing will include pictures, author, revisions and terms of reuse.",
       "A free first download",
-      "We aim to offer a complete room anyone can adapt. You may already reuse the maps shipped with Orrery. Credit “Orrery by Anashel”."
+      "We aim to offer a complete room anyone can adapt. You may already reuse the maps shipped with OreRPG. Credit “OreRPG by Anashel”."
     ],
     "appendix": "I"
   }

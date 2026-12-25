@@ -24,7 +24,7 @@ export function guide(root, seat = false) {
     const bookTitle = library[volume][lang],
       example = chapters[index].example
     const control = seat
-      ? '<span>Orrery</span>'
+      ? '<span>OreRPG</span>'
       : '<select id="volume" aria-label="' +
         (fr ? 'Choisir un livre' : 'Choose a book') +
         '">' +
@@ -32,7 +32,8 @@ export function guide(root, seat = false) {
           .map((v, i) => '<option value="' + i + '" ' + (i === volume ? 'selected' : '') + '>' + v[lang] + '</option>')
           .join('') +
         '</select>'
-    const { pins, appendix, second, section, layout } = chapters[index]
+    const { appendix, second, section, layout } = chapters[index],
+      pins = chapters[index].pins[lang] || []
     const label = appendix ? (fr ? 'Annexe ' : 'Appendix ') + appendix : sections[volume][lang][section]
     root.dataset.layout = layout
     root.classList.toggle('annotated', !!pins.length)
@@ -47,7 +48,7 @@ export function guide(root, seat = false) {
       '"><span class="exhibit"><img alt="' +
       alt +
       '" src="' +
-      EXTRA.pages[pic] +
+      (EXTRA.pages[pic] || EXTRA.pages[lang + '/' + pic]) +
       '">' +
       markers.map(([x, y], i) => '<i style="left:' + x + '%;top:' + y + '%">' + (i + 1) + '</i>').join('') +
       '</span></button>'
@@ -82,7 +83,7 @@ export function guide(root, seat = false) {
    <article tabindex="0"><div class="leaf">${heading}<div class="exhibits">${image}</div>
    ${[0, 2, 4].map((i) => '<section class="step"><b>' + (i / 2 + 1) + '</b><h3>' + parts[i] + '</h3> <p>' + parts[i + 1] + '</p></section>').join('')}
    ${example ? '<aside class="recipe"><div class="recipe-title"><strong>' + example[lang] + '</strong><button data-page="copy">' + (fr ? 'Copier' : 'Copy') + '</button></div><div class="sample"></div></aside>' : ''}
-   ${volume === 2 && (index < 3 || index === chapters.length - 1) ? '<p><a href="https://github.com/Anashel-RPG/orrery" target="_blank" rel="noopener">' + (fr ? 'Obtenir le dossier d’Orrery' : 'Get the Orrery folder') + '</a></p>' : ''}
+   ${volume === 2 && (index < 3 || index === chapters.length - 1) ? '<p><a href="https://github.com/Anashel-RPG/orerpg" target="_blank" rel="noopener">' + (fr ? 'Obtenir le dossier d’OreRPG' : 'Get the OreRPG folder') + '</a></p>' : ''}
    </div></article>
    <footer><button data-page="prev" ${index === 0 ? 'disabled' : ''}>${ico('back')} ${fr ? 'Précédent' : 'Previous'}</button>
    <button data-page="next">${index === chapters.length - 1 ? (fr ? 'Terminer' : 'Finish') : fr ? 'Suivant' : 'Next'} ${ico('next')}</button></footer></div>`

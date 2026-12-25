@@ -107,7 +107,7 @@ export async function portrait(out, words, get = fetch) {
 // One click: the person signs in at OpenRouter, sets a limit there, and comes back with a code only this server can use.
 const waiting = new Map(),
   MINUTES = 10
-export function connect(home, label = 'Orrery') {
+export function connect(home, label = 'OreRPG') {
   for (const [k, v] of waiting) if (v.until < Date.now() || waiting.size > 9) waiting.delete(k)
   const state = randomBytes(24).toString('base64url'),
     proof = randomBytes(32).toString('base64url')

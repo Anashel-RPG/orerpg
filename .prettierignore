@@ -1,6 +1,7 @@
 app/engine/regions.mjs
 app/maps/
-app/guide/
+app/guide/*.json
+app/guide/pictures/
 app/src/index.html
 *.md
 *.yml

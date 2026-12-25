@@ -92,7 +92,7 @@ def _trust():
 def _send(path, body, kind, seconds):
     base, head = door()
     who = "OpenRouter" if base == ROUTER else "OpenAI"
-    q = urllib.request.Request(base + path, body, {**head, "Content-Type": kind, "User-Agent": "orrery/1.0"})
+    q = urllib.request.Request(base + path, body, {**head, "Content-Type": kind, "User-Agent": "orerpg/1.0"})
     try:
         with urllib.request.urlopen(q, timeout=seconds, context=_trust()) as r:
             return json.load(r)

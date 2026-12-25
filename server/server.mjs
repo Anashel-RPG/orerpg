@@ -365,7 +365,7 @@ const reply = (r, code, o) => {
   r.end(JSON.stringify(o))
 }
 const told = (ok) =>
-  `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Orrery</title><body style="margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#0b0f16;color:#eef1f5;font:22px/1.5 Georgia,serif"><h1 style="font-size:36px;font-weight:400;margin:0 0 12px">${ok ? 'OpenRouter est connecté' : 'La connexion n’a pas abouti'}</h1><p style="margin:0">${ok ? 'Fermez cet onglet et revenez à la table.' : 'Fermez cet onglet et recommencez.'}</p><p lang="en" style="font-style:italic">${ok ? 'OpenRouter is connected. Close this tab and go back to the table.' : 'The connection failed. Close this tab and try again.'}</p>`
+  `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>OreRPG</title><body style="margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#0b0f16;color:#eef1f5;font:22px/1.5 Georgia,serif"><h1 style="font-size:36px;font-weight:400;margin:0 0 12px">${ok ? 'OpenRouter est connecté' : 'La connexion n’a pas abouti'}</h1><p style="margin:0">${ok ? 'Fermez cet onglet et revenez à la table.' : 'Fermez cet onglet et recommencez.'}</p><p lang="en" style="font-style:italic">${ok ? 'OpenRouter is connected. Close this tab and go back to the table.' : 'The connection failed. Close this tab and try again.'}</p>`
 const names = () => [`127.0.0.1:${server.address().port}`, `localhost:${server.address().port}`]
 export const server = http.createServer(async (q, r) => {
   try {
@@ -440,14 +440,14 @@ export const server = http.createServer(async (q, r) => {
 server.on('error', (e) => {
   console.error(
     e.code === 'EADDRINUSE'
-      ? `Port ${port} is taken. Orrery may be open already. Or choose another: PORT=4180 npm start`
+      ? `Port ${port} is taken. OreRPG may be open already. Or choose another: PORT=4180 npm start`
       : e.message,
   )
   process.exit(1)
 })
 server.listen(port, '127.0.0.1', () => {
   const at = `http://localhost:${server.address().port}`
-  console.log('Orrery is open at ' + at)
+  console.log('OreRPG is open at ' + at)
   if (process.argv.includes('--open'))
     spawn(
       ...({ darwin: ['open', [at]], win32: ['cmd', ['/c', 'start', '', at]] }[process.platform] || ['xdg-open', [at]]),

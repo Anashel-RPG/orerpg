@@ -110,7 +110,10 @@ const files = new Set([
   'creator-pencil',
   'dice-art',
 ])
-for (const stem of files) assets.pages[stem] = data(path.join(web, stem + '.webp'))
+// A picture of the app exists once in each language, in its own folder. Art exists once.
+for (const stem of files)
+  for (const name of fs.existsSync(path.join(web, stem + '.webp')) ? [stem] : ['en/' + stem, 'fr/' + stem])
+    assets.pages[name] = data(path.join(web, name + '.webp'))
 // The silver finish: materials laid over the styles, in the table and in the players' windows.
 const skin = (n) => read('skin/' + n + '.css')
 const metal =

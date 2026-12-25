@@ -1,4 +1,4 @@
-# Orrery
+# OreRPG
 
 A tabletop assistant for game masters. It shows living maps with fog of war, light, doors and moving pieces. You have a private view, your players have their own windows, and a public screen shows only what the party sees. No rule system is imposed.
 
@@ -6,11 +6,11 @@ A tabletop assistant for game masters. It shows living maps with fog of war, lig
 
 ## Start
 
-You need [Node.js](https://nodejs.org) 22 or later. The download is about 170 MB, because six painted maps come with it.
+You need [Node.js](https://nodejs.org) 22 or later. The download is about 175 MB, because six painted maps come with it.
 
 ```bash
-git clone --depth 1 https://github.com/Anashel-RPG/orrery.git
-cd orrery
+git clone --depth 1 https://github.com/Anashel-RPG/orerpg.git
+cd orerpg
 npm install
 npm run build
 npm start
@@ -18,7 +18,7 @@ npm start
 
 Open http://localhost:4179. The app speaks English and French, and follows the language of your browser. Add `?lang=en` or `?lang=fr` to choose.
 
-On a Mac or a Windows PC, `Start Orrery.command` or `Start Orrery.bat` does all of this with a double click, once Node.js is installed. After a ZIP download, macOS may ask you to allow it in System Settings → Privacy & Security.
+On a Mac or a Windows PC, `Start OreRPG.command` or `Start OreRPG.bat` does all of this with a double click, once Node.js is installed. After a ZIP download, macOS may ask you to allow it in System Settings → Privacy & Security.
 
 That is enough to play. It needs no account and no key, and nothing leaves your computer.
 
@@ -59,7 +59,7 @@ Then, in the app:
 
 ## One file for a table without a server
 
-`npm run file` writes `dist-file/Orrery.html`. It opens with a double click and works offline, in French. Add `?lang=en` at the end of its address for English. It has every feature except the two above.
+`npm run file` writes `dist-file/OreRPG.html`. It opens with a double click and works offline, in French. Add `?lang=en` at the end of its address for English. It has every feature except the two above.
 
 ## What it does today
 
@@ -78,4 +78,4 @@ Then, in the app:
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). The art is under [CC BY 4.0](LICENSE-ART): use it, change it, sell what you make with it, and credit “Orrery by Anashel”.
+The code is under the [MIT licence](LICENSE). The art is under [CC BY 4.0](LICENSE-ART): use it, change it, sell what you make with it, and credit “OreRPG by Anashel”.

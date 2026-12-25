@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'),
-  file = path.join(root, 'dist-file/Orrery.html')
+  file = path.join(root, 'dist-file/OreRPG.html')
 const list = [
     'dm-table',
     'field-test',

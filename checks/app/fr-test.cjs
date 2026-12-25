@@ -7,7 +7,7 @@ const { chromium } = require('playwright'),
 const root = __dirname,
   out = path.resolve(process.argv[2] || path.join(root, '../results/fr'))
 fs.mkdirSync(out, { recursive: true })
-const file = path.resolve(process.argv[3] || path.join(root, '../../dist-file/Orrery.html'))
+const file = path.resolve(process.argv[3] || path.join(root, '../../dist-file/OreRPG.html'))
 const report = { checks: [], errors: [] }
 const ok = (label, x) => {
   assert(x, label)
@@ -95,7 +95,7 @@ const ok = (label, x) => {
     await drop('essai.orrery', '{}')
     await p.waitForFunction(() => document.querySelector('#notice').textContent.includes('incompatible'))
     ok('Un fichier erroné laisse la carte en place', m === (await p.evaluate(() => lab.ui.debug().map)))
-    const pack = 'orrery-vault-r2.orrery',
+    const pack = 'hall-of-stars-r2.orrery',
       body = fs.readFileSync(path.join(root, '../../examples', pack), 'utf8')
     await drop(pack, body)
     await p.waitForFunction(() => lab.ui.debug().map === 4)

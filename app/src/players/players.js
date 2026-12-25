@@ -578,7 +578,7 @@ export function playerWindows({
       return
     }
     const doc = win.document
-    doc.title = 'Orrery · ' + heroes[i]
+    doc.title = 'OreRPG · ' + heroes[i]
     const meta = doc.createElement('meta')
     meta.name = 'viewport'
     meta.content = 'width=device-width,initial-scale=1,viewport-fit=cover'
@@ -676,7 +676,7 @@ export function playerWindows({
   function rename() {
     seats.forEach((s, i) => {
       if (!liveWindow(s)) return
-      s.doc.title = 'Orrery · ' + heroes[i]
+      s.doc.title = 'OreRPG · ' + heroes[i]
       s.doc.body.style.setProperty('--atlas', 'url(' + ART.medallions + ')')
       s.el.me.querySelector('strong').textContent = heroes[i]
       s.el.me.setAttribute('aria-label', t('Find ' + heroes[i]))

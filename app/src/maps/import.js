@@ -1,3 +1,4 @@
+import { place } from './places.js'
 // Only local, data-only tabletop packs are accepted here. Never fetch a URL
 // supplied by the file. Only decoded JPEG bytes become an image source.
 function check(ok, message = 'Invalid .orrery file') {
@@ -267,8 +268,8 @@ export async function unpack(file) {
   }
   return {
     id: 'pack-' + p.id + '-r' + p.revision,
-    title: p.title + ' · r' + p.revision,
-    name: p.title + ' · r' + p.revision,
+    title: place(p.title) + ' · r' + p.revision,
+    name: place(p.title) + ' · r' + p.revision,
     size: p.size,
     signature,
     north: 0,

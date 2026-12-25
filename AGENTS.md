@@ -1,6 +1,6 @@
 # Guide for assistants
 
-You are helping on Orrery, a tabletop assistant for game masters. This page is enough to maintain it, make maps with it, and help someone use it. Read the linked page before the matching work.
+You are helping on OreRPG, a tabletop assistant for game masters. This page is enough to maintain it, make maps with it, and help someone use it. Read the linked page before the matching work.
 
 ## What it is, and what it stays
 
@@ -21,6 +21,7 @@ You are helping on Orrery, a tabletop assistant for game masters. This page is e
 | `npm run doctor` | says whether portraits and maps can be made here | no |
 | `npm test` | checks the server and the pipeline without calling a model. The pipeline part needs `npm run setup` | no |
 | `npm run format` | lays out the code. It needs [uv](https://docs.astral.sh/uv/) for the Python files | no |
+| `npm run guide` | takes the guide's pictures of the app again, in both languages. Run it after a change to the screens, then look at them. It needs `npm run build` and Chrome | no |
 | `npm run test:app` | builds the single file and plays through it. It needs Chrome | no |
 | `npm run plan -- <plan.json> [folder]` | checks a map plan, and draws it when a folder is given. It needs `npm run setup` | no |
 | `npm run portrait -- <out.jpg> "<words>"` | paints one portrait | **about US$0.07 to 0.09** |
@@ -77,7 +78,7 @@ There are two roads and one result. [docs/MAPS.md](docs/MAPS.md) holds the forma
 | `app/maps/` | the maps that ship with the app: `index.json`, the map files, their pictures |
 | `app/portraits/` | the 24 painted portraits. A new one is a square WebP plus a name in `CAST`, in `party.js` |
 | `app/furniture/` | the 102 pieces an assistant places in a room before its painting, seen from above, and `index.json`: name, group, size, colour |
-| `app/guide/` | the text and pictures of the three guides |
+| `app/guide/` | the text and pictures of the three guides. `pictures/en` and `pictures/fr` hold the app's own screens, taken by `shoot.cjs` |
 | `app/skin/`, `app/art/` | the silver finish, and the pictures the app draws with |
 | `app/build.cjs` | the build |
 | `pipeline/` | the map pipeline, in Blender and its Python. The 3D kit is fetched by `npm run setup` |

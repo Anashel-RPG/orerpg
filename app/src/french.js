@@ -33,8 +33,8 @@ const words = {
   'Map ready': 'Carte prête',
   Starting: 'Préparation',
   'The map stopped.': 'La carte s’est arrêtée.',
-  'Start Orrery with its local server to turn this file into a map.':
-    'Démarrez Orrery avec son serveur local pour transformer ce fichier en carte.',
+  'Start OreRPG with its local server to turn this file into a map.':
+    'Démarrez OreRPG avec son serveur local pour transformer ce fichier en carte.',
   'A map is already being made.': 'Une carte est déjà en préparation.',
   'The server has stopped.': 'Le serveur est arrêté.',
   'The server refused.': 'Le serveur a refusé.',
@@ -263,7 +263,7 @@ const words = {
   'Choose an explored square.': 'Choisissez une case déjà explorée.',
   'No clear route to that square.': 'Le chemin vers cette case est bloqué.',
   'Dice tray': 'Plateau de dés',
-  'ORRERY　 /　 PRIVATE': 'ORRERY　 /　 LANCER PRIVÉ',
+  'ORERPG　 /　 PRIVATE': 'ORERPG　 /　 LANCER PRIVÉ',
   'Close dice tray': 'Fermer le plateau',
   'Choose a die': 'Choisissez un dé',
   Dice: 'Nombre de dés',

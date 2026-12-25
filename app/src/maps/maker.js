@@ -41,7 +41,7 @@ export function maker({ flash, ready }) {
   }
   async function receive(f) {
     if (!served) {
-      flash('Start Orrery with its local server to turn this file into a map.')
+      flash('Start OreRPG with its local server to turn this file into a map.')
       return
     }
     if (busy) {

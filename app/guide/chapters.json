@@ -7,7 +7,7 @@
     "pins": [],
     "fr": [
       "Une carte pour toute la table",
-      "Orrery vous permet de préparer une carte en privé et de la diffuser aux joueurs. Vous choisissez ce que chacun peut voir et ce qu’il peut déplacer.",
+      "OreRPG vous permet de préparer une carte en privé et de la diffuser aux joueurs. Vous choisissez ce que chacun peut voir et ce qu’il peut déplacer.",
       "Sur votre iPad, à gauche",
       "Vous avez accès au donjon entier. Vous pouvez placer un loup de l’autre côté de la porte pendant que les joueurs examinent encore la bibliothèque.",
       "Sur l’iPad du joueur, à droite",
@@ -17,7 +17,7 @@
     ],
     "en": [
       "One map for the whole table",
-      "Orrery lets you prepare a map privately and broadcast it to your players. You decide what each person can see and move.",
+      "OreRPG lets you prepare a map privately and broadcast it to your players. You decide what each person can see and move.",
       "Your tablet on the left",
       "You can see the entire dungeon. Place a wolf behind the door while the players are still looking around the library.",
       "Player tablet on the right",
@@ -31,27 +31,43 @@
     "picture": "desktop",
     "section": 0,
     "layout": "screen",
-    "pins": [
-      [
-        7,
-        13
+    "pins": {
+      "en": [
+        [
+          4.9,
+          10.8
+        ],
+        [
+          44.5,
+          89.4
+        ],
+        [
+          94.5,
+          10.8
+        ]
       ],
-      [
-        50,
-        87
-      ],
-      [
-        92,
-        13
+      "fr": [
+        [
+          5,
+          10.8
+        ],
+        [
+          44.5,
+          89.4
+        ],
+        [
+          94.5,
+          10.8
+        ]
       ]
-    ],
+    },
     "fr": [
       "Votre première séance",
       "Au démarrage, la console du maître de jeu affiche la salle des astres. Les bords de la carte donnent accès à vos outils et aux commandes de diffusion.",
       "À gauche, vous préparez la scène",
       "Touchez Outils. Vous y trouverez les portraits, les créatures et les portes. Refermez le panneau avec la croix pour retrouver toute la largeur de la carte.",
       "En bas, vous vous déplacez",
-      "Touchez les silhouettes pour retrouver le groupe. Le bouton voisin affiche toute la carte. Vous pouvez examiner une autre salle sans déplacer un seul pion.",
+      "Touchez les silhouettes pour retrouver le groupe. Les trois boutons suivants élargissent la vue, jusqu’à la carte entière. Vous pouvez examiner une autre salle sans déplacer un seul pion.",
       "À droite, vous ouvrez la table",
       "Touchez Table. L’onglet Joueurs donne une fenêtre à chaque personnage. L’onglet Diffusion s’occupe de l’écran que tout le groupe regarde."
     ],
@@ -61,7 +77,7 @@
       "Prepare the scene on the left",
       "Tap Tools to find portraits, creatures and doors. Close the drawer with the cross to get the full width of the map back.",
       "Move around from the bottom bar",
-      "Tap the silhouettes to find the party. The next button fits the entire map. You can inspect a room without moving a single token.",
+      "Tap the silhouettes to find the party. The next three buttons widen the view, up to the entire map. You can inspect a room without moving a single token.",
       "Open the table on the right",
       "Tap Table. Players gives each character a window. Projector controls the screen everyone can see."
     ]
@@ -71,20 +87,36 @@
     "picture": "players",
     "section": 0,
     "layout": "screen",
-    "pins": [
-      [
-        91,
-        12
+    "pins": {
+      "en": [
+        [
+          89,
+          8.6
+        ],
+        [
+          71.1,
+          21.3
+        ],
+        [
+          94.6,
+          25.1
+        ]
       ],
-      [
-        70,
-        37
-      ],
-      [
-        95,
-        34
+      "fr": [
+        [
+          89.1,
+          8.6
+        ],
+        [
+          71.1,
+          21.3
+        ],
+        [
+          93.9,
+          25.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Donner la main à un joueur",
       "Pour essayer les deux côtés de la table, ouvrez une fenêtre au nom d’Ilyra et placez-la à côté de votre console.",
@@ -112,20 +144,36 @@
     "picture": "projector",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        68,
-        21
+    "pins": {
+      "en": [
+        [
+          71.1,
+          21.5
+        ],
+        [
+          71.1,
+          37.7
+        ],
+        [
+          93.7,
+          44.2
+        ]
       ],
-      [
-        68,
-        41
-      ],
-      [
-        95,
-        47
+      "fr": [
+        [
+          71.1,
+          21.5
+        ],
+        [
+          71.1,
+          37.7
+        ],
+        [
+          93.8,
+          44.2
+        ]
       ]
-    ],
+    },
     "fr": [
       "Ce que voit le groupe",
       "Le téléviseur ou le projecteur affiche une carte commune. Les spectateurs n’ont besoin ni d’un personnage ni des commandes du maître de jeu.",
@@ -152,20 +200,36 @@
     "picture": "camera",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        69,
-        42
+    "pins": {
+      "en": [
+        [
+          71.5,
+          55.6
+        ],
+        [
+          71.1,
+          62.3
+        ],
+        [
+          90.4,
+          84.9
+        ]
       ],
-      [
-        69,
-        52
-      ],
-      [
-        84,
-        76
+      "fr": [
+        [
+          71.5,
+          55.6
+        ],
+        [
+          71.1,
+          62.3
+        ],
+        [
+          90.4,
+          84.9
+        ]
       ]
-    ],
+    },
     "fr": [
       "Suivre Ilyra ou garder le cadre",
       "Quand Ilyra part en reconnaissance, le groupe peut la suivre à l’écran. Si vous préférez garder la porte en vue pendant son absence, fixez le cadre.",
@@ -192,20 +256,36 @@
     "picture": "areas",
     "section": 1,
     "layout": "screen",
-    "pins": [
-      [
-        5,
-        89
+    "pins": {
+      "en": [
+        [
+          18.5,
+          95.8
+        ],
+        [
+          90.8,
+          71
+        ],
+        [
+          94.5,
+          10.8
+        ]
       ],
-      [
-        34,
-        69
-      ],
-      [
-        94,
-        12
+      "fr": [
+        [
+          18.9,
+          95.8
+        ],
+        [
+          90.8,
+          71
+        ],
+        [
+          94.5,
+          10.8
+        ]
       ]
-    ],
+    },
     "fr": [
       "Changer de salle ou de carte",
       "Les neuf salles du Labyrinthe appartiennent à la même carte. Vous pouvez passer de la bibliothèque au jardin sans interrompre la vue des joueurs.",
@@ -220,7 +300,7 @@
       "Change room or change map",
       "All nine halls belong to one map. You can inspect the garden while players are still looking at the library.",
       "Choose a board",
-      "Tap Maps to open your library. Choose the cemetery to see it on your console. Your players stay in the dungeon while you prepare.",
+      "Tap Maps to open your library. Choose Saints’ Rest, the cemetery, to see it on your console. Your players stay in the dungeon while you prepare.",
       "Find a room",
       "Areas shows saved locations on the current board. Choose The Lantern Garden. Your view centres on the tree and the tokens stay in place.",
       "Show the new setting",
@@ -261,23 +341,39 @@
     "picture": "focus",
     "section": 2,
     "layout": "screen",
-    "pins": [
-      [
-        36,
-        48
+    "pins": {
+      "en": [
+        [
+          26.2,
+          38.7
+        ],
+        [
+          22.2,
+          33
+        ],
+        [
+          60.9,
+          95.2
+        ]
       ],
-      [
-        47,
-        87
-      ],
-      [
-        66,
-        95
+      "fr": [
+        [
+          26.2,
+          38.7
+        ],
+        [
+          22.2,
+          33
+        ],
+        [
+          61.8,
+          95.2
+        ]
       ]
-    ],
+    },
     "fr": [
       "Déplacer un personnage",
-      "Vous pouvez déplacer vous-même les personnages des joueurs. Dans le Labyrinthe, Orrery calcule le chemin entre la position du pion et la case que vous touchez.",
+      "Vous pouvez déplacer vous-même les personnages des joueurs. Dans le Labyrinthe, OreRPG calcule le chemin entre la position du pion et la case que vous touchez.",
       "Choisir Ilyra",
       "Touchez son pion sur la carte ou son portrait dans Outils. Un cercle doré l’entoure. Son portrait reste au bas de la console tant que vous la dirigez.",
       "Faire plusieurs étapes",
@@ -287,7 +383,7 @@
     ],
     "en": [
       "Move a character",
-      "You can move player characters yourself. In the Labyrinth, Orrery finds a route from the token to the square you tap.",
+      "You can move player characters yourself. In the Labyrinth, OreRPG finds a route from the token to the square you tap.",
       "Choose Ilyra",
       "Tap her token or select her portrait in Tools. A gold ring surrounds her. Her portrait stays at the bottom of the console while you control her.",
       "Move in stages",
@@ -301,27 +397,43 @@
     "picture": "gates",
     "section": 2,
     "layout": "screen",
-    "pins": [
-      [
-        13,
-        31
+    "pins": {
+      "en": [
+        [
+          21.9,
+          27.8
+        ],
+        [
+          21.5,
+          83.1
+        ],
+        [
+          24.6,
+          67.8
+        ]
       ],
-      [
-        32,
-        58
-      ],
-      [
-        42,
-        89
+      "fr": [
+        [
+          21.9,
+          27.8
+        ],
+        [
+          21.5,
+          83.1
+        ],
+        [
+          24.6,
+          67.8
+        ]
       ]
-    ],
+    },
     "fr": [
       "Ouvrir le passage",
       "Une porte fermée coupe la ligne de vue dans le Labyrinthe. Ouvrez la porte de la bibliothèque et regardez le couloir apparaître dans la fenêtre d’Ilyra.",
       "Repérer les portes",
-      "Touchez Outils puis Portes. Les charnières ressortent en doré. Avec une souris, le pointeur change au passage sur une porte et indique ce que le clic fera.",
+      "Touchez Outils, choisissez Carte et touchez Portes. Un cadenas marque chaque porte. Avec une souris, le pointeur change au passage sur une porte et indique ce que le clic fera.",
       "Faire pivoter le battant",
-      "Touchez le battant ou la charnière. Si un pion gêne le mouvement, déplacez-le puis réessayez. Un deuxième appui referme la porte.",
+      "Touchez le battant ou son cadenas. Si un pion gêne le mouvement, déplacez-le puis réessayez. Un deuxième appui referme la porte.",
       "Regarder du côté du joueur",
       "Le groupe voit maintenant le couloir derrière la porte. Si vous refermez la porte, les endroits déjà explorés restent assombris derrière elle."
     ],
@@ -329,9 +441,9 @@
       "Open the passage",
       "A closed door blocks sight in the Labyrinth. Open the library door and watch the corridor appear in Ilyra’s window.",
       "Find a door",
-      "Open Tools and tap Doors. Hinges light up in gold. With a mouse, hovering over a door changes the pointer and tells you what clicking will do.",
+      "Open Tools, choose Map and tap Doors. A padlock marks each door. With a mouse, hovering over a door changes the pointer and tells you what clicking will do.",
       "Swing the door",
-      "Tap the door or hinge. If a token blocks the swing, move it and try again. A second tap closes the door.",
+      "Tap the door or its padlock. If a token blocks the swing, move it and try again. A second tap closes the door.",
       "Check the player view",
       "The group can now see along the open passage. If you close the door, explored areas behind it stay dim."
     ],
@@ -342,20 +454,36 @@
     "picture": "figures",
     "section": 2,
     "layout": "screen",
-    "pins": [
-      [
-        6,
-        19
+    "pins": {
+      "en": [
+        [
+          30.7,
+          23
+        ],
+        [
+          12.8,
+          7.5
+        ],
+        [
+          30.3,
+          12.1
+        ]
       ],
-      [
-        27,
-        23
-      ],
-      [
-        25,
-        43
+      "fr": [
+        [
+          30.7,
+          23.9
+        ],
+        [
+          12.8,
+          7.5
+        ],
+        [
+          30.3,
+          12.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Préparer une rencontre",
       "Vous voulez placer deux loups et un coffre derrière la porte. Les pièces que vous ajoutez sont cachées au départ. Vous pouvez donc tout disposer pendant que les joueurs regardent ailleurs.",
@@ -382,20 +510,36 @@
     "picture": "selection",
     "section": 2,
     "layout": "screen",
-    "pins": [
-      [
-        25,
-        39
+    "pins": {
+      "en": [
+        [
+          31.9,
+          75
+        ],
+        [
+          57.8,
+          88.6
+        ],
+        [
+          43.9,
+          88.6
+        ]
       ],
-      [
-        59,
-        88
-      ],
-      [
-        49,
-        88
+      "fr": [
+        [
+          31.9,
+          75
+        ],
+        [
+          58.4,
+          88.6
+        ],
+        [
+          44.3,
+          88.6
+        ]
       ]
-    ],
+    },
     "fr": [
       "Révéler le premier loup",
       "Ilyra vient d’ouvrir la porte. Vous voulez montrer le loup près du seuil et garder le second à l’abri des regards.",
@@ -422,20 +566,36 @@
     "picture": "effects",
     "section": 3,
     "layout": "screen",
-    "pins": [
-      [
-        13,
-        16
+    "pins": {
+      "en": [
+        [
+          16.2,
+          8.6
+        ],
+        [
+          31.3,
+          14.5
+        ],
+        [
+          20.1,
+          48.1
+        ]
       ],
-      [
-        27,
-        22
-      ],
-      [
-        30,
-        59
+      "fr": [
+        [
+          16.2,
+          8.6
+        ],
+        [
+          31.3,
+          14.5
+        ],
+        [
+          20.1,
+          48.1
+        ]
       ]
-    ],
+    },
     "fr": [
       "Un signal pour un piège",
       "Vous aimeriez qu’une flamme apparaisse au pied du coffre. Dans le Labyrinthe, vous pouvez associer cette animation à un piège ou à un sort de votre choix.",

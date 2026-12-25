@@ -9,7 +9,7 @@
 | Blender | its authors | not included. The user installs it |
 | Pillow | its authors | MIT-CMU. Not included: `npm run setup` fetches it |
 
-Credit for the art: “Orrery by Anashel, CC BY 4.0”.
+Credit for the art: “OreRPG by Anashel, CC BY 4.0”.
 
 Rules that stay:
 

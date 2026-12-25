@@ -68,7 +68,7 @@ for f in sorted(R.rglob("*")):
     else:
         if f.suffix == ".orrery":
             d = json.loads(b)
-            if d["author"] != "Orrery":
+            if d["author"] != "OreRPG":
                 bad.append(f"{p}: author")
             b = json.dumps(
                 {k: v for k, v in d.items() if k not in ("jpeg", "plate0", "plate15", "facts0", "facts15", "sha256")},

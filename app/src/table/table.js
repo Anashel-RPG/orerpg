@@ -39,7 +39,7 @@ function bitmap(w, h) {
 export function controls({ repaint, canvas, tx, S, A, cast, check, awaken, toggle, rune, post, pump }) {
   document.documentElement.lang = fr ? 'fr' : 'en'
   if (fr) {
-    document.title = 'Orrery · Maître de jeu'
+    document.title = 'OreRPG · Maître de jeu'
     $('glass').setAttribute(
       'aria-label',
       'Carte du maître de jeu. Glissez pour explorer. Touchez un pion ou une porte pour agir.',
@@ -484,7 +484,7 @@ export function controls({ repaint, canvas, tx, S, A, cast, check, awaken, toggl
     }
     const d = win.document
     d.documentElement.lang = fr ? 'fr' : 'en'
-    d.title = fr ? 'Orrery · Écran public' : 'Orrery · Spectator'
+    d.title = fr ? 'OreRPG · Écran public' : 'OreRPG · Spectator'
     d.body.style.cssText = 'margin:0;background:#000;display:grid;place-items:center;height:100dvh;overflow:hidden'
     const c = d.createElement('canvas')
     c.width = output.width

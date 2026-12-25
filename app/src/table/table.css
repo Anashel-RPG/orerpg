@@ -1083,7 +1083,8 @@ summary {
 }
 .rosterTabs {
   margin: 15px 0;
-  grid-template-columns: 1fr 0.95fr 1fr;
+  grid-template-columns: 1fr 0.8fr 1.25fr;
+  white-space: nowrap;
 }
 .stamps {
   display: grid;

@@ -5,11 +5,11 @@ const { chromium } = require('playwright'),
   assert = require('assert/strict')
 const base = __dirname
 const url =
-  pathToFileURL(path.resolve(process.argv[3] || path.join(base, '../../dist-file/Orrery.html'))).href +
+  pathToFileURL(path.resolve(process.argv[3] || path.join(base, '../../dist-file/OreRPG.html'))).href +
   '?qa#creator-book'
 const dir = path.resolve(process.argv[2] || path.join(base, '../results/library'))
-const pack = path.join(base, '../../examples/orrery-vault-r1.orrery'),
-  paint = path.resolve(process.argv[4] || path.join(base, '../../examples/orrery-vault-r2.orrery'))
+const pack = path.join(base, '../../examples/hall-of-stars-r1.orrery'),
+  paint = path.resolve(process.argv[4] || path.join(base, '../../examples/hall-of-stars-r2.orrery'))
 fs.mkdirSync(dir, { recursive: true })
 const contents = ['chapters', 'player', 'creator'].map((file) => require('../../app/guide/' + file + '.json'))
 const report = { environment: 'Local Chrome offline. Emulated tablet and phone.', checks: [], errors: [] }
@@ -105,7 +105,7 @@ const ok = (label, pass) => {
         if (contents[i][j].key === 'imported' && i === 2)
           ok(
             'Creator can identify the package to import',
-            (await p.locator('.leaf').innerText()).includes('orrery-vault-r2.orrery'),
+            (await p.locator('.leaf').innerText()).includes('hall-of-stars-r2.orrery'),
           )
         if (contents[i][j].picture === 'effects' && i === 0) await shot('gm-magic')
       }

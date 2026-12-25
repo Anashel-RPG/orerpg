@@ -4,7 +4,7 @@ const { chromium } = require('playwright'),
   { pathToFileURL } = require('url'),
   assert = require('assert/strict')
 const url =
-  pathToFileURL(path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/Orrery.html'))).href + '?qa'
+  pathToFileURL(path.resolve(process.argv[3] || path.join(__dirname, '../../dist-file/OreRPG.html'))).href + '?qa'
 const dir = path.resolve(process.argv[2] || path.join(__dirname, '../results/qa'))
 fs.mkdirSync(dir, { recursive: true })
 const report = {
