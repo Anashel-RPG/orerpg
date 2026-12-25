@@ -53,6 +53,10 @@ export function maker({ flash, ready }) {
       flash('The server has stopped.')
       return
     }
+    if (h.hosted && h.online?.paid !== true) {
+      flash('Painting with AI is for paid accounts. They are not open yet.')
+      return
+    }
     if (!h.tools) {
       flash('This computer cannot make maps yet. Run: npm run setup')
       return

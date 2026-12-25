@@ -24,6 +24,7 @@ import { caustics } from '../engine/water.js'
 import { engine } from '../engine/engine.js'
 import { props } from '../engine/props.js'
 import { controls } from './table/table.js'
+import { served } from './host.js'
 import { createAudio } from '../engine/sounds.js'
 const canvas = document.querySelector('canvas')
 const opt = new URLSearchParams(location.search),
@@ -198,6 +199,7 @@ async function start() {
   resize()
   step(0)
   document.body.classList.add('ready')
+  if (served) ui.atlas.arrive(opt)
   if (opt.has('qa'))
     window.lab = { S, run, step, draw, cast, awaken, toggle, rune, post, renderer, rt, scene, sp, ui, resize }
   // Window animation timestamps can have different origins. Read a single

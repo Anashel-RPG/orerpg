@@ -5,7 +5,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import assert from 'node:assert/strict'
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const env = { ...process.env, PORT: '0', ORRERY_ENV: path.join(root, 'no-such-file') }
+const env = { ...process.env, PORT: '0', ORRERY_LIBRARY: '', ORRERY_ENV: path.join(root, 'no-such-file') }
 for (const k of ['OPENAI_API_KEY', 'OPENROUTER_API_KEY', 'OPENAI_BASE_URL', 'AI_GATEWAY_TOKEN']) delete env[k]
 const open = (more) =>
   new Promise((yes, no) => {
@@ -46,6 +46,10 @@ try {
     /script-src 'self';/.test((await ask(port, 'GET', '/')).headers['content-security-policy']),
     true,
   )
+  is('the library: another site is refused', (await ask(port, 'GET', '/api/library', { ...ours, Origin: 'https://evil.example' })).code, 403)
+  is('the library: refused without the header', (await ask(port, 'GET', '/api/library')).code, 403)
+  is('a library file that no list named is refused', (await ask(port, 'GET', '/library/m-000000000000-0000000000000000.orrery')).code, 404)
+  is('no way out of the library', (await ask(port, 'GET', '/library/..%2f.env')).code, 404)
   const page = (lang, url = '/') => ask(port, 'GET', url, { 'Accept-Language': lang })
   is('a French browser reads French', (await page('fr-CA,fr;q=0.9')).code, 200)
   is('another browser is sent to English', (await page('en-US,en;q=0.9', '/?qa')).headers.location, '/?qa=&lang=en')

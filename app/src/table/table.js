@@ -1546,5 +1546,5 @@ export function controls({ repaint, canvas, tx, S, A, cast, check, awaken, toggl
   else if (location.hash === '#tools') show('tools')
   else if (location.hash === '#camera') show('camera')
   else if (location.hash === '#areas') shelf('areas')
-  return { advance, paint, debug, walk }
+  return { advance, atlas: library, debug, paint, party: editor, walk }
 }

@@ -227,7 +227,68 @@ function place(u) {
   if (!title || !fs.existsSync(path.join(maps, name, 'plan.json'))) throw new Refusal(404, 'This map is not here.')
   return { name, title, done: !!done }
 }
+// ---------- the library of orerpg.com ----------
+// Asked only when the person presses « See the library ». The address is a setting, and an empty one turns it off.
+const LIBRARY = (process.env.ORRERY_LIBRARY ?? 'https://orerpg.com').replace(/\/+$/, ''),
+  offered = new Map() // the files of the lists asked since this server started: name → print of a map, or null for a picture
+async function far(name, most) {
+  let r
+  try {
+    r = await fetch(LIBRARY + '/' + name, { redirect: 'error', signal: AbortSignal.timeout(60_000) })
+  } catch {
+    throw new Refusal(502, 'orerpg.com did not answer.')
+  }
+  if (r.status === 404) throw new Refusal(404, 'NOT_FOUND')
+  if (!r.ok) throw new Refusal(502, 'orerpg.com did not answer.')
+  const parts = []
+  let size = 0
+  for await (const b of r.body) {
+    size += b.length
+    if (size > most) throw new Refusal(502, 'The library cannot be read.')
+    parts.push(b)
+  }
+  return Buffer.concat(parts)
+}
+const words = (v, n) => typeof v === 'string' && v.length > 0 && v.length <= n
+const shaped = (m) =>
+  /^m-[0-9a-f]{12}$/.test(m?.id) &&
+  words(m.title, 60) &&
+  words(m.by, 60) &&
+  words(m.rights, 400) &&
+  words(m.licence, 20) &&
+  /^[0-9a-f]{64}$/.test(m.signature) &&
+  m.file === `library/${m.id}-${m.signature.slice(0, 16)}.orrery` &&
+  m.picture === `library/${m.id}-${m.signature.slice(0, 16)}.jpg` &&
+  Array.isArray(m.grid) &&
+  m.grid.length === 2 &&
+  m.grid.every((n) => Number.isInteger(n) && n > 0 && n <= 200)
+async function shelf() {
+  if (!LIBRARY) throw new Refusal(403, 'The library is turned off on this computer.')
+  let list
+  try {
+    list = JSON.parse((await far('library.json', 4e6)).toString('utf8')).maps.filter(shaped)
+  } catch (e) {
+    throw e instanceof Refusal ? e : new Refusal(502, 'The library cannot be read.')
+  }
+  for (const m of list) {
+    offered.set(m.file, m.signature)
+    offered.set(m.picture, null)
+  }
+  return {
+    maps: list.map(({ id, title, by, rights, licence, signature, file, picture, grid, zones }) => ({ id, title, by, rights, licence, signature, file, picture, grid, zones: Number(zones) || 0 })),
+  }
+}
+async function shared(r, name) {
+  if (!offered.has(name)) throw new Refusal(404, 'NOT_FOUND')
+  const print = offered.get(name),
+    b = await far(name, print ? 60 * 1024 ** 2 : 4e6)
+  if (print ? createHash('sha256').update(b).digest('hex') !== print : b.readUInt16BE(0) !== 0xffd8)
+    throw new Refusal(502, 'This file is not the one that was shared.')
+  r.writeHead(200, { ...SAFE, 'Content-Type': print ? TYPE.orrery : TYPE.jpg, 'Content-Length': b.length, 'Cache-Control': 'no-cache' })
+  r.end(b)
+}
 const api = {
+  'GET /api/library': () => shelf(),
   async 'GET /api/status'() {
     const a = await able(),
       running = [...jobs.values()].find((j) => j.kind === 'map' && j.state === 'running')
@@ -427,6 +488,7 @@ export const server = http.createServer(async (q, r) => {
     if ((m = p.match(/^\/portraits\/([a-z0-9-]{4,40})\.jpg$/))) return send(q, r, path.join(faces, m[1] + '.jpg'), true)
     if ((m = p.match(/^\/maps\/([a-z][a-z0-9-]{1,39})\.(orrery|jpg)$/)))
       return send(q, r, path.join(maps, m[1], m[2] === 'jpg' ? 'thumb.jpg' : m[1] + '.orrery'))
+    if ((m = p.match(/^\/(library\/m-[0-9a-f]{12}-[0-9a-f]{16}\.(?:orrery|jpg))$/))) return await shared(r, m[1])
     if ((m = p.match(/^\/rooms\/([a-z][a-z0-9-]{1,39})-(model|bare)\.jpg$/)))
       return send(q, r, path.join(maps, m[1], m[2] === 'model' ? 'win/part-0.jpg' : 'bare/part-0.jpg'))
     r.writeHead(p === '/favicon.ico' ? 204 : 404, SAFE)

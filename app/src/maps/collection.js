@@ -4,10 +4,16 @@ import { ico } from '../icons.js'
 import { maps } from '../../engine/atlas.mjs'
 import { fr } from '../french.js'
 import { packageFiles, unpack } from './import.js'
-import { host, piece } from '../host.js'
+import { host, piece, served, refused } from '../host.js'
+import { t } from '../french.js'
+import { safe } from '../table/effects.js'
+import { mine } from './mine.js'
+import { library } from './library.js'
+import { account, line, nothing, search, tabs } from './shelves.js'
+import { act, form, linked, read, waiting } from './share.js'
 const tr = (a, b) => (fr ? a : b)
 export const records = EXTRA.gallery.map((r) => (fr ? r : { ...r, ...r.en }))
-export const indexOfMap = (m) => records.findIndex((r) => r.main === m || r.signature === maps[m]?.signature)
+export const indexOfMap = (m) => records.findIndex((r) => !r.gone && (r.main === m || r.signature === maps[m]?.signature))
 const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>'
 const logo =
   '<svg viewBox="0 0 48 48" aria-hidden="true"><g stroke-width="1.15"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="10" ry="22" transform="rotate(42 24 24)"/><ellipse cx="24" cy="24" rx="10" ry="22" transform="rotate(-42 24 24)"/><path d="m24 10 2 12 11 2-11 2-2 12-2-12-11-2 11-2Z" fill="currentColor"/></g></svg>'
@@ -24,6 +30,7 @@ const userBoards = () =>
       ? [
           {
             title: v.title,
+            signature: v.signature,
             main: i,
             grid: v.size,
             thumb: v.source,
@@ -37,6 +44,7 @@ const userBoards = () =>
 export function previews(active) {
   return [...records, ...userBoards()]
     .map((r, i) => {
+      if (r.gone) return ''
       const m = getBoard(r),
         cmd = m >= 0 ? 'map' + m : 'kit' + i
       const bg = r.key ? '--preview-' + i : '--art-' + maps[m].image
@@ -53,7 +61,7 @@ export function previews(active) {
         ') ' +
         (maps[m]?.crop || 'center / cover') +
         '"></i><span>' +
-        label +
+        safe(label) +
         '</span></button>'
       )
     })
@@ -72,7 +80,12 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
   let pos = 0,
     detail = -1
   let pool = records.slice(),
-    active = 0
+    active = 0,
+    shelf = 'ore',
+    words = ''
+  // Where the maps of an account are, and the library. A page opened as a plain file has neither, and keeps one shelf.
+  const own = served ? mine({ flash, keep, drop, changed: () => sheet.open && detail < 0 && draw(), moved }) : null
+  const shared = served ? library({ changed: () => sheet.open && detail < 0 && shelf === 'library' && draw() }) : null
   for (const [i, r] of records.entries()) {
     document.body.style.setProperty('--preview-' + i, 'url("' + r.thumb + '")')
     document.body.style.setProperty('--places-' + i, 'url("' + r.areasImage + '")')
@@ -99,19 +112,21 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
     queue = queue.then(work).catch((e) => flash(e.message || 'Could not load this map'))
     return queue
   }
-  function select(i) {
-    const r = pool[i]
+  const select = (i) => open([...records, ...userBoards()][i])
+  function open(r) {
     if (!r) return
     return serial(async () => {
       let m = getBoard(r)
       if (m < 0) {
-        const text = r.url
+        const text = r.id
+          ? ''
+          : r.url
           ? await fetch(r.url).then((q) => {
-              if (!q.ok) throw Error('Could not load this map')
+              if (!q.ok) throw refused(q.status, q.status === 404 ? { error: 'NOT_FOUND' } : {})
               return q.text()
             })
           : await piece('pack-' + r.key, 'text')
-        m = await commit(new File([text], r.key + '.orrery'))
+        m = await commit(r.id ? await shared.file(r) : new File([text], r.key + '.orrery'))
       }
       if (sheet.open) sheet.close()
       choose(m, true)
@@ -131,7 +146,10 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
         try {
           for await (const entry of packageFiles(f)) {
             try {
-              valid.add(await commit(entry))
+              const m = await commit(entry)
+              valid.add(m)
+              // A map that a person brings to the hosted table is saved in their account.
+              if (own?.on() && maps[m].bitmap && indexOfMap(m) < 0) own.save(maps[m], entry)
             } catch (e) {
               problems.push(e.message)
             }
@@ -215,28 +233,71 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
     if (sheet.open) sheet.close()
     receive(files)
   })
+  // How much of a map has arrived, on its card, without drawing the others again.
+  function moved(signature) {
+    const i = pool.findIndex((r) => r.signature === signature),
+      el = sheet.open && sheet.querySelector(`.vista[data-i="${i}"] small`)
+    if (!el || shelf !== 'mine') return
+    el.firstChild.data = own.state(pool[i])
+    el.style.setProperty('--part', own.part(pool[i]) ?? 1)
+  }
+  function badge(r, live) {
+    const now = shelf === 'mine' && own?.state(r)
+    if (now) return `<small ${own.part(r) === null ? '' : `class="going" style="--part:${own.part(r)}"`}>${now}</small>`
+    return live ? '<small>' + tr('Sur ma table', 'On my table') + '</small>' : ''
+  }
+  const maker = (r) => (shelf === 'ore' || !r.by || r.group === 'imports' ? '' : `<em>${t('by')} ${safe(r.by)}${r.licence ? ', ' + safe(r.licence) : ''}</em>`)
   function card(r, i) {
     const live = active === getBoard(r)
     return `<article class="atlasCard${live ? ' current' : ''}">
-   <button data-act="open" data-i="${i}" class="vista" aria-label="${tr('Ouvrir', 'Open')} · ${r.title}" aria-current="${live}">
+   <button data-act="open" data-i="${i}" class="vista" aria-label="${tr('Ouvrir', 'Open')} · ${safe(r.title)}" aria-current="${live}">
     <img draggable="false" src="${r.thumb}" alt="">
-    ${live ? '<small>' + tr('Sur ma table', 'On my table') + '</small>' : ''}
-    <span class="legend"><strong>${r.title}</strong></span>${arrow}
+    ${badge(r, live)}
+    <span class="legend"><strong>${safe(r.title)}</strong>${maker(r)}</span>${arrow}
    </button>
-   <button data-act="details" class="plateInfo" data-i="${i}" aria-label="${r.title} · ${tr('Détails et modèle', 'Details & template')}" title="${tr('Détails et modèle', 'Details & template')}"><span>i</span></button></article>`
+   <button data-act="details" class="plateInfo" data-i="${i}" aria-label="${safe(r.title)} · ${tr('Détails et modèle', 'Details & template')}" title="${tr('Détails et modèle', 'Details & template')}"><span>i</span></button></article>`
   }
+  function listed() {
+    if (!served) return [...records, ...userBoards()]
+    if (shelf === 'ore') return records.filter((r) => !r.gone && r.group !== 'imports')
+    if (shelf === 'library') return shared.list(words)
+    return [...records.filter((r) => !r.gone && r.group === 'imports'), ...userBoards()].reverse()
+  }
+  function shown() {
+    if (pool.length) return `<div class="atlasGrid">${pool.map(card).join('')}</div>`
+    if (shelf === 'mine') return nothing('No map here yet', 'Import a map file, or drop it on the table.')
+    const now = shared?.state()
+    if (now === 'closed')
+      return nothing('Maps that people share', 'The list comes from orerpg.com when you ask for it.', `<button class="openBoard" data-act="see">${t('See the library')}</button>`)
+    if (now === 'loading') return nothing('The library is opening', '')
+    if (now === 'failed') return nothing('The library did not open', shared.said(), `<button class="openBoard" data-act="see">${t('Try again')}</button>`)
+    return words ? nothing('No map has this title or this name', '') : nothing('The library is empty', '')
+  }
+  const count = () =>
+    shelf === 'ore' || (shelf === 'library' && shared.state() !== 'open') ? '' : line(shelf, pool.length, { on: own.on(), most: own.most() })
   function draw() {
     detail = -1
+    pool = listed()
+    const typing = sheet.contains(document.activeElement) && document.activeElement.className === 'find'
+    if (typing) {
+      // The person goes on writing: only the maps under the field change.
+      sheet.querySelector('.atlasScroll').innerHTML = shown()
+      sheet.querySelector('.shelfLine').textContent = count()
+      return
+    }
     sheet.innerHTML = `<div class="atlasIndex">
-   <header><div class="atlasIdentity">${logo}<div><h1 id="catalog-title">${tr('Atlas des cartes', 'Map atlas')}</h1></div></div>
+   <header class="${served ? 'withShelves' : ''}"><div class="atlasIdentity">${logo}<div><h1 id="catalog-title">${tr('Atlas des cartes', 'Map atlas')}</h1></div></div>
+   ${served ? tabs(shelf) : ''}${served && shelf === 'library' ? search(words) : ''}${own?.hosted() ? account() : ''}
    <button class="addPack" data-act="import">${ico('plus')} ${tr('Importer', 'Import')}</button>${close}</header>
-   <div class="atlasScroll"><div class="atlasGrid">${pool.map(card).join('')}</div></div>
+   ${served && shelf !== 'ore' ? `<p class="shelfLine">${count()}</p>` : ''}
+   <div class="atlasScroll">${shown()}</div>
    <div class="atlasHint"><span class="readingHint" role="status"></span></div>
   </div>`
   }
-  function show() {
+  function show(which) {
+    if (typeof which === 'string' && served) shelf = which
     active = current()
-    pool = [...records, ...userBoards()]
+    if (shelf === 'library' && own.hosted() && shared.state() === 'closed') shared.load()
     draw()
     if (!sheet.open) sheet.showModal()
     sheet.querySelector('.atlasScroll').tabIndex = 0
@@ -244,19 +305,103 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
     scroll.focus({ preventScroll: true })
     scroll.scrollTop = pos
   }
-  function details(i) {
+  // The right side of a map's own page: what one may do with it, on this shelf.
+  function acts(r, i) {
+    const go = `<button data-act="open" data-i="${i}" class="openBoard">${ico('map')} ${tr('Ouvrir sur ma table', 'Open on my table')}</button>`,
+      head = (text) => `<h1 id="catalog-title">${safe(r.title)}</h1><p>${text}</p>`,
+      said = '<p class="shareSaid" role="status"></p>'
+    if (r.id)
+      return (
+        head(`${t('by')} ${safe(r.by)}`) +
+        `<p>${safe(r.rights)}</p>${go}<div class="acts">${own.on() ? act('take', 'Keep in my maps') : ''}<a class="plainAct" target="_blank" rel="noopener" href="${own.hosted() ? '' : 'https://orerpg.com'}/report?map=${r.id}">${t('Report this map')}</a></div>${said}`
+      )
+    if (shelf !== 'mine' || !own.on() || !r.key)
+      return head(safe(own?.why(r) ? t(own.why(r)) : r.summary || tr('Cette carte est disponible dans cette séance.', 'Available for this session.'))) + go
+    const s = own.shareOf(r)
+    if (s) return linked(r, s, go)
+    const kept = r.by ? `${t('by')} ${safe(r.by)}</p><p>${safe(r.rights || '')}` : t('Only you can open it')
+    return head(kept) + go + `<div class="acts">${own.sharing() && !r.by ? act('share', 'Share') : ''}${act('remove', 'Remove the map')}</div>${said}`
+  }
+  function details(i, side) {
     const r = pool[i]
     if (!r) return
     pos = sheet.querySelector('.atlasScroll')?.scrollTop || 0
     detail = i
     sheet.innerHTML = `<div class="atlasIndex">
-    <header><button data-act="back" class="goBack">${ico('back')} ${tr('Atlas', 'Atlas')}</button>${close}</header>
+    <header><button data-act="back" class="goBack">${ico('back')} ${shelf === 'mine' ? t('My maps') : shelf === 'library' ? t('Library') : tr('Atlas', 'Atlas')}</button>${close}</header>
     <div class="atlasScroll"><div class="atlasDetail">
     <figure><img src="${r.thumb}" alt=""></figure>
-    <section><h1 id="catalog-title">${r.title}</h1><p>${r.summary || tr('Cette carte est disponible dans cette séance.', 'Available for this session.')}</p>
-    <button data-act="open" data-i="${i}" class="openBoard">${ico('map')} ${tr('Ouvrir sur ma table', 'Open on my table')}</button></section></div></div></div>`
+    <section>${side || acts(r, i)}</section></div></div></div>`
     sheet.querySelector('.goBack').focus()
   }
+  const told = (text) => {
+    const el = sheet.querySelector('.shareSaid')
+    if (el) el.textContent = t(text)
+  }
+  // One act of a map's own page. What goes wrong is said there, and nothing changes.
+  async function does(what, el) {
+    const r = pool[detail],
+      s = own.shareOf(r)
+    if (what === 'share' || what === 'offer') return details(detail, form(r, { wish: what === 'offer' ? 'library' : 'link', by: s?.by, licences: own.licences() }))
+    if (what === 'copy') {
+      const field = sheet.querySelector('.linkLine input')
+      field.select()
+      await navigator.clipboard.writeText(field.value)
+      return told('The link is copied')
+    }
+    // Two acts cannot be undone: the first press asks, the second one does it.
+    if ((what === 'remove' || what === 'unshare') && !el.dataset.sure) {
+      el.dataset.sure = 1
+      el.textContent = t(what === 'remove' ? 'Remove it for good' : 'Close it for good')
+      return told(what === 'unshare' ? 'The link and its copy are erased. A new share makes a new link.' : s ? 'This also closes its link.' : 'The map leaves your account.')
+    }
+    el.disabled = true
+    try {
+      if (what === 'take') {
+        const o = await own.keepShared(r.id, r)
+        return told(o.again ? 'It is already in My maps' : 'It is in My maps')
+      }
+      if (what === 'remove') {
+        await own.remove(r)
+        return show('mine')
+      }
+      await own.change(s, what === 'unshare' ? 'remove' : 'link')
+      details(detail)
+    } finally {
+      el.disabled = false
+    }
+  }
+  let once = ''
+  sheet.addEventListener('submit', async (e) => {
+    e.preventDefault()
+    const f = e.target,
+      button = f.querySelector('[type=submit]'),
+      r = pool[detail],
+      i = detail
+    if (button.disabled) return
+    button.disabled = true
+    try {
+      const given = read(f)
+      once ||= Array.from(crypto.getRandomValues(new Uint8Array(16)), (n) => n.toString(16).padStart(2, '0')).join('')
+      told(waiting())
+      await own.share(r, given, once)
+      once = ''
+      if (sheet.open && detail === i && pool[i] === r) details(i)
+      else flash('The link is ready in My maps')
+    } catch (x) {
+      if (!x.lost) once = ''
+      if (sheet.open && detail === i) told(x.message)
+      else flash(x.message)
+    }
+    button.disabled = false
+  })
+  sheet.addEventListener('input', (e) => {
+    if (e.target.className === 'find') {
+      words = e.target.value
+      draw()
+    }
+    if (e.target.name === 'wish') sheet.querySelector('.licence').hidden = e.target.value !== 'library'
+  })
   sheet.addEventListener('change', (e) => e.stopPropagation())
   sheet.addEventListener('cancel', (e) => {
     if (detail >= 0) {
@@ -273,31 +418,58 @@ export function collection({ current, choose, add, flash, draw: make, refresh })
       sheet.close()
     }
     if (act === 'back') show()
+    if (act === 'shelf') {
+      pos = 0
+      show(el.dataset.shelf)
+    }
+    if (act === 'see') shared.load()
+    if (act === 'info') details(detail)
+    if (['share', 'offer', 'copy', 'remove', 'unshare', 'unlist', 'take'].includes(act)) does(act, el).catch((x) => told(x.message))
     if (act === 'import') browse()
     if (act === 'open') {
       pos = sheet.querySelector('.atlasScroll')?.scrollTop ?? pos
-      select(+i)
+      open(pool[+i])
     }
     if (act === 'details') details(+i)
   }
   // Maps made on this computer join the atlas. Their pictures load when one opens them.
   function keep(r) {
-    const open = () => select(records.findIndex((q) => q.key === r.key))
-    if (records.some((q) => q.key === r.key)) return open
+    const opens = () => open(records.find((q) => q.key === r.key && !q.gone))
+    if (records.some((q) => q.key === r.key && !q.gone)) return opens
     const i = records.length
     records[i] = {
       ...r,
       areasImage: r.thumb,
+      signature: r.signature ?? r.print,
       group: 'imports',
-      by: tr('Importation', 'Imported'),
     }
     document.body.style.setProperty('--preview-' + i, 'url("' + r.thumb + '")')
     document.body.style.setProperty('--places-' + i, 'url("' + r.thumb + '")')
-    pool = [...records, ...userBoards()]
     refresh()
     if (sheet.open && detail < 0) draw()
-    return open
+    return opens
+  }
+  // A map that left the account leaves the atlas. Its board, when it is on the table, stays until the page closes.
+  function drop(r) {
+    const i = records.findIndex((q) => q.key === r.key && !q.gone)
+    if (i >= 0) records[i] = { ...records[i], gone: true }
+    refresh()
+  }
+  // What an address asks for: the map of a link or of the library, or one's own shelf.
+  function arrive(asked) {
+    const map = asked.get('map')
+    if (asked.get('atlas') === 'mine') own.started.then(() => show('mine'))
+    if (!map) return
+    return serial(async () => {
+      if (/^m-[0-9a-f]{12}$/.test(map)) {
+        await shared.load()
+        const r = shared.find(map)
+        if (!r) throw refused(404, { error: 'NOT_FOUND' })
+        choose(await commit(await shared.file(r)), true)
+      } else if (/^[\w-]{22}$/.test(map)) choose(await commit((await shared.linked(map)).file), true)
+      else throw refused(404, { error: 'NOT_FOUND' })
+    })
   }
   host().then((h) => h?.library.forEach(keep))
-  return { show, select, browse, keep }
+  return { show, select, browse, keep, arrive }
 }

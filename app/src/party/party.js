@@ -4,6 +4,7 @@ import { t, fr } from '../french.js'
 import { heroes, b } from '../table/panels.js'
 import { safe } from '../table/effects.js'
 import { ico } from '../icons.js'
+import { saved } from './saved.js'
 import { served, host, again, call, follow, insist, connect } from '../host.js'
 // The painted portraits, by name. Those made here on demand are kept by the server.
 const CAST = {
@@ -93,10 +94,10 @@ function tidy(o) {
     face: face(o.face),
   }
 }
-function load() {
+// A party that comes from this browser or from the account goes through the same check.
+function checked(p) {
   try {
-    const p = JSON.parse(localStorage.getItem(KEY)),
-      list = p.heroes.map(tidy),
+    const list = p.heroes.map(tidy),
       ids = new Set(list.map((h) => h.id))
     if (
       ids.size === list.length &&
@@ -106,7 +107,14 @@ function load() {
     )
       return { seats: p.seats, heroes: list }
   } catch {}
-  return first()
+  return null
+}
+function load() {
+  try {
+    return checked(JSON.parse(localStorage.getItem(KEY))) || first()
+  } catch {
+    return first()
+  }
 }
 // What each hero waits for: the words of its portrait and, while it is painted, the request and its job.
 // `once` names the request, so that asking twice after a reload or a fault paints and counts one portrait.
@@ -195,7 +203,27 @@ export function party({ tx, repaint, moved, changed, flash }) {
     repaint()
     changed(atlas.toDataURL('image/jpeg', 0.92))
   }
+  // The account's own party takes the place of the one on the screen, seat by seat.
+  const account = served
+    ? saved({
+        key: KEY,
+        state,
+        first,
+        flash,
+        take(p) {
+          Object.assign(state, checked(p) || first())
+          if (!find(picked)) picked = state.seats[0]
+          if (page.open && !typing()) render()
+          wear()
+        },
+        draw() {
+          const el = page.open && page.querySelector('.kept')
+          if (el) el.outerHTML = account.html()
+        },
+      })
+    : null
   function save() {
+    if (account?.keep()) return
     try {
       localStorage.setItem(KEY, JSON.stringify(state))
     } catch {
@@ -229,7 +257,7 @@ export function party({ tx, repaint, moved, changed, flash }) {
     const h = find(picked),
       at = seat(picked)
     return `<div class="who"><button class="big" data-act="gallery" aria-label="${t('Choose a portrait')}">${portrait(h)}</button><div class="picks"><button class="outline" data-act="gallery">${ico('party')}${t('Choose a portrait')}</button><button class="outline" data-act="picture">${ico('plus')}${t('Your picture')}</button></div></div>
-  ${can ? `<div class="wish"><label>${t('Describe the portrait')}<textarea data-wish maxlength="600" rows="2" ${can.portraits ? '' : 'disabled'}>${safe(wish(h.id).words)}</textarea></label>${can.portraits ? `<button class="outline full" data-act="paint" ${painting.has(h.id) ? 'disabled' : ''}>${action(h)}</button>` : `<button class="outline full" data-act="connect" ${joining ? 'disabled' : ''}>${t(joining ? 'Waiting for OpenRouter' : 'Connect OpenRouter')}</button>`}</div>` : ''}
+  ${can?.hosted && can.online?.paid !== true ? `<p class="notPaid">${t('Painting with AI is for paid accounts. They are not open yet.')}</p>` : can ? `<div class="wish"><label>${t('Describe the portrait')}<textarea data-wish maxlength="600" rows="2" ${can.portraits ? '' : 'disabled'}>${safe(wish(h.id).words)}</textarea></label>${can.portraits ? `<button class="outline full" data-act="paint" ${painting.has(h.id) ? 'disabled' : ''}>${action(h)}</button>` : `<button class="outline full" data-act="connect" ${joining ? 'disabled' : ''}>${t(joining ? 'Waiting for OpenRouter' : 'Connect OpenRouter')}</button>`}</div>` : ''}
   <div class="fields">${field('name', t('Name'), h, 18) + field('kind', t('Kind and class'), h, 40) + field('player', t('Player'), h, 24)}
   <div class="trio">${count('health', t('Health'), h) + count('most', t('Maximum'), h) + count('armour', t('Armour'), h)}</div>
   <label>${t('Notes')}<textarea data-field="notes" maxlength="2000" rows="2">${safe(h.notes)}</textarea></label></div>
@@ -248,7 +276,7 @@ export function party({ tx, repaint, moved, changed, flash }) {
       return
     }
     const spare = state.heroes.filter((h) => seat(h.id) < 0)
-    page.innerHTML = `<header><h1>${t('Your party')}</h1><button class="send" data-act="done">${t('Done')}</button></header>
+    page.innerHTML = `<header><h1>${t('Your party')}</h1>${account ? account.html() : ''}<button class="send" data-act="done">${t('Done')}</button></header>
   <main><div class="table"><h2>${t('At the table')}</h2><div class="places">${state.seats.map((id, i) => `<div class="place4" data-slot="${id}"><b>${i + 1}</b>${card(find(id), i)}</div>`).join('')}</div>
   <h2>${t('In reserve')}</h2><div class="reserve">${spare.map((h) => `<div data-slot="${h.id}">${card(h, -1)}</div>`).join('')}<div><button class="heroCard spare new" data-act="create"><i class="face">${ico('plus')}</i><span><strong>${t('Create a hero')}</strong></span></button></div></div></div>
   <aside aria-label="${t('Profile')}">${profile()}</aside></main><input type="file" accept="image/png,image/jpeg,image/webp" hidden>`
@@ -495,6 +523,7 @@ export function party({ tx, repaint, moved, changed, flash }) {
     const h = find(picked)
     h[k] = e.target.type === 'number' ? number(e.target.value) : clean(e.target.value, e.target.maxLength)
     if (k === 'name' || k === 'kind') relabel()
+    account?.keep() // the account has the words while they are typed
   })
   page.addEventListener('change', (e) => {
     if (e.target.type === 'file') {
@@ -570,6 +599,7 @@ export function party({ tx, repaint, moved, changed, flash }) {
     }
   }
   if (served) {
+    account.start()
     resume()
     host().then((h) => {
       if (h) {
@@ -578,6 +608,10 @@ export function party({ tx, repaint, moved, changed, flash }) {
       }
     })
   }
+  page.addEventListener('click', (e) => {
+    const act = e.target.closest('[data-act^=keep]')?.dataset.act
+    if (act) account?.answer(act === 'keepYes')
+  })
   return {
     open() {
       const last = wishes().open

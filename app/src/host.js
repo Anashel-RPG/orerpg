@@ -2,21 +2,40 @@
 export const served = typeof SERVED !== 'undefined' && SERVED
 const HEAD = { 'X-Orrery': '1' }
 // An error that says `lost` is a fault of the network: the same request may go again. Any other one is an answer.
-export async function call(path, body, type = 'application/json', more = {}) {
+// One word of the server, as a sentence. The page writes it in its own language.
+const SAID = {
+  BAD_REQUEST: 'This is not written as expected.',
+  SIGN_IN: 'Your session has ended. Sign in again.',
+  CLOSED: 'This is closed for now.',
+  NOT_FOUND: 'This is not here any more.',
+  CHANGED: 'This has changed since. Load the page again.',
+  FULL: 'Your account is full.',
+  TOO_LARGE: 'This file is too large.',
+  WAIT: 'There were too many requests. Wait a little, then try again.',
+  TRY_AGAIN: 'This did not work. Try again in a moment.',
+}
+export const refused = (code, o) =>
+  Object.assign(Error(SAID[o.error] || o.error || 'The server refused.'), {
+    code,
+    word: o.error,
+    why: o.why,
+    lost: code > 501 && (!o.error || o.error === 'TRY_AGAIN'),
+  })
+export const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms))
+export async function call(path, body, type = 'application/json', more = {}, method = 'POST') {
   let r
   try {
     r = await fetch(
       path,
       body === undefined
         ? { headers: HEAD }
-        : { method: 'POST', headers: { ...HEAD, 'Content-Type': type, ...more }, body },
+        : { method, headers: { ...HEAD, 'Content-Type': type, ...more }, ...(body !== null && { body }) },
     )
   } catch {
     throw Object.assign(Error('The server has stopped.'), { lost: true })
   }
   const o = await r.json().catch(() => ({}))
-  if (!r.ok)
-    throw Object.assign(Error(o.error || 'The server refused.'), { code: r.status, lost: r.status > 501 && !o.error })
+  if (!r.ok) throw refused(r.status, o)
   return o
 }
 // What this computer can do: { portraits, maps, tools, price: { portrait, map }, faces: [...], library: [...] }
